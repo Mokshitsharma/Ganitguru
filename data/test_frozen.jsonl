@@ -1,0 +1,225 @@
+{"id": "F001", "ch": "1 Patterns", "src": "fegp101 p5 Q4", "q": "What would you call the following sequence of numbers? 1, 7, 19, 37 That’s right, they are called hexagonal numbers! What is the next number in the sequence?", "a": "61", "kind": "num"}
+{"id": "F002", "ch": "1 Patterns", "src": "fegp101 p8 Q2", "q": "What will be the value of 1 + 2 + 3 + ... + 99 + 100 + 99 + ... + 3 + 2 + 1?", "a": "10000", "kind": "num"}
+{"id": "F003", "ch": "2 Lines and Angles", "src": "fegp102 p33 Q1b", "q": "Angles in a clock: The hands of a clock make different angles at different times. At 1 o’clock, the angle between the hands is 30°. What will be the angle at 2 o’clock?", "a": "60", "kind": "num"}
+{"id": "F004", "ch": "2 Lines and Angles", "src": "fegp102 p33 Q1b", "q": "Angles in a clock: The hands of a clock make different angles at different times. At 1 o’clock, the angle between the hands is 30°. What will be the angle at 4 o’clock?", "a": "120", "kind": "num"}
+{"id": "F005", "ch": "2 Lines and Angles", "src": "fegp102 p33 Q1b", "q": "Angles in a clock: The hands of a clock make different angles at different times. At 1 o’clock, the angle between the hands is 30°. What will be the angle at 6 o’clock?", "a": "180", "kind": "num"}
+{"id": "F006", "ch": "2 Lines and Angles", "src": "fegp102 p42 Q6", "q": "The Ashoka Chakra has 24 spokes. What is the degree measure of the angle between two spokes next to each other?", "a": "15", "kind": "num"}
+{"id": "F007", "ch": "2 Lines and Angles", "src": "fegp102 p42 Q6", "q": "The Ashoka Chakra has 24 spokes. What is the largest acute angle formed between two spokes?", "a": "75", "kind": "num"}
+{"id": "F008", "ch": "3 Number Play", "src": "fegp103 p6 Q1b", "q": "Digit sum 14: What is the smallest number whose digit sum is 14?", "a": "59", "kind": "num"}
+{"id": "F009", "ch": "3 Number Play", "src": "fegp103 p6 Q1c", "q": "Digit sum 14: What is the largest 5-digit whose digit sum is 14?", "a": "95000", "kind": "num"}
+{"id": "F010", "ch": "3 Number Play", "src": "fegp103 p11 Q2", "q": "What is the sum of the smallest and largest 5-digit palindrome?", "a": "110000", "kind": "num"}
+{"id": "F011", "ch": "3 Number Play", "src": "fegp103 p11 Q2", "q": "What is the difference between the smallest and largest 5-digit palindrome?", "a": "89998", "kind": "num"}
+{"id": "F012", "ch": "3 Number Play", "src": "fegp103 p11 Q3", "q": "The time now is 10:01. How many minutes until the clock shows the next palindromic time?", "a": "70", "kind": "num"}
+{"id": "F013", "ch": "3 Number Play", "src": "fegp103 p11 Q4", "q": "How many rounds does the number 5683 take to reach the Kaprekar constant?", "a": "7", "kind": "num"}
+{"id": "F014", "ch": "3 Number Play", "src": "fegp103 p18 Q3", "q": "We are the group of 5-digit numbers between 35,000 and 75,000 such that all of our digits are odd. Who is the largest number in our group?", "a": "73999", "kind": "num"}
+{"id": "F015", "ch": "3 Number Play", "src": "fegp103 p18 Q3", "q": "We are the group of 5-digit numbers between 35,000 and 75,000 such that all of our digits are odd. Who is the smallest number in our group?", "a": "35111", "kind": "num"}
+{"id": "F016", "ch": "3 Number Play", "src": "fegp103 p18 Q3", "q": "We are the group of 5-digit numbers between 35,000 and 75,000 such that all of our digits are odd. Who among us is the closest to 50,000?", "a": "51111", "kind": "num"}
+{"id": "F017", "ch": "5 Prime Time", "src": "fegp105 p4 Q1", "q": "Find all multiples of 40 that lie between 310 and 410.", "a": "320, 360, 400", "kind": "set"}
+{"id": "F018", "ch": "5 Prime Time", "src": "fegp105 p5 Q2a", "q": "Who am I? I am a number less than 40. One of my factors is 7. The sum of my digits is 8.", "a": "35", "kind": "num"}
+{"id": "F019", "ch": "5 Prime Time", "src": "fegp105 p5 Q2b", "q": "Who am I? I am a number less than 100. Two of my factors are 3 and 5. One of my digits is 1 more than the other.", "a": "45", "kind": "num"}
+{"id": "F020", "ch": "5 Prime Time", "src": "fegp105 p5 Q3", "q": "A number for which the sum of all its factors is equal to twice the number is called a perfect number. The number 28 is a perfect number. Find a perfect number between 1 and 10.", "a": "6", "kind": "num"}
+{"id": "F021", "ch": "5 Prime Time", "src": "fegp105 p5 Q4a", "q": "Find the common factors of: 20 and 28", "a": "1, 2, 4", "kind": "set"}
+{"id": "F022", "ch": "5 Prime Time", "src": "fegp105 p5 Q4b", "q": "Find the common factors of: 35 and 50", "a": "1, 5", "kind": "set"}
+{"id": "F023", "ch": "5 Prime Time", "src": "fegp105 p5 Q4c", "q": "Find the common factors of: 4, 8 and 12", "a": "1, 2, 4", "kind": "set"}
+{"id": "F024", "ch": "5 Prime Time", "src": "fegp105 p5 Q4d", "q": "Find the common factors of: 5, 15 and 25", "a": "1, 5", "kind": "set"}
+{"id": "F025", "ch": "5 Prime Time", "src": "fegp105 p5 Q9", "q": "Find the smallest number that is a multiple of all the numbers from 1 to 10, except for 7.", "a": "360", "kind": "num"}
+{"id": "F026", "ch": "5 Prime Time", "src": "fegp105 p5 Q10", "q": "Find the smallest number that is a multiple of all the numbers from 1 to 10.", "a": "2520", "kind": "num"}
+{"id": "F027", "ch": "5 Prime Time", "src": "fegp105 p8 Q1", "q": "We see that 2 is a prime and also an even number. Is there any other even prime?", "a": "no", "kind": "bool"}
+{"id": "F028", "ch": "5 Prime Time", "src": "fegp105 p8 Q2", "q": "Look at the list of primes till 100. What is the smallest difference between two successive primes?", "a": "1", "kind": "num"}
+{"id": "F029", "ch": "5 Prime Time", "src": "fegp105 p8 Q2", "q": "Look at the list of primes till 100. What is the largest difference between two successive primes?", "a": "8", "kind": "num"}
+{"id": "F030", "ch": "5 Prime Time", "src": "fegp105 p8 Q4", "q": "Which of the following numbers are prime: 23, 51, 37, 26?", "a": "23, 37", "kind": "set"}
+{"id": "F031", "ch": "5 Prime Time", "src": "fegp105 p9 Q10", "q": "Which of the following numbers is the product of exactly three distinct prime numbers: 45, 60, 91, 105, 330?", "a": "105", "kind": "num"}
+{"id": "F032", "ch": "5 Prime Time", "src": "fegp105 p9 Q11", "q": "How many three-digit prime numbers can you make using each of 2, 4 and 5 once?", "a": "0", "kind": "num"}
+{"id": "F033", "ch": "5 Prime Time", "src": "fegp105 p14 Q1", "q": "Find the prime factorisation of the following number: 64", "a": "2 × 2 × 2 × 2 × 2 × 2", "kind": "factorisation"}
+{"id": "F034", "ch": "5 Prime Time", "src": "fegp105 p14 Q1", "q": "Find the prime factorisation of the following number: 104", "a": "2 × 2 × 2 × 13", "kind": "factorisation"}
+{"id": "F035", "ch": "5 Prime Time", "src": "fegp105 p14 Q1", "q": "Find the prime factorisation of the following number: 105", "a": "3 × 5 × 7", "kind": "factorisation"}
+{"id": "F036", "ch": "5 Prime Time", "src": "fegp105 p14 Q1", "q": "Find the prime factorisation of the following number: 243", "a": "3 × 3 × 3 × 3 × 3", "kind": "factorisation"}
+{"id": "F037", "ch": "5 Prime Time", "src": "fegp105 p14 Q1", "q": "Find the prime factorisation of the following number: 320", "a": "2 × 2 × 2 × 2 × 2 × 2 × 5", "kind": "factorisation"}
+{"id": "F038", "ch": "5 Prime Time", "src": "fegp105 p14 Q1", "q": "Find the prime factorisation of the following number: 141", "a": "3 × 47", "kind": "factorisation"}
+{"id": "F039", "ch": "5 Prime Time", "src": "fegp105 p14 Q1", "q": "Find the prime factorisation of the following number: 1728", "a": "2 × 2 × 2 × 2 × 2 × 2 × 3 × 3 × 3", "kind": "factorisation"}
+{"id": "F040", "ch": "5 Prime Time", "src": "fegp105 p14 Q1", "q": "Find the prime factorisation of the following number: 729", "a": "3 × 3 × 3 × 3 × 3 × 3", "kind": "factorisation"}
+{"id": "F041", "ch": "5 Prime Time", "src": "fegp105 p14 Q1", "q": "Find the prime factorisation of the following number: 1024", "a": "2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2", "kind": "factorisation"}
+{"id": "F042", "ch": "5 Prime Time", "src": "fegp105 p14 Q1", "q": "Find the prime factorisation of the following number: 1331", "a": "11 × 11 × 11", "kind": "factorisation"}
+{"id": "F043", "ch": "5 Prime Time", "src": "fegp105 p14 Q1", "q": "Find the prime factorisation of the following number: 1000", "a": "2 × 2 × 2 × 5 × 5 × 5", "kind": "factorisation"}
+{"id": "F044", "ch": "5 Prime Time", "src": "fegp105 p14 Q2", "q": "The prime factorisation of a number has one 2, two 3s, and one 11. What is the number?", "a": "198", "kind": "num"}
+{"id": "F045", "ch": "5 Prime Time", "src": "fegp105 p14 Q3", "q": "Find three prime numbers, all less than 30, whose product is 1955.", "a": "5, 17, 23", "kind": "set"}
+{"id": "F046", "ch": "5 Prime Time", "src": "fegp105 p14 Q4a", "q": "Find the prime factorisation of these numbers without multiplying first: 56 × 25", "a": "2 × 2 × 2 × 5 × 5 × 7", "kind": "factorisation"}
+{"id": "F047", "ch": "5 Prime Time", "src": "fegp105 p14 Q4b", "q": "Find the prime factorisation of these numbers without multiplying first: 108 × 75", "a": "2 × 2 × 3 × 3 × 3 × 3 × 5 × 5", "kind": "factorisation"}
+{"id": "F048", "ch": "5 Prime Time", "src": "fegp105 p14 Q4c", "q": "Find the prime factorisation of these numbers without multiplying first: 1000 × 81", "a": "2 × 2 × 2 × 3 × 3 × 3 × 3 × 5 × 5 × 5", "kind": "factorisation"}
+{"id": "F049", "ch": "5 Prime Time", "src": "fegp105 p14 Q5a", "q": "What is the smallest number whose prime factorisation has three different prime numbers?", "a": "30", "kind": "num"}
+{"id": "F050", "ch": "5 Prime Time", "src": "fegp105 p14 Q5b", "q": "What is the smallest number whose prime factorisation has four different prime numbers?", "a": "210", "kind": "num"}
+{"id": "F051", "ch": "5 Prime Time", "src": "fegp105 p16 Q1a", "q": "Are the following pairs of numbers co-prime? 30 and 45", "a": "no", "kind": "bool"}
+{"id": "F052", "ch": "5 Prime Time", "src": "fegp105 p16 Q1b", "q": "Are the following pairs of numbers co-prime? 57 and 85", "a": "yes", "kind": "bool"}
+{"id": "F053", "ch": "5 Prime Time", "src": "fegp105 p16 Q1c", "q": "Are the following pairs of numbers co-prime? 121 and 1331", "a": "no", "kind": "bool"}
+{"id": "F054", "ch": "5 Prime Time", "src": "fegp105 p16 Q1d", "q": "Are the following pairs of numbers co-prime? 343 and 216", "a": "yes", "kind": "bool"}
+{"id": "F055", "ch": "5 Prime Time", "src": "fegp105 p16 Q2a", "q": "Is the first number divisible by the second? Use prime factorisation. 225 and 27", "a": "no", "kind": "bool"}
+{"id": "F056", "ch": "5 Prime Time", "src": "fegp105 p16 Q2b", "q": "Is the first number divisible by the second? Use prime factorisation. 96 and 24", "a": "yes", "kind": "bool"}
+{"id": "F057", "ch": "5 Prime Time", "src": "fegp105 p16 Q2c", "q": "Is the first number divisible by the second? Use prime factorisation. 343 and 17", "a": "no", "kind": "bool"}
+{"id": "F058", "ch": "5 Prime Time", "src": "fegp105 p16 Q2d", "q": "Is the first number divisible by the second? Use prime factorisation. 999 and 99", "a": "no", "kind": "bool"}
+{"id": "F059", "ch": "5 Prime Time", "src": "fegp105 p16 Q3", "q": "The first number has prime factorisation 2 × 3 × 7 and the second number has prime factorisation 3 × 7 × 11. Are they co-prime?", "a": "no", "kind": "bool"}
+{"id": "F060", "ch": "5 Prime Time", "src": "fegp105 p16 Q3", "q": "The first number has prime factorisation 2 × 3 × 7 and the second number has prime factorisation 3 × 7 × 11. Does one of them divide the other?", "a": "no", "kind": "bool"}
+{"id": "F061", "ch": "5 Prime Time", "src": "fegp105 p16 Q4", "q": "Guna says, “Any two prime numbers are co-prime”. Is he right?", "a": "yes", "kind": "bool"}
+{"id": "F062", "ch": "5 Prime Time", "src": "fegp105 p19 Q1b", "q": "Leap years occur in the years that are multiples of 4, except for those years that are evenly divisible by 100 but not 400. From the year 2024 till 2099, how many leap years are there?", "a": "19", "kind": "num"}
+{"id": "F063", "ch": "5 Prime Time", "src": "fegp105 p19 Q2", "q": "Find the largest 4-digit number that is divisible by 4 and is also a palindrome.", "a": "8888", "kind": "num"}
+{"id": "F064", "ch": "5 Prime Time", "src": "fegp105 p19 Q2", "q": "Find the smallest 4-digit number that is divisible by 4 and is also a palindrome.", "a": "2112", "kind": "num"}
+{"id": "F065", "ch": "5 Prime Time", "src": "fegp105 p20 Q4", "q": "Find the remainders obtained when each of the following numbers are divided by (a) 10, (b) 5, (c) 2. 78", "a": "8, 3, 0", "kind": "seq"}
+{"id": "F066", "ch": "5 Prime Time", "src": "fegp105 p20 Q4", "q": "Find the remainders obtained when each of the following numbers are divided by (a) 10, (b) 5, (c) 2. 99", "a": "9, 4, 1", "kind": "seq"}
+{"id": "F067", "ch": "5 Prime Time", "src": "fegp105 p20 Q4", "q": "Find the remainders obtained when each of the following numbers are divided by (a) 10, (b) 5, (c) 2. 173", "a": "3, 3, 1", "kind": "seq"}
+{"id": "F068", "ch": "5 Prime Time", "src": "fegp105 p20 Q4", "q": "Find the remainders obtained when each of the following numbers are divided by (a) 10, (b) 5, (c) 2. 572", "a": "2, 2, 0", "kind": "seq"}
+{"id": "F069", "ch": "5 Prime Time", "src": "fegp105 p20 Q4", "q": "Find the remainders obtained when each of the following numbers are divided by (a) 10, (b) 5, (c) 2. 980", "a": "0, 0, 0", "kind": "seq"}
+{"id": "F070", "ch": "5 Prime Time", "src": "fegp105 p20 Q4", "q": "Find the remainders obtained when each of the following numbers are divided by (a) 10, (b) 5, (c) 2. 1111", "a": "1, 1, 1", "kind": "seq"}
+{"id": "F071", "ch": "5 Prime Time", "src": "fegp105 p20 Q4", "q": "Find the remainders obtained when each of the following numbers are divided by (a) 10, (b) 5, (c) 2. 2345", "a": "5, 0, 1", "kind": "seq"}
+{"id": "F072", "ch": "5 Prime Time", "src": "fegp105 p20 Q6", "q": "Which of the following numbers are divisible by all of 2, 4, 5, 8 and 10: 572, 2352, 5600, 6000, 77622160.", "a": "5600, 6000, 77622160", "kind": "set"}
+{"id": "F073", "ch": "6 Perimeter and Area", "src": "fegp106 p4 Q1a", "q": "Find the missing terms: Perimeter of a rectangle = 14 cm; breadth = 2 cm; length = ?", "a": "5 cm", "kind": "num"}
+{"id": "F074", "ch": "6 Perimeter and Area", "src": "fegp106 p4 Q1b", "q": "Find the missing terms: Perimeter of a square = 20 cm; side of a length = ?", "a": "5 cm", "kind": "num"}
+{"id": "F075", "ch": "6 Perimeter and Area", "src": "fegp106 p4 Q1c", "q": "Find the missing terms: Perimeter of a rectangle = 12 m; length = 3 m; breadth = ?", "a": "3 m", "kind": "num"}
+{"id": "F076", "ch": "6 Perimeter and Area", "src": "fegp106 p4 Q2", "q": "A rectangle having sidelengths 5 cm and 3 cm is made using a piece of wire. If the wire is straightened and then bent to form a square, what will be the length of a side of the square?", "a": "4 cm", "kind": "num"}
+{"id": "F077", "ch": "6 Perimeter and Area", "src": "fegp106 p4 Q3", "q": "Find the length of the third side of a triangle having a perimeter of 55 cm and having two sides of length 20 cm and 14 cm, respectively.", "a": "21 cm", "kind": "num"}
+{"id": "F078", "ch": "6 Perimeter and Area", "src": "fegp106 p4 Q5a", "q": "A piece of string is 36 cm long. What will be the length of each side, if it is used to form a square?", "a": "9 cm", "kind": "num"}
+{"id": "F079", "ch": "6 Perimeter and Area", "src": "fegp106 p4 Q5b", "q": "A piece of string is 36 cm long. What will be the length of each side, if it is used to form a triangle with all sides of equal length?", "a": "12 cm", "kind": "num"}
+{"id": "F080", "ch": "6 Perimeter and Area", "src": "fegp106 p4 Q5c", "q": "A piece of string is 36 cm long. What will be the length of each side, if it is used to form a hexagon (a six sided closed figure) with sides of equal length?", "a": "6 cm", "kind": "num"}
+{"id": "F081", "ch": "6 Perimeter and Area", "src": "fegp106 p4 Q6", "q": "A farmer has a rectangular field having length 230 m and breadth 160 m. He wants to fence it with 3 rounds of rope. What is the total length of rope needed?", "a": "2340 m", "kind": "num"}
+{"id": "F082", "ch": "6 Perimeter and Area", "src": "fegp106 p10 Q2", "q": "What is the cost of tiling a rectangular plot of land 500 m long and 200 m wide at the rate of ₹8 per hundred sq m?", "a": "₹8000", "kind": "num"}
+{"id": "F083", "ch": "6 Perimeter and Area", "src": "fegp106 p10 Q3", "q": "A rectangular coconut grove is 100 m long and 50 m wide. If each coconut tree requires 25 sq m, what is the maximum number of trees that can be planted in this grove?", "a": "200", "kind": "num"}
+{"id": "F084", "ch": "6 Perimeter and Area", "src": "fegp106 p21 Q2", "q": "The area of a rectangular garden that is 50 m long is 1000 sq m. Find the width of the garden.", "a": "20 m", "kind": "num"}
+{"id": "F085", "ch": "6 Perimeter and Area", "src": "fegp106 p21 Q3", "q": "The floor of a room is 5 m long and 4 m wide. A square carpet whose sides are 3 m in length is laid on the floor. Find the area that is not carpeted.", "a": "11 sq m", "kind": "num"}
+{"id": "F086", "ch": "6 Perimeter and Area", "src": "fegp106 p21 Q4", "q": "Four flower beds having sides 2 m long and 1 m wide are dug at the four corners of a garden that is 15 m long and 12 m wide. How much area is now available for laying down a lawn?", "a": "172 sq m", "kind": "num"}
+{"id": "F087", "ch": "7 Fractions", "src": "fegp107 p2 Q1", "q": "Three guavas together weigh 1 kg. If they are roughly of the same size, each guava will roughly weigh ____ kg.", "a": "1/3", "kind": "num"}
+{"id": "F088", "ch": "7 Fractions", "src": "fegp107 p2 Q2", "q": "A wholesale merchant packed 1 kg of rice in four packets of equal weight. The weight of each packet is ___ kg.", "a": "1/4", "kind": "num"}
+{"id": "F089", "ch": "7 Fractions", "src": "fegp107 p2 Q3", "q": "Four friends ordered 3 glasses of sugarcane juice and shared it equally among themselves. Each one drank ____ glass of sugarcane juice.", "a": "3/4", "kind": "num"}
+{"id": "F090", "ch": "7 Fractions", "src": "fegp107 p3 Q4", "q": "The big fish weighs 1/2 kg. The small one weighs 1/4 kg. Together they weigh ____ kg.", "a": "3/4", "kind": "num"}
+{"id": "F091", "ch": "7 Fractions", "src": "fegp107 p12 Q1", "q": "How many whole units are there in 7/2?", "a": "3", "kind": "num"}
+{"id": "F092", "ch": "7 Fractions", "src": "fegp107 p12 Q2", "q": "How many whole units are there in 4/3?", "a": "1", "kind": "num"}
+{"id": "F093", "ch": "7 Fractions", "src": "fegp107 p12 Q2", "q": "How many whole units are there in 7/3?", "a": "2", "kind": "num"}
+{"id": "F094", "ch": "7 Fractions", "src": "fegp107 p12 Q1a", "q": "Figure out the number of whole units in each of the following fractions: 8/3", "a": "2", "kind": "num"}
+{"id": "F095", "ch": "7 Fractions", "src": "fegp107 p12 Q1b", "q": "Figure out the number of whole units in each of the following fractions: 11/5", "a": "2", "kind": "num"}
+{"id": "F096", "ch": "7 Fractions", "src": "fegp107 p12 Q1c", "q": "Figure out the number of whole units in each of the following fractions: 9/4", "a": "2", "kind": "num"}
+{"id": "F097", "ch": "7 Fractions", "src": "fegp107 p12 Q3a", "q": "Write the following fractions as mixed fractions: 9/2", "a": "4 1/2", "kind": "num"}
+{"id": "F098", "ch": "7 Fractions", "src": "fegp107 p12 Q3b", "q": "Write the following fractions as mixed fractions: 9/5", "a": "1 4/5", "kind": "num"}
+{"id": "F099", "ch": "7 Fractions", "src": "fegp107 p12 Q3c", "q": "Write the following fractions as mixed fractions: 21/19", "a": "1 2/19", "kind": "num"}
+{"id": "F100", "ch": "7 Fractions", "src": "fegp107 p12 Q3d", "q": "Write the following fractions as mixed fractions: 47/9", "a": "5 2/9", "kind": "num"}
+{"id": "F101", "ch": "7 Fractions", "src": "fegp107 p12 Q3e", "q": "Write the following fractions as mixed fractions: 12/11", "a": "1 1/11", "kind": "num"}
+{"id": "F102", "ch": "7 Fractions", "src": "fegp107 p12 Q3f", "q": "Write the following fractions as mixed fractions: 19/6", "a": "3 1/6", "kind": "num"}
+{"id": "F103", "ch": "7 Fractions", "src": "fegp107 p14 Q1", "q": "Are the lengths 1/2 and 3/6 equal?", "a": "yes", "kind": "bool"}
+{"id": "F104", "ch": "7 Fractions", "src": "fegp107 p14 Q2", "q": "Are 2/3 and 4/6 equivalent fractions?", "a": "yes", "kind": "bool"}
+{"id": "F105", "ch": "7 Fractions", "src": "fegp107 p14 Q3", "q": "How many pieces of length 1/6 will make a length of 1/2?", "a": "3", "kind": "num"}
+{"id": "F106", "ch": "7 Fractions", "src": "fegp107 p14 Q4", "q": "How many pieces of length 1/6 will make a length of 1/3?", "a": "2", "kind": "num"}
+{"id": "F107", "ch": "7 Fractions", "src": "fegp107 p15 Q1", "q": "Are 3/6, 4/8, 5/10 equivalent fractions?", "a": "yes", "kind": "bool"}
+{"id": "F108", "ch": "7 Fractions", "src": "fegp107 p16 Q3", "q": "Anil was in a group where 2 cakes were divided equally among 5 children. How much cake would Anil get?", "a": "2/5", "kind": "num"}
+{"id": "F109", "ch": "7 Fractions", "src": "fegp107 p20 Q1", "q": "In which group will each child get more? Group 1: 3 glasses of sugarcane juice divided equally among 4 children. Group 2: 7 glasses of sugarcane juice divided equally among 10 children.", "a": "group 1", "kind": "group"}
+{"id": "F110", "ch": "7 Fractions", "src": "fegp107 p20 Q2", "q": "In which group will each child get more? Group 1: 4 glasses of sugarcane juice divided equally among 7 children. Group 2: 5 glasses of sugarcane juice divided equally among 7 children.", "a": "group 2", "kind": "group"}
+{"id": "F111", "ch": "7 Fractions", "src": "fegp107 p24 Q1a", "q": "Compare the following fractions and justify your answers: 8/3, 5/2", "a": "8/3", "kind": "num"}
+{"id": "F112", "ch": "7 Fractions", "src": "fegp107 p24 Q1b", "q": "Compare the following fractions and justify your answers: 4/9, 3/7", "a": "4/9", "kind": "num"}
+{"id": "F113", "ch": "7 Fractions", "src": "fegp107 p24 Q1c", "q": "Compare the following fractions and justify your answers: 7/10, 9/14", "a": "7/10", "kind": "num"}
+{"id": "F114", "ch": "7 Fractions", "src": "fegp107 p24 Q1d", "q": "Compare the following fractions and justify your answers: 12/5, 8/5", "a": "12/5", "kind": "num"}
+{"id": "F115", "ch": "7 Fractions", "src": "fegp107 p24 Q1e", "q": "Compare the following fractions and justify your answers: 9/4, 5/2", "a": "5/2", "kind": "num"}
+{"id": "F116", "ch": "7 Fractions", "src": "fegp107 p24 Q2a", "q": "Write the following fractions in ascending order: 7/10, 11/15, 2/5", "a": "2/5, 7/10, 11/15", "kind": "seq"}
+{"id": "F117", "ch": "7 Fractions", "src": "fegp107 p24 Q2b", "q": "Write the following fractions in ascending order: 19/24, 5/6, 7/12", "a": "7/12, 19/24, 5/6", "kind": "seq"}
+{"id": "F118", "ch": "7 Fractions", "src": "fegp107 p24 Q3a", "q": "Write the following fractions in descending order: 25/16, 7/8, 13/4, 17/32", "a": "13/4, 25/16, 7/8, 17/32", "kind": "seq"}
+{"id": "F119", "ch": "7 Fractions", "src": "fegp107 p24 Q3b", "q": "Write the following fractions in descending order: 3/4, 12/5, 7/12, 5/4", "a": "12/5, 5/4, 3/4, 7/12", "kind": "seq"}
+{"id": "F120", "ch": "7 Fractions", "src": "fegp107 p29 Q1a", "q": "Add the following fractions using Brahmagupta’s method: 2/7 + 5/7 + 6/7", "a": "13/7", "kind": "num"}
+{"id": "F121", "ch": "7 Fractions", "src": "fegp107 p29 Q1b", "q": "Add the following fractions using Brahmagupta’s method: 3/4 + 1/3", "a": "13/12", "kind": "num"}
+{"id": "F122", "ch": "7 Fractions", "src": "fegp107 p29 Q1c", "q": "Add the following fractions using Brahmagupta’s method: 2/3 + 5/6", "a": "3/2", "kind": "num"}
+{"id": "F123", "ch": "7 Fractions", "src": "fegp107 p29 Q1d", "q": "Add the following fractions using Brahmagupta’s method: 2/3 + 2/7", "a": "20/21", "kind": "num"}
+{"id": "F124", "ch": "7 Fractions", "src": "fegp107 p29 Q1e", "q": "Add the following fractions using Brahmagupta’s method: 3/4 + 1/3 + 1/5", "a": "77/60", "kind": "num"}
+{"id": "F125", "ch": "7 Fractions", "src": "fegp107 p29 Q1f", "q": "Add the following fractions using Brahmagupta’s method: 2/3 + 4/5", "a": "22/15", "kind": "num"}
+{"id": "F126", "ch": "7 Fractions", "src": "fegp107 p29 Q1g", "q": "Add the following fractions using Brahmagupta’s method: 4/5 + 2/3", "a": "22/15", "kind": "num"}
+{"id": "F127", "ch": "7 Fractions", "src": "fegp107 p29 Q1h", "q": "Add the following fractions using Brahmagupta’s method: 3/5 + 5/8", "a": "49/40", "kind": "num"}
+{"id": "F128", "ch": "7 Fractions", "src": "fegp107 p29 Q1i", "q": "Add the following fractions using Brahmagupta’s method: 9/2 + 5/4", "a": "23/4", "kind": "num"}
+{"id": "F129", "ch": "7 Fractions", "src": "fegp107 p29 Q1j", "q": "Add the following fractions using Brahmagupta’s method: 8/3 + 2/7", "a": "62/21", "kind": "num"}
+{"id": "F130", "ch": "7 Fractions", "src": "fegp107 p29 Q1l", "q": "Add the following fractions using Brahmagupta’s method: 2/3 + 4/5 + 3/7", "a": "199/105", "kind": "num"}
+{"id": "F131", "ch": "7 Fractions", "src": "fegp107 p29 Q1m", "q": "Add the following fractions using Brahmagupta’s method: 9/2 + 5/4 + 7/6", "a": "83/12", "kind": "num"}
+{"id": "F132", "ch": "7 Fractions", "src": "fegp107 p29 Q2", "q": "Rahim mixes 2/3 litres of yellow paint with 3/4 litres of blue paint to make green paint. What is the volume of green paint he has made?", "a": "17/12", "kind": "num"}
+{"id": "F133", "ch": "7 Fractions", "src": "fegp107 p29 Q3", "q": "Geeta bought 2/5 meter of lace and Shamim bought 3/4 meter of the same lace to put a complete border on a table cloth whose perimeter is 1 meter long. Find the total length of the lace they both have bought.", "a": "23/20", "kind": "num"}
+{"id": "F134", "ch": "7 Fractions", "src": "fegp107 p29 Q3", "q": "Geeta bought 2/5 meter of lace and Shamim bought 3/4 meter of the same lace to put a complete border on a table cloth whose perimeter is 1 meter long. Will the lace be sufficient to cover the whole border?", "a": "yes", "kind": "bool"}
+{"id": "F135", "ch": "7 Fractions", "src": "fegp107 p31 Q1", "q": "5/8 – 3/8", "a": "1/4", "kind": "num"}
+{"id": "F136", "ch": "7 Fractions", "src": "fegp107 p31 Q2", "q": "7/9 – 5/9", "a": "2/9", "kind": "num"}
+{"id": "F137", "ch": "7 Fractions", "src": "fegp107 p31 Q3", "q": "10/27 – 1/27", "a": "1/3", "kind": "num"}
+{"id": "F138", "ch": "7 Fractions", "src": "fegp107 p32 Q1a", "q": "Carry out the following subtractions using Brahmagupta’s method: 8/15 – 3/15", "a": "1/3", "kind": "num"}
+{"id": "F139", "ch": "7 Fractions", "src": "fegp107 p32 Q1b", "q": "Carry out the following subtractions using Brahmagupta’s method: 2/5 – 4/15", "a": "2/15", "kind": "num"}
+{"id": "F140", "ch": "7 Fractions", "src": "fegp107 p32 Q1c", "q": "Carry out the following subtractions using Brahmagupta’s method: 5/6 – 4/9", "a": "7/18", "kind": "num"}
+{"id": "F141", "ch": "7 Fractions", "src": "fegp107 p32 Q1d", "q": "Carry out the following subtractions using Brahmagupta’s method: 2/3 – 1/2", "a": "1/6", "kind": "num"}
+{"id": "F142", "ch": "7 Fractions", "src": "fegp107 p32 Q2a", "q": "Subtract as indicated: 13/4 from 10/3", "a": "1/12", "kind": "num"}
+{"id": "F143", "ch": "7 Fractions", "src": "fegp107 p32 Q2b", "q": "Subtract as indicated: 18/5 from 23/3", "a": "61/15", "kind": "num"}
+{"id": "F144", "ch": "7 Fractions", "src": "fegp107 p32 Q2c", "q": "Subtract as indicated: 29/7 from 45/7", "a": "16/7", "kind": "num"}
+{"id": "F145", "ch": "7 Fractions", "src": "fegp107 p32 Q3a", "q": "Jaya’s school is 7/10 km from her home. She takes an auto for 1/2 km from her home daily, and then walks the remaining distance to reach her school. How much does she walk daily to reach the school?", "a": "1/5 km", "kind": "num"}
+{"id": "F146", "ch": "9 Symmetry", "src": "fegp109 p10 Q6b", "q": "How many lines of symmetry does this shape have? A triangle with equal sides and equal angles.", "a": "3", "kind": "num"}
+{"id": "F147", "ch": "9 Symmetry", "src": "fegp109 p10 Q6c", "q": "How many lines of symmetry does this shape have? A hexagon with equal sides and equal angles.", "a": "6", "kind": "num"}
+{"id": "F148", "ch": "9 Symmetry", "src": "fegp109 p22 Q4", "q": "In a figure, 60° is the smallest angle of symmetry. What are the other angles of symmetry of this figure?", "a": "120, 180, 240, 300, 360", "kind": "set"}
+{"id": "F149", "ch": "9 Symmetry", "src": "fegp109 p22 Q5", "q": "In a figure, 60° is an angle of symmetry. The figure has two angles of symmetry less than 60°. What is its smallest angle of symmetry?", "a": "20", "kind": "num"}
+{"id": "F150", "ch": "9 Symmetry", "src": "fegp109 p22 Q6a", "q": "Can we have a figure with rotational symmetry whose smallest angle of symmetry is 45°?", "a": "yes", "kind": "bool"}
+{"id": "F151", "ch": "9 Symmetry", "src": "fegp109 p22 Q6b", "q": "Can we have a figure with rotational symmetry whose smallest angle of symmetry is 17°?", "a": "no", "kind": "bool"}
+{"id": "F152", "ch": "9 Symmetry", "src": "fegp109 p23 Q11", "q": "How many lines of symmetry and angles of symmetry does Ashoka Chakra have?", "a": "24, 24", "kind": "seq"}
+{"id": "F153", "ch": "10 The Other Side of Zero", "src": "fegp110 p4 Q1", "q": "You start from Floor + 2 and press – 3 in the lift. Where will you reach?", "a": "-1", "kind": "num"}
+{"id": "F154", "ch": "10 The Other Side of Zero", "src": "fegp110 p4 Q2a", "q": "Evaluate these expressions: (+ 1) + (+ 4)", "a": "5", "kind": "num"}
+{"id": "F155", "ch": "10 The Other Side of Zero", "src": "fegp110 p4 Q2b", "q": "Evaluate these expressions: (+ 4) + (+ 1)", "a": "5", "kind": "num"}
+{"id": "F156", "ch": "10 The Other Side of Zero", "src": "fegp110 p4 Q2c", "q": "Evaluate these expressions: (+ 4) + (– 3)", "a": "1", "kind": "num"}
+{"id": "F157", "ch": "10 The Other Side of Zero", "src": "fegp110 p4 Q2d", "q": "Evaluate these expressions: (– 1) + (+ 2)", "a": "1", "kind": "num"}
+{"id": "F158", "ch": "10 The Other Side of Zero", "src": "fegp110 p4 Q2e", "q": "Evaluate these expressions: (– 1) + (+ 1)", "a": "0", "kind": "num"}
+{"id": "F159", "ch": "10 The Other Side of Zero", "src": "fegp110 p4 Q2f", "q": "Evaluate these expressions: 0 + (+ 2)", "a": "2", "kind": "num"}
+{"id": "F160", "ch": "10 The Other Side of Zero", "src": "fegp110 p4 Q2g", "q": "Evaluate these expressions: 0 + (– 2)", "a": "-2", "kind": "num"}
+{"id": "F161", "ch": "10 The Other Side of Zero", "src": "fegp110 p6 Q1a", "q": "Compare the following numbers and fill in the box with < or >: – 2 ☐ +5", "a": "<", "kind": "symbol"}
+{"id": "F162", "ch": "10 The Other Side of Zero", "src": "fegp110 p6 Q1b", "q": "Compare the following numbers and fill in the box with < or >: – 5 ☐ + 4", "a": "<", "kind": "symbol"}
+{"id": "F163", "ch": "10 The Other Side of Zero", "src": "fegp110 p6 Q1c", "q": "Compare the following numbers and fill in the box with < or >: – 5 ☐ – 3", "a": "<", "kind": "symbol"}
+{"id": "F164", "ch": "10 The Other Side of Zero", "src": "fegp110 p6 Q1d", "q": "Compare the following numbers and fill in the box with < or >: + 6 ☐ – 6", "a": ">", "kind": "symbol"}
+{"id": "F165", "ch": "10 The Other Side of Zero", "src": "fegp110 p6 Q1e", "q": "Compare the following numbers and fill in the box with < or >: 0 ☐ – 4", "a": ">", "kind": "symbol"}
+{"id": "F166", "ch": "10 The Other Side of Zero", "src": "fegp110 p6 Q1f", "q": "Compare the following numbers and fill in the box with < or >: 0 ☐ + 4", "a": "<", "kind": "symbol"}
+{"id": "F167", "ch": "10 The Other Side of Zero", "src": "fegp110 p6 Q2a", "q": "Compare the numbers and fill in the box with < or >: – 10 ☐ – 12", "a": ">", "kind": "symbol"}
+{"id": "F168", "ch": "10 The Other Side of Zero", "src": "fegp110 p6 Q2b", "q": "Compare the numbers and fill in the box with < or >: + 17 ☐ – 10", "a": ">", "kind": "symbol"}
+{"id": "F169", "ch": "10 The Other Side of Zero", "src": "fegp110 p6 Q2c", "q": "Compare the numbers and fill in the box with < or >: 0 ☐ – 20", "a": ">", "kind": "symbol"}
+{"id": "F170", "ch": "10 The Other Side of Zero", "src": "fegp110 p6 Q2d", "q": "Compare the numbers and fill in the box with < or >: + 9 ☐ – 9", "a": ">", "kind": "symbol"}
+{"id": "F171", "ch": "10 The Other Side of Zero", "src": "fegp110 p6 Q2e", "q": "Compare the numbers and fill in the box with < or >: – 25 ☐ – 7", "a": "<", "kind": "symbol"}
+{"id": "F172", "ch": "10 The Other Side of Zero", "src": "fegp110 p6 Q2f", "q": "Compare the numbers and fill in the box with < or >: + 15 ☐ – 17", "a": ">", "kind": "symbol"}
+{"id": "F173", "ch": "10 The Other Side of Zero", "src": "fegp110 p13 Q3", "q": "Is 2 > – 3?", "a": "yes", "kind": "bool"}
+{"id": "F174", "ch": "10 The Other Side of Zero", "src": "fegp110 p13 Q3", "q": "Is – 2 < 3?", "a": "yes", "kind": "bool"}
+{"id": "F175", "ch": "10 The Other Side of Zero", "src": "fegp110 p13 Q4a", "q": "What is – 5 + 0?", "a": "-5", "kind": "num"}
+{"id": "F176", "ch": "10 The Other Side of Zero", "src": "fegp110 p13 Q4b", "q": "What is 7 + (– 7)?", "a": "0", "kind": "num"}
+{"id": "F177", "ch": "10 The Other Side of Zero", "src": "fegp110 p13 Q4c", "q": "What is – 10 + 20?", "a": "10", "kind": "num"}
+{"id": "F178", "ch": "10 The Other Side of Zero", "src": "fegp110 p13 Q4d", "q": "What is 10 – 20?", "a": "-10", "kind": "num"}
+{"id": "F179", "ch": "10 The Other Side of Zero", "src": "fegp110 p13 Q4e", "q": "What is 7 – (– 7)?", "a": "14", "kind": "num"}
+{"id": "F180", "ch": "10 The Other Side of Zero", "src": "fegp110 p13 Q4f", "q": "What is – 8 – (– 10)?", "a": "2", "kind": "num"}
+{"id": "F181", "ch": "10 The Other Side of Zero", "src": "fegp110 p14", "q": "Use unmarked number lines to evaluate these expressions: – 125 + (– 30)", "a": "-155", "kind": "num"}
+{"id": "F182", "ch": "10 The Other Side of Zero", "src": "fegp110 p14", "q": "Use unmarked number lines to evaluate these expressions: + 105 – (– 55)", "a": "160", "kind": "num"}
+{"id": "F183", "ch": "10 The Other Side of Zero", "src": "fegp110 p14", "q": "Use unmarked number lines to evaluate these expressions: + 80 – (– 150)", "a": "230", "kind": "num"}
+{"id": "F184", "ch": "10 The Other Side of Zero", "src": "fegp110 p14", "q": "Use unmarked number lines to evaluate these expressions: – 99 – (– 200)", "a": "101", "kind": "num"}
+{"id": "F185", "ch": "10 The Other Side of Zero", "src": "fegp110 p16 Q1a", "q": "Complete the additions using tokens: (+ 6) + (+ 4)", "a": "10", "kind": "num"}
+{"id": "F186", "ch": "10 The Other Side of Zero", "src": "fegp110 p16 Q1b", "q": "Complete the additions using tokens: (– 3) + (– 2)", "a": "-5", "kind": "num"}
+{"id": "F187", "ch": "10 The Other Side of Zero", "src": "fegp110 p16 Q1c", "q": "Complete the additions using tokens: (+ 5) + (– 7)", "a": "-2", "kind": "num"}
+{"id": "F188", "ch": "10 The Other Side of Zero", "src": "fegp110 p16 Q1d", "q": "Complete the additions using tokens: (– 2) + (+ 6)", "a": "4", "kind": "num"}
+{"id": "F189", "ch": "10 The Other Side of Zero", "src": "fegp110 p17 Q1a", "q": "Evaluate the following differences using tokens: (+ 10) – (+ 7)", "a": "3", "kind": "num"}
+{"id": "F190", "ch": "10 The Other Side of Zero", "src": "fegp110 p17 Q1b", "q": "Evaluate the following differences using tokens: (– 8) – (– 4)", "a": "-4", "kind": "num"}
+{"id": "F191", "ch": "10 The Other Side of Zero", "src": "fegp110 p17 Q1c", "q": "Evaluate the following differences using tokens: (– 9) – (– 4)", "a": "-5", "kind": "num"}
+{"id": "F192", "ch": "10 The Other Side of Zero", "src": "fegp110 p17 Q1d", "q": "Evaluate the following differences using tokens: (+ 9) – (+ 12)", "a": "-3", "kind": "num"}
+{"id": "F193", "ch": "10 The Other Side of Zero", "src": "fegp110 p17 Q1e", "q": "Evaluate the following differences using tokens: (– 5) – (– 7)", "a": "2", "kind": "num"}
+{"id": "F194", "ch": "10 The Other Side of Zero", "src": "fegp110 p17 Q1f", "q": "Evaluate the following differences using tokens: (– 2) – (– 6)", "a": "4", "kind": "num"}
+{"id": "F195", "ch": "10 The Other Side of Zero", "src": "fegp110 p17 Q2b", "q": "Complete the subtractions: (+ 10) – (+ 13)", "a": "-3", "kind": "num"}
+{"id": "F196", "ch": "10 The Other Side of Zero", "src": "fegp110 p17 Q2c", "q": "Complete the subtractions: (– 7) – (– 9)", "a": "2", "kind": "num"}
+{"id": "F197", "ch": "10 The Other Side of Zero", "src": "fegp110 p17 Q2d", "q": "Complete the subtractions: (+ 3) – (+ 8)", "a": "-5", "kind": "num"}
+{"id": "F198", "ch": "10 The Other Side of Zero", "src": "fegp110 p17 Q2e", "q": "Complete the subtractions: (– 2) – (– 7)", "a": "5", "kind": "num"}
+{"id": "F199", "ch": "10 The Other Side of Zero", "src": "fegp110 p17 Q2f", "q": "Complete the subtractions: (+ 3) – (+ 15)", "a": "-12", "kind": "num"}
+{"id": "F200", "ch": "10 The Other Side of Zero", "src": "fegp110 p18 Q1", "q": "Try to subtract: – 3 – (+ 5). What is the result?", "a": "-8", "kind": "num"}
+{"id": "F201", "ch": "10 The Other Side of Zero", "src": "fegp110 p18 Q2a", "q": "Evaluate the following using tokens: (– 3) – (+ 10)", "a": "-13", "kind": "num"}
+{"id": "F202", "ch": "10 The Other Side of Zero", "src": "fegp110 p18 Q2b", "q": "Evaluate the following using tokens: (+ 8) – (– 7)", "a": "15", "kind": "num"}
+{"id": "F203", "ch": "10 The Other Side of Zero", "src": "fegp110 p18 Q2c", "q": "Evaluate the following using tokens: (– 5) – (+ 9)", "a": "-14", "kind": "num"}
+{"id": "F204", "ch": "10 The Other Side of Zero", "src": "fegp110 p18 Q2d", "q": "Evaluate the following using tokens: (– 9) – (+ 10)", "a": "-19", "kind": "num"}
+{"id": "F205", "ch": "10 The Other Side of Zero", "src": "fegp110 p18 Q2e", "q": "Evaluate the following using tokens: (+ 6) – (– 4)", "a": "10", "kind": "num"}
+{"id": "F206", "ch": "10 The Other Side of Zero", "src": "fegp110 p18 Q2f", "q": "Evaluate the following using tokens: (– 2) – (+ 7)", "a": "-9", "kind": "num"}
+{"id": "F207", "ch": "10 The Other Side of Zero", "src": "fegp110 p19 Q1", "q": "Suppose you start with ₹0 in your bank account, and then you have credits of ₹30, ₹40, and ₹50, and debits of ₹40, ₹50, and ₹60. What is your bank account balance now?", "a": "-30", "kind": "num"}
+{"id": "F208", "ch": "10 The Other Side of Zero", "src": "fegp110 p19 Q2", "q": "Suppose you start with ₹0 in your bank account, and then you have debits of ₹1, 2, 4, 8, 16, 32, 64, and 128, and then a single credit of ₹256. What is your bank account balance now?", "a": "1", "kind": "num"}
+{"id": "F209", "ch": "10 The Other Side of Zero", "src": "fegp110 p24 Q1a", "q": "Write all the integers between the given pairs, in increasing order: 0 and – 7", "a": "-6, -5, -4, -3, -2, -1", "kind": "seq"}
+{"id": "F210", "ch": "10 The Other Side of Zero", "src": "fegp110 p24 Q1b", "q": "Write all the integers between the given pairs, in increasing order: – 4 and 4", "a": "-3, -2, -1, 0, 1, 2, 3", "kind": "seq"}
+{"id": "F211", "ch": "10 The Other Side of Zero", "src": "fegp110 p24 Q1c", "q": "Write all the integers between the given pairs, in increasing order: – 8 and – 15", "a": "-14, -13, -12, -11, -10, -9", "kind": "seq"}
+{"id": "F212", "ch": "10 The Other Side of Zero", "src": "fegp110 p24 Q1d", "q": "Write all the integers between the given pairs, in increasing order: – 30 and – 23", "a": "-29, -28, -27, -26, -25, -24", "kind": "seq"}
+{"id": "F213", "ch": "10 The Other Side of Zero", "src": "fegp110 p24 Q4", "q": "Solve: 8 – 13", "a": "-5", "kind": "num"}
+{"id": "F214", "ch": "10 The Other Side of Zero", "src": "fegp110 p24 Q4", "q": "Solve: (– 8) – (13)", "a": "-21", "kind": "num"}
+{"id": "F215", "ch": "10 The Other Side of Zero", "src": "fegp110 p24 Q4", "q": "Solve: (– 13) – (– 8)", "a": "-5", "kind": "num"}
+{"id": "F216", "ch": "10 The Other Side of Zero", "src": "fegp110 p24 Q4", "q": "Solve: (– 13) + (– 8)", "a": "-21", "kind": "num"}
+{"id": "F217", "ch": "10 The Other Side of Zero", "src": "fegp110 p24 Q4", "q": "Solve: 8 + (– 13)", "a": "-5", "kind": "num"}
+{"id": "F218", "ch": "10 The Other Side of Zero", "src": "fegp110 p24 Q4", "q": "Solve: (– 8) – (– 13)", "a": "5", "kind": "num"}
+{"id": "F219", "ch": "10 The Other Side of Zero", "src": "fegp110 p24 Q4", "q": "Solve: (13) – 8", "a": "5", "kind": "num"}
+{"id": "F220", "ch": "10 The Other Side of Zero", "src": "fegp110 p24 Q4", "q": "Solve: 13 – (– 8)", "a": "21", "kind": "num"}
+{"id": "F221", "ch": "10 The Other Side of Zero", "src": "fegp110 p25 Q6a", "q": "Complete the following sequence: (– 40), (– 34), (– 28), (– 22), _____, ______, ______", "a": "-16, -10, -4", "kind": "seq"}
+{"id": "F222", "ch": "10 The Other Side of Zero", "src": "fegp110 p25 Q6b", "q": "Complete the following sequence: 3, 4, 2, 5, 1, 6, 0, 7, _____, _____, _____", "a": "-1, 8, -2", "kind": "seq"}
+{"id": "F223", "ch": "10 The Other Side of Zero", "src": "fegp110 p25 Q6c", "q": "Complete the following sequence: _____, ______, 12, 6, 1, (– 3), (– 6), _____, ______, ______", "a": "27, 19, -8, -9, -9", "kind": "seq"}
+{"id": "F224", "ch": "10 The Other Side of Zero", "src": "fegp110 p17 Q2a", "q": "Complete the subtractions: (– 5) – (– 7)", "a": "2", "kind": "num"}
+{"id": "F225", "ch": "3 Number Play", "src": "fegp103 p10 Q1", "q": "Pratibha uses the digits ‘4’, ‘7’, ‘3’ and ‘2’, and makes the smallest and largest 4-digit numbers with them. What is the difference between these two numbers?", "a": "5085", "kind": "num"}
