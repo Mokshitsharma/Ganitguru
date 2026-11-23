@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GanitGuru</title>
+<style>
+  :root {
+    --bg: #f6f4ef; --card: #ffffff; --ink: #1f2430; --muted: #6b7280; --line: #e5e1d8;
+    --accent: #1d6b5f; --accent-ink: #ffffff; --bad: #c0392b; --bad-bg: #fdecea; --good: #1e7d3a;
+    --good-bg: #e8f5ec; --warn: #9a6700; --warn-bg: #fff6dc; --star: #e5a50a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #15171c; --card: #1e2128; --ink: #e8e6e1; --muted: #9aa0aa; --line: #2e323b;
+      --accent: #3fa58f; --accent-ink: #0d1412; --bad: #ff7b6e; --bad-bg: #3a1f1d; --good: #6fd08c;
+      --good-bg: #17301f; --warn: #f2c14e; --warn-bg: #352b12; --star: #f2c14e; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Devanagari", sans-serif; }
+  main { max-width: 980px; margin: 0 auto; padding: 16px; }
+  header { display: flex; align-items: baseline; gap: 10px; margin: 8px 0 16px; }
+  header h1 { font-size: 1.5rem; margin: 0; }
+  header span { color: var(--muted); font-size: .95rem; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; margin-bottom: 14px; }
+  label { display: block; font-weight: 600; margin: 10px 0 6px; font-size: .95rem; }
+  input[type=text], textarea, select { width: 100%; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px;
+    background: var(--bg); color: var(--ink); font: inherit; }
+  textarea { min-height: 64px; resize: vertical; }
+  .drop { border: 2px dashed var(--line); border-radius: 12px; padding: 18px; text-align: center; cursor: pointer; }
+  .drop img { max-width: 100%; max-height: 260px; border-radius: 8px; margin-top: 10px; }
+  .row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
+  @media (max-width: 600px) { .row { grid-template-columns: 1fr; } }
+  button { margin-top: 14px; width: 100%; padding: 13px; border: 0; border-radius: 12px; background: var(--accent);
+    color: var(--accent-ink); font: 600 1.05rem system-ui, sans-serif; cursor: pointer; }
+  button:disabled { opacity: .6; cursor: wait; }
+  .or { text-align: center; color: var(--muted); margin: 8px 0 0; font-size: .9rem; }
+  .results { display: grid; gap: 14px; }
+  .results.two { grid-template-columns: 1fr 1fr; }
+  @media (max-width: 760px) { .results.two { grid-template-columns: 1fr; } }
+  h2 { font-size: 1.1rem; margin: 0 0 10px; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  h3 { font-size: .95rem; margin: 14px 0 6px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+  .pill { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: .8rem; font-weight: 600; }
+  .pill.good { background: var(--good-bg); color: var(--good); }
+  .pill.bad { background: var(--bad-bg); color: var(--bad); }
+  .pill.warn { background: var(--warn-bg); color: var(--warn); }
+  .stars { color: var(--star); font-size: 1.35rem; letter-spacing: 2px; }
+  .bars { display: grid; grid-template-columns: auto 1fr auto; gap: 4px 10px; align-items: center; font-size: .88rem; }
+  .bar { height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
+  .bar i { display: block; height: 100%; background: var(--accent); }
+  ol.steps { margin: 0; padding-left: 0; list-style: none; counter-reset: s; }
+  ol.steps li { counter-increment: s; padding: 6px 10px 6px 38px; position: relative; border-radius: 8px; margin: 3px 0;
+    font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: .95rem; overflow-wrap: anywhere; }
+  ol.steps li::before { content: counter(s); position: absolute; left: 10px; color: var(--muted); }
+  ol.steps li.wrong { background: var(--bad-bg); color: var(--bad); border-left: 4px solid var(--bad); }
+  ol.steps li.wrong::after { content: "✗ first mistake"; display: block; font: 600 .78rem system-ui, sans-serif; }
+  .answer { font-size: 1.15rem; font-weight: 700; }
+  .feedback { background: var(--bg); border-radius: 10px; padding: 12px; }
+  .muted { color: var(--muted); font-size: .88rem; }
+  .agree { padding: 10px 14px; border-radius: 10px; font-weight: 600; }
+  .error { color: var(--bad); }
+  .unchecked { margin-top: 8px; padding: 10px 12px; border-radius: 10px; background: var(--warn-bg); color: var(--warn);
+    border-left: 4px solid var(--warn); font-weight: 600; font-size: .92rem; }
+  .history { font-size: .9rem; }
+  .spark { display: flex; align-items: flex-end; gap: 3px; height: 48px; margin-top: 6px; }
+  .spark i { flex: 1; background: var(--accent); border-radius: 3px 3px 0 0; min-width: 4px; }
+</style>
+</head>
+<body>
+<main>
+  <header><h1>GanitGuru</h1><span>your maths teacher · Class 6–8</span></header>
+
+  <form class="card" id="form">
+    <label for="question">Question</label>
+    <textarea id="question" name="question" placeholder="e.g. Evaluate: 3/4 + 5/6"></textarea>
+    <label for="steps">Your working <span class="muted">(optional, one step per line)</span></label>
+    <textarea id="steps" name="student_steps" rows="4" placeholder="3/4 + 5/6 = 9/12 + 10/12&#10;= 19/12"></textarea>
+    <label for="answer">Your answer <span class="muted">(optional)</span></label>
+    <input id="answer" name="student_answer" type="text" placeholder="e.g. 19/12">
+    <div id="photoBlock" hidden>
+      <p class="or">or add a photo of your notebook</p>
+      <div class="drop" id="drop">
+        <div id="dropText">Tap to take a photo or choose one</div>
+        <input id="file" name="image" type="file" accept="image/*" capture="environment" hidden>
+        <img id="preview" alt="" hidden>
+      </div>
+    </div>
+    <div class="row">
+      <div><label for="engine">Teacher</label>
+        <select id="engine" name="engine">
+          <option value="scratch">GanitGuru (offline)</option>
+          <option value="api">GanitGuru (online)</option>
+          <option value="both">Compare both</option>
+        </select></div>
+      <div><label for="lang">Language</label>
+        <select id="lang" name="lang"><option value="en">English</option><option value="hi">हिन्दी</option></select></div>
+      <div><label for="sid">Student ID (optional)</label><input id="sid" name="student_id" type="text" placeholder="e.g. 6B-14"></div>
+    </div>
+    <button id="go" type="submit">Check my work</button>
+  </form>
+
+  <div id="out" class="results"></div>
+  <div id="hist" class="card history" hidden></div>
+</main>
+
+<script>
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
+const file = $("#file");
+let visionOn = false;  // text-only unless the server says photos are enabled (ENABLE_VISION=true)
+fetch("/health").then((r) => r.json()).then((h) => { visionOn = !!h.vision_enabled; $("#photoBlock").hidden = !visionOn; })
+  .catch(() => {});
+try { const s = localStorage.getItem("gg_sid"); if (s) $("#sid").value = s; } catch (e) {}
+
+$("#drop").onclick = () => file.click();
+file.onchange = () => {
+  const f = file.files[0];
+  if (!f) return;
+  const img = $("#preview");
+  img.src = URL.createObjectURL(f); img.hidden = false;
+  $("#dropText").textContent = f.name;
+};
+
+function stars(score) {
+  const s = Math.round(score) / 2; let out = "";
+  for (let i = 1; i <= 5; i++) out += s >= i ? "★" : (s >= i - 0.5 ? "⯪" : "☆");
+  return `<span class="stars" aria-label="${score} out of 10">${out}</span> <b>${score}</b>/10`;
+}
+
+function render(r, title) {
+  if (r.error) return `<section class="card"><h2>${esc(title)}</h2><p class="error">${esc(r.error)}</p></section>`;
+  const ic = r.image_check, hw = r.handwriting, ex = r.extracted, so = r.solution, ev = r.evaluation, m = r.meta;
+  let h = `<section class="card"><h2><span>${esc(title)}</span>`;
+  if (ev.student_correct === true) h += `<span class="pill good">Correct · ${esc(ev.marks)}</span>`;
+  else if (ev.student_correct === false) h += `<span class="pill bad">Needs correction · ${esc(ev.marks)}</span>`;
+  h += `</h2>`;
+  if (ic && (!ic.valid || ic.issues.length)) {
+    h += `<p><span class="pill ${ic.valid ? "warn" : "bad"}">Photo: ${ic.issues.length ? esc(ic.issues.join(", ")) : "ok"}</span></p>`;
+  }
+  if (hw) {
+    h += `<h3>Handwriting</h3><div>${stars(hw.score_10)}</div><div class="bars" style="margin-top:8px">`;
+    for (const k of ["legibility", "size_consistency", "alignment", "spacing", "neatness"]) {
+      h += `<span>${k.replace("_", " ")}</span><span class="bar"><i style="width:${hw[k] * 10}%"></i></span><span>${hw[k]}</span>`;
+    }
+    h += `</div><p class="muted">${esc(hw.feedback)}</p>`;
+  }
+  if (ex.question) h += `<h3>Question</h3><div>${esc(ex.question)}</div>`;
+  if (ex.student_steps && ex.student_steps.length) {
+    h += `<h3>Your steps</h3><ol class="steps">`;
+    ex.student_steps.forEach((s, i) => { h += `<li class="${ev.first_wrong_step === i + 1 ? "wrong" : ""}">${esc(s)}</li>`; });
+    h += `</ol>`;
+  }
+  if (so.steps && so.steps.length) {
+    h += `<h3>Solution${so.chapter ? ` · ${esc(so.chapter)}${so.class ? ` (Class ${so.class})` : ""}` : ""}</h3><ol class="steps">`;
+    so.steps.forEach((s) => { h += `<li>${esc(s)}</li>`; });
+    h += `</ol>`;
+  }
+  if (so.final_answer) {
+    h += `<h3>Answer</h3><div class="answer">${esc(so.final_answer)}</div>`;
+    if (m.answer_verified_by === "none") {
+      h += `<div class="unchecked" role="note">${m.lang === "hi"
+        ? "⚠ यह उत्तर जाँचा नहीं गया है। यह गलत हो सकता है: किताब या शिक्षक से मिलान करो।"
+        : "⚠ This answer is not checked. It may be wrong: compare it with your book or ask your teacher."}</div>`;
+    } else {
+      h += `<p class="muted">${m.answer_verified_by === "sympy" ? "✓ checked by GanitGuru's calculator" : "✓ checked by a second model"}
+        ${m.model_confident ? "" : " · the teacher's first answer was corrected"}</p>`;
+    }
+  }
+  if (ev.teacher_feedback) h += `<h3>Teacher says</h3><div class="feedback">${esc(ev.teacher_feedback)}</div>`;
+  if (ev.hint_for_next_time) h += `<p><b>Next time:</b> ${esc(ev.hint_for_next_time)}</p>`;
+  h += `<p class="muted">${esc(m.engine)}${m.model ? " · " + esc(m.model) : ""}${m.latency_s != null ? " · " + m.latency_s + " s" : ""}</p>`;
+  return h + `</section>`;
+}
+
+async function loadHistory(sid) {
+  if (!sid) { $("#hist").hidden = true; return; }
+  try {
+    const t = await (await fetch(`/students/${encodeURIComponent(sid)}/handwriting`)).json();
+    if (!t.count) { $("#hist").hidden = true; return; }
+    const bars = t.scores.slice(-30).map((s) => `<i style="height:${Math.max(4, s.score * 10)}%" title="${s.score}"></i>`).join("");
+    $("#hist").innerHTML = `<b>Handwriting over time</b> · ${t.count} checks · average ${t.average}/10 · latest ${t.latest}/10<div class="spark">${bars}</div>`;
+    $("#hist").hidden = false;
+  } catch (e) { $("#hist").hidden = true; }
+}
+
+$("#form").onsubmit = async (e) => {
+  e.preventDefault();
+  const fd = new FormData();
+  const photo = visionOn && file.files[0];
+  if (photo) fd.append("image", photo);
+  const question = $("#question").value.trim(); if (question) fd.append("question", question);
+  const steps = $("#steps").value.trim(); if (steps) fd.append("student_steps", steps);
+  const answer = $("#answer").value.trim(); if (answer) fd.append("student_answer", answer);
+  if (!photo && !question) { $("#out").innerHTML = `<div class="card error">Type the question first.</div>`; return; }
+  const engine = $("#engine").value, sid = $("#sid").value.trim();
+  fd.append("engine", engine); fd.append("lang", $("#lang").value); if (sid) fd.append("student_id", sid);
+  try { localStorage.setItem("gg_sid", sid); } catch (err) {}
+  const go = $("#go"); go.disabled = true; go.textContent = "Checking…";
+  $("#out").className = "results"; $("#out").innerHTML = "";
+  try {
+    const res = await fetch("/evaluate", {method: "POST", body: fd});
+    const data = await res.json();
+    if (!res.ok && !data.error) throw new Error(typeof data.detail === "string" ? data.detail : res.statusText);
+    if (engine === "both") {
+      const a = data.agreement;
+      $("#out").className = "results two";
+      $("#out").innerHTML = (a ? `<div class="agree card" style="grid-column:1/-1">${a.agree ? "✓ Both teachers agree"
+        : "⚠ The two teachers disagree" + (a.same_final_answer ? " on the marking" : " on the answer")}</div>` : "")
+        + render(data.scratch, "Offline teacher") + render(data.api, "Online teacher");
+    } else {
+      $("#out").innerHTML = render(data, engine === "api" ? "Online teacher" : "Offline teacher");
+    }
+    loadHistory(sid);
+  } catch (err) {
+    $("#out").innerHTML = `<div class="card error">Something went wrong: ${esc(err.message)}</div>`;
+  } finally { go.disabled = false; go.textContent = "Check my work"; }
+};
+loadHistory($("#sid").value.trim());
+</script>
+</body>
+</html>

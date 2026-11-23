@@ -1,0 +1,63 @@
+# Engine 2 providers, tried in this order. Edit freely.
+# Model entries are matched against each provider's live /models list at startup, in order.
+# Entries may be exact ids or shell-style patterns (* and ?). No model id is hard-coded in code.
+# Groq's vision lineup changes often: if startup reports "no vision model", run
+#   python -m ganitguru.engine2.providers --list
+# and put a current id at the top of groq.vision.
+
+providers:
+  - name: groq
+    base_url: https://api.groq.com/openai/v1
+    env_key: GROQ_API_KEY
+    json_mode: true            # supports response_format={"type": "json_object"}
+    max_image_bytes: 3500000   # base64 payload limit is 4 MB; keep a margin
+    max_image_side: 1600
+    vision:
+      - meta-llama/llama-4-scout-17b-16e-instruct
+      - meta-llama/llama-4-maverick-17b-128e-instruct
+      - "*llama-4*"
+      - "*vision*"
+    text:
+      - llama-3.3-70b-versatile
+      - "openai/gpt-oss-120b"
+      - "openai/gpt-oss-*"
+      - "*llama-3.3*"
+      - "*llama*"
+
+  - name: gemini
+    base_url: https://generativelanguage.googleapis.com/v1beta/openai/
+    env_key: GEMINI_API_KEY
+    json_mode: true
+    max_image_bytes: 6000000
+    max_image_side: 2000
+    vision:
+      - models/gemini-2.5-flash
+      - gemini-2.5-flash
+      - "*gemini-*-flash"
+      - "*gemini-*flash*"
+    text:
+      - models/gemini-2.5-flash
+      - gemini-2.5-flash
+      - "*gemini-*flash*"
+
+  - name: openrouter
+    base_url: https://openrouter.ai/api/v1
+    env_key: OPENROUTER_API_KEY
+    json_mode: false           # varies by upstream model; we validate with Pydantic and re-ask
+    max_image_bytes: 4000000
+    max_image_side: 1600
+    vision:
+      - "meta-llama/llama-4-scout:free"
+      - "google/gemini-2.5-flash"
+      - "*:free"               # only models whose metadata lists image input are considered
+    text:
+      - "meta-llama/llama-3.3-70b-instruct:free"
+      - "*:free"
+
+retry:
+  attempts_per_provider: 3
+  backoff_s: [1, 3, 8]
+  timeout_s: 60
+
+blend:
+  local_handwriting_weight: 0.6   # final handwriting = 0.6 * OpenCV rater + 0.4 * LLM opinion

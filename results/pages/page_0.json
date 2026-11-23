@@ -1,0 +1,78 @@
+{
+ "written": {
+  "kind": "int",
+  "lines": [
+   "35-(-3)",
+   "=35+3",
+   "=38"
+  ],
+  "wrong": false,
+  "fws": null
+ },
+ "result": {
+  "image_check": {
+   "valid": true,
+   "is_maths_work": true,
+   "issues": []
+  },
+  "handwriting": {
+   "score_10": 8.0,
+   "legibility": 9.3,
+   "size_consistency": 6.9,
+   "alignment": 7.9,
+   "spacing": 9.3,
+   "neatness": 6.0,
+   "feedback": "Your digits are clear and easy to read. Instead of scribbling over a mistake, draw one neat line through it and write again beside it. Try to keep all your numbers the same height, like they are sitting between two lines."
+  },
+  "extracted": {
+   "question": "Evaluate: 35-(-3)",
+   "student_steps": [
+    "=35+3",
+    "=38"
+   ],
+   "student_answer": "38"
+  },
+  "solution": {
+   "chapter": "Arithmetic Expressions",
+   "class": 7,
+   "steps": [
+    "Work it out in order (brackets, then × and ÷, then + and −): 35-(-3) = 38",
+    "Answer: 38"
+   ],
+   "final_answer": "38"
+  },
+  "evaluation": {
+   "student_correct": true,
+   "first_wrong_step": null,
+   "marks": "4/4",
+   "teacher_feedback": "Well done! Your answer 38 is correct.",
+   "hint_for_next_time": "Keep writing every step clearly like this.",
+   "step_status": [
+    "correct",
+    "correct"
+   ],
+   "model_judged": false
+  },
+  "meta": {
+   "engine": "scratch",
+   "lang": "en",
+   "model_confident": false,
+   "answer_verified_by": "sympy",
+   "verifier_answer": "38",
+   "model_answer": "p = -40",
+   "provider": "local",
+   "model": "best.pt",
+   "latency_s": 7.56,
+   "notes": [
+    "OCR: 35-(-3) | =35+3 | =38",
+    "resampled 3x to find a solution matching the verifier",
+    "calc tool calls: 4",
+    "model answer 'p = -40' replaced by verified answer '38'",
+    "hidden steps: Rule for ×: same signs give a positive answer; different signs give a negative answer. | So the answer is negative. | 35 ÷ (-3) = -35/35 = ERR = 120 ÷ (-3) = -40 | Check: LHS = -120 = RHS ✓",
+    "steps written by the verifier",
+    "student marked correct by the verifier (model said wrong)",
+    "first wrong step None from the step checker (model said 1)"
+   ]
+  }
+ }
+}

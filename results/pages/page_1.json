@@ -1,0 +1,75 @@
+{
+ "written": {
+  "kind": "int",
+  "lines": [
+   "24-(-39)",
+   "=24-39",
+   "=-15"
+  ],
+  "wrong": true,
+  "fws": 1
+ },
+ "result": {
+  "image_check": {
+   "valid": true,
+   "is_maths_work": true,
+   "issues": []
+  },
+  "handwriting": {
+   "score_10": 8.0,
+   "legibility": 8.8,
+   "size_consistency": 7.1,
+   "alignment": 8.3,
+   "spacing": 9.5,
+   "neatness": 5.7,
+   "feedback": "Your spacing between steps is very good. Instead of scribbling over a mistake, draw one neat line through it and write again beside it."
+  },
+  "extracted": {
+   "question": "Evaluate: 24-(-39)",
+   "student_steps": [
+    "=24-39",
+    "x=-15"
+   ],
+   "student_answer": "-15"
+  },
+  "solution": {
+   "chapter": "Arithmetic Expressions",
+   "class": 7,
+   "steps": [
+    "Subtracting (-39) is the same as adding its opposite 39.",
+    "24 − (-39) = 24 + 39",
+    "Both numbers have the same sign: add their sizes and keep the sign.",
+    "24 + 39 = 63"
+   ],
+   "final_answer": "63"
+  },
+  "evaluation": {
+   "student_correct": false,
+   "first_wrong_step": 1,
+   "marks": "0/4",
+   "teacher_feedback": "Good effort! In step 1, subtracting -39 was written as subtracting 39. Subtracting a negative number means adding: 24 − (-39) = 24 + 39. The correct answer is 63.",
+   "hint_for_next_time": "Remember: minus of a minus becomes plus.",
+   "step_status": [
+    "wrong",
+    "unparseable"
+   ],
+   "model_judged": false
+  },
+  "meta": {
+   "engine": "scratch",
+   "lang": "en",
+   "model_confident": true,
+   "answer_verified_by": "sympy",
+   "verifier_answer": "63",
+   "model_answer": "63",
+   "provider": "local",
+   "model": "best.pt",
+   "latency_s": 2.82,
+   "notes": [
+    "OCR: 24-(-39) | =24-39 | x=-15",
+    "resampled 1x to find a solution matching the verifier",
+    "calc tool calls: 1"
+   ]
+  }
+ }
+}

@@ -1,0 +1,25 @@
+# Weights for the overall handwriting score (vision/handwriting.py).
+# Hand-set defaults; scripts/calibrate_handwriting (vision/calibrate.py) overwrites this file
+# with weights fitted on teacher-scored sheets.
+weights:
+  legibility: 0.30
+  size_consistency: 0.20
+  alignment: 0.20
+  spacing: 0.15
+  neatness: 0.15
+bias: 0.0
+fitted_on: null   # filled in by calibration: number of sheets, CV MAE, date
+
+# Feature -> 0..10 mapping: score = 10 at `good`, 0 at `bad`, linear in between.
+ranges:
+  height_cv:        {good: 0.12, bad: 0.55}   # char height coefficient of variation in a line
+  baseline_resid:   {good: 0.06, bad: 0.35}   # baseline residual std / median char height
+  baseline_slope:   {good: 0.01, bad: 0.12}   # |slope| of fitted baseline per line
+  slant_std_deg:    {good: 6.0,  bad: 25.0}   # spread of character slants
+  word_gap_cv:      {good: 0.25, bad: 0.90}   # spacing consistency between words
+  crowding:         {good: 0.10, bad: 0.45}   # share of character gaps < 5% of line height
+  stroke_cv:        {good: 0.25, bad: 0.70}   # stroke-width variation
+  scratch_ratio:    {good: 0.00, bad: 0.15}   # ink share in dense scratch-out blobs
+  margin_std:       {good: 0.02, bad: 0.15}   # left-margin start x std / page width
+  merged_ratio:     {good: 0.05, bad: 0.40}   # very wide blobs (touching letters)
+  fill_extreme:     {good: 0.05, bad: 0.35}   # blobs that are almost solid or almost empty

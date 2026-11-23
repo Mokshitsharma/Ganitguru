@@ -1,0 +1,34 @@
+# Python / tooling
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+wandb/
+
+# Secrets
+.env
+
+# Model checkpoints (2.8 GB; rebuild with scripts\train-*.bat)
+checkpoints/
+
+# Data: generated or downloaded (rebuild with scripts\gen-data.bat, scripts\ncert.bat)
+data/corpus*/
+data/tokens*/
+data/emnist/
+data/ncert_pdfs/
+data/web_samples/
+data/ocr_preview/
+data/samples/
+data/ncert_extracted.jsonl
+data/ncert_eval_partial.jsonl
+data/*.log
+data/build_log.txt
+# Kept on purpose: data/ncert_eval.jsonl, data/test_frozen.jsonl, data/samples_synthetic_student.png
+
+# Databases (student history)
+*.db
+
+# Large binaries
+docs/demo/*.mp4
+
+# Results: JSON reports over 1 MB are listed here when they appear (none today)

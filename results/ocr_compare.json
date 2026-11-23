@@ -1,0 +1,1 @@
+{"checkpoints/ocr_v1/best.pt": {"cer": 0.0226, "line_acc": 0.8443}, "checkpoints/ocr_v2/best.pt": {"cer": 0.0034, "line_acc": 0.9753}}

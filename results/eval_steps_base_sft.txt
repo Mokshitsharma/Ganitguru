@@ -1,0 +1,47 @@
+Verifier alone (all held-out attempts, no model):
+  wrong attempts: 4066; verifier decided 2478 (60.9%), right on 2240 of those (90.4%)
+  correct attempts: 26385; falsely flagged a step as wrong: 398 (1.5%); fully checked: 1054
+  per mistake type (decided / n, accuracy when decided):
+    add_denominators            91/91    100.0%
+    area_as_perimeter          279/341   100.0%
+    carry_dropped                0/404   -
+    comp_supp_mixup            109/155   100.0%
+    decimal_places             238/292   0.0%
+    distribute_first_only       97/124   100.0%
+    double_negative            109/109   100.0%
+    hcf_as_lcm                   0/354   -
+    lcm_no_scale                 0/155   -
+    mean_wrong_count           288/353   100.0%
+    multiply_exponents          83/83    100.0%
+    percent_divided            298/298   100.0%
+    pythagoras_added            75/113   100.0%
+    sign_rule                    0/300   -
+    square_as_double           311/311   100.0%
+    transpose_sign             209/209   100.0%
+    triangle_360               291/374   100.0%
+
+Side by side on 300 wrong + 150 correct held-out attempts (checkpoints/base_sft/best.pt, 11.2 min):
+                                       model only  with verifier
+  first wrong step, wrong attempts         100.0%          94.0%
+  no wrong step, correct attempts          100.0%          99.3%
+  all attempts                             100.0%          95.8%
+  fell back to the model (unreadable step first): 265 of 450
+  per type: n | model only | with verifier
+    add_denominators            8   100.0%   100.0%
+    area_as_perimeter          24   100.0%   100.0%
+    carry_dropped              34   100.0%   100.0%
+    comp_supp_mixup             8   100.0%   100.0%
+    correct                   150   100.0%    99.3%
+    decimal_places             22   100.0%    18.2%
+    distribute_first_only       6   100.0%   100.0%
+    double_negative            10   100.0%   100.0%
+    hcf_as_lcm                 25   100.0%   100.0%
+    lcm_no_scale               13   100.0%   100.0%
+    mean_wrong_count           21   100.0%   100.0%
+    multiply_exponents          4   100.0%   100.0%
+    percent_divided            23   100.0%   100.0%
+    pythagoras_added            8   100.0%   100.0%
+    sign_rule                  28   100.0%   100.0%
+    square_as_double           21   100.0%   100.0%
+    transpose_sign             18   100.0%   100.0%
+    triangle_360               27   100.0%   100.0%

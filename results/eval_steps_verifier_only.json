@@ -1,0 +1,89 @@
+{
+ "verifier_alone": {
+  "wrong_attempts": 4066,
+  "decided": 2478,
+  "decided_correct": 2240,
+  "correct_attempts": 26385,
+  "false_wrong_flags": 0,
+  "correct_attempts_fully_checked": 1054,
+  "per_mistake": {
+   "add_denominators": {
+    "n": 91,
+    "decided": 91,
+    "decided_ok": 91
+   },
+   "area_as_perimeter": {
+    "n": 341,
+    "decided": 279,
+    "decided_ok": 279
+   },
+   "carry_dropped": {
+    "n": 404
+   },
+   "comp_supp_mixup": {
+    "n": 155,
+    "decided": 109,
+    "decided_ok": 109
+   },
+   "decimal_places": {
+    "n": 292,
+    "decided": 238,
+    "decided_ok": 0
+   },
+   "distribute_first_only": {
+    "n": 124,
+    "decided": 97,
+    "decided_ok": 97
+   },
+   "double_negative": {
+    "n": 109,
+    "decided": 109,
+    "decided_ok": 109
+   },
+   "hcf_as_lcm": {
+    "n": 354
+   },
+   "lcm_no_scale": {
+    "n": 155
+   },
+   "mean_wrong_count": {
+    "n": 353,
+    "decided": 288,
+    "decided_ok": 288
+   },
+   "multiply_exponents": {
+    "n": 83,
+    "decided": 83,
+    "decided_ok": 83
+   },
+   "percent_divided": {
+    "n": 298,
+    "decided": 298,
+    "decided_ok": 298
+   },
+   "pythagoras_added": {
+    "n": 113,
+    "decided": 75,
+    "decided_ok": 75
+   },
+   "sign_rule": {
+    "n": 300
+   },
+   "square_as_double": {
+    "n": 311,
+    "decided": 311,
+    "decided_ok": 311
+   },
+   "transpose_sign": {
+    "n": 209,
+    "decided": 209,
+    "decided_ok": 209
+   },
+   "triangle_360": {
+    "n": 374,
+    "decided": 291,
+    "decided_ok": 291
+   }
+  }
+ }
+}

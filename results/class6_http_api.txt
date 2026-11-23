@@ -1,0 +1,29 @@
+chapter            pass
+1 Patterns         7/7
+2 Angles           6/7
+3 Number Play      6/7
+4 Data             4/5
+5 Prime Time       7/8
+6 Perimeter/Area   6/7
+7 Fractions        6/7
+8 Constructions    5/5
+9 Symmetry         5/6
+10 Integers        7/7
+ALL                59/66
+marking            8/8
+
+FAILURES
+- [2 Angles] Is an angle of 120° acute, right or obtuse?
+    want 'obtuse'  got None  HTTP 503: {"error":"AllProvidersFailed: groq/openai/gpt-oss-120b try 1: rate_limit: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m83rs | gro
+- [3 Number Play] What is the place value of 7 in 47325?
+    want '7000'  got None  HTTP 503: {"error":"AllProvidersFailed: groq/openai/gpt-oss-120b try 1: rate_limit: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m83rs | gro
+- [4 Data] A tally shows 4 groups of five marks and 3 more marks. What number does it show?
+    want '23'  got None  HTTP 503: {"error":"AllProvidersFailed: groq/openai/gpt-oss-120b try 1: rate_limit: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m83rs | gro
+- [5 Prime Time] List the prime numbers between 20 and 40.
+    want '23, 29, 31, 37'  got None  HTTP 503: {"error":"AllProvidersFailed: groq/openai/gpt-oss-120b try 1: rate_limit: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m83rs | gro
+- [6 Perimeter/Area] Find the area of a square of side 9 m.
+    want '81 sq m'  got None  HTTP 503: {"error":"AllProvidersFailed: groq/openai/gpt-oss-120b try 1: rate_limit: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m83rs | gro
+- [7 Fractions] Which is greater, 3/5 or 4/7?
+    want '3/5'  got None  HTTP 503: {"error":"AllProvidersFailed: groq/openai/gpt-oss-120b try 1: rate_limit: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m83rs | gro
+- [9 Symmetry] How many lines of symmetry does a square have?
+    want '4'  got None  HTTP 503: {"error":"AllProvidersFailed: groq/openai/gpt-oss-120b try 1: rate_limit: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m83rs | gro

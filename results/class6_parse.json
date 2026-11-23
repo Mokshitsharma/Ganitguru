@@ -1,0 +1,532 @@
+{
+ "rows": [
+  {
+   "chapter": "1 Patterns",
+   "q": "What is the next number in the sequence 2, 4, 6, 8, ...?",
+   "want": "10",
+   "parsed": true,
+   "verifier": "10",
+   "ok": true
+  },
+  {
+   "chapter": "1 Patterns",
+   "q": "Find the next term: 1, 4, 9, 16, 25, ?",
+   "want": "36",
+   "parsed": true,
+   "verifier": "36",
+   "ok": true
+  },
+  {
+   "chapter": "1 Patterns",
+   "q": "What is the sum of the first 10 odd numbers?",
+   "want": "100",
+   "parsed": true,
+   "verifier": "100",
+   "ok": true
+  },
+  {
+   "chapter": "1 Patterns",
+   "q": "Find the next number: 1, 3, 6, 10, 15, ?",
+   "want": "21",
+   "parsed": true,
+   "verifier": "21",
+   "ok": true
+  },
+  {
+   "chapter": "1 Patterns",
+   "q": "What is the 10th term of the sequence 3, 7, 11, 15, ...?",
+   "want": "39",
+   "parsed": true,
+   "verifier": "39",
+   "ok": true
+  },
+  {
+   "chapter": "1 Patterns",
+   "q": "Find the next number: 1, 2, 4, 8, 16, ?",
+   "want": "32",
+   "parsed": true,
+   "verifier": "32",
+   "ok": true
+  },
+  {
+   "chapter": "1 Patterns",
+   "q": "Find the sum 1 + 2 + 3 + ... + 20.",
+   "want": "210",
+   "parsed": true,
+   "verifier": "210",
+   "ok": true
+  },
+  {
+   "chapter": "2 Angles",
+   "q": "What is the measure of a right angle in degrees?",
+   "want": "90",
+   "parsed": true,
+   "verifier": "90°",
+   "ok": true
+  },
+  {
+   "chapter": "2 Angles",
+   "q": "How many degrees are there in a straight angle?",
+   "want": "180",
+   "parsed": true,
+   "verifier": "180°",
+   "ok": true
+  },
+  {
+   "chapter": "2 Angles",
+   "q": "Two angles together make a right angle. One angle is 35°. Find the other angle.",
+   "want": "55",
+   "parsed": true,
+   "verifier": "55 °",
+   "ok": true
+  },
+  {
+   "chapter": "2 Angles",
+   "q": "Two angles together make a straight angle. One angle is 110°. Find the other angle.",
+   "want": "70",
+   "parsed": true,
+   "verifier": "70 °",
+   "ok": true
+  },
+  {
+   "chapter": "2 Angles",
+   "q": "What is the angle between the hands of a clock at 3 o'clock?",
+   "want": "90",
+   "parsed": true,
+   "verifier": "90 °",
+   "ok": true
+  },
+  {
+   "chapter": "2 Angles",
+   "q": "Through how many degrees does the minute hand of a clock turn in 20 minutes?",
+   "want": "120",
+   "parsed": true,
+   "verifier": "120 °",
+   "ok": true
+  },
+  {
+   "chapter": "2 Angles",
+   "q": "Is an angle of 120° acute, right or obtuse?",
+   "want": "obtuse",
+   "parsed": true,
+   "verifier": "obtuse",
+   "ok": true
+  },
+  {
+   "chapter": "3 Number Play",
+   "q": "Write the largest 5-digit number using the digits 3, 8, 1, 5, 9 once each.",
+   "want": "98531",
+   "parsed": true,
+   "verifier": "98531",
+   "ok": true
+  },
+  {
+   "chapter": "3 Number Play",
+   "q": "What is the smallest 4-digit number?",
+   "want": "1000",
+   "parsed": true,
+   "verifier": "1000",
+   "ok": true
+  },
+  {
+   "chapter": "3 Number Play",
+   "q": "What is the sum of the digits of 4567?",
+   "want": "22",
+   "parsed": true,
+   "verifier": "22",
+   "ok": true
+  },
+  {
+   "chapter": "3 Number Play",
+   "q": "What is the place value of 7 in 47325?",
+   "want": "7000",
+   "parsed": true,
+   "verifier": "7000",
+   "ok": true
+  },
+  {
+   "chapter": "3 Number Play",
+   "q": "Round 4682 to the nearest hundred.",
+   "want": "4700",
+   "parsed": true,
+   "verifier": "4700",
+   "ok": true
+  },
+  {
+   "chapter": "3 Number Play",
+   "q": "How many 3-digit numbers are there?",
+   "want": "900",
+   "parsed": true,
+   "verifier": "900",
+   "ok": true
+  },
+  {
+   "chapter": "3 Number Play",
+   "q": "Which is greater: 45678 or 45768?",
+   "want": "45768",
+   "parsed": true,
+   "verifier": "45768",
+   "ok": true
+  },
+  {
+   "chapter": "4 Data",
+   "q": "The marks of 5 students are 6, 8, 5, 9 and 7. What is the total of their marks?",
+   "want": "35",
+   "parsed": true,
+   "verifier": "35",
+   "ok": true
+  },
+  {
+   "chapter": "4 Data",
+   "q": "A tally shows 4 groups of five marks and 3 more marks. What number does it show?",
+   "want": "23",
+   "parsed": true,
+   "verifier": "23",
+   "ok": true
+  },
+  {
+   "chapter": "4 Data",
+   "q": "In a pictograph one symbol stands for 10 books. How many books do 7 symbols show?",
+   "want": "70",
+   "parsed": true,
+   "verifier": "70",
+   "ok": true
+  },
+  {
+   "chapter": "4 Data",
+   "q": "In a bar graph the scale is 1 unit = 5 students. A bar is 6 units tall. How many students does it show?",
+   "want": "30",
+   "parsed": true,
+   "verifier": "30",
+   "ok": true
+  },
+  {
+   "chapter": "4 Data",
+   "q": "What is the difference between the highest and the lowest of 12, 8, 15 and 5?",
+   "want": "10",
+   "parsed": true,
+   "verifier": "10",
+   "ok": true
+  },
+  {
+   "chapter": "5 Prime Time",
+   "q": "Is 91 a prime number?",
+   "want": "no",
+   "parsed": true,
+   "verifier": "No",
+   "ok": true
+  },
+  {
+   "chapter": "5 Prime Time",
+   "q": "Find the HCF of 24 and 36.",
+   "want": "12",
+   "parsed": true,
+   "verifier": "12",
+   "ok": true
+  },
+  {
+   "chapter": "5 Prime Time",
+   "q": "Find the LCM of 12 and 18.",
+   "want": "36",
+   "parsed": true,
+   "verifier": "36",
+   "ok": true
+  },
+  {
+   "chapter": "5 Prime Time",
+   "q": "Write the prime factorisation of 84.",
+   "want": "2 × 2 × 3 × 7",
+   "parsed": true,
+   "verifier": "2 × 2 × 3 × 7",
+   "ok": true
+  },
+  {
+   "chapter": "5 Prime Time",
+   "q": "Is 2346 divisible by 3?",
+   "want": "yes",
+   "parsed": true,
+   "verifier": "Yes",
+   "ok": true
+  },
+  {
+   "chapter": "5 Prime Time",
+   "q": "Is 1236 divisible by 4?",
+   "want": "yes",
+   "parsed": true,
+   "verifier": "Yes",
+   "ok": true
+  },
+  {
+   "chapter": "5 Prime Time",
+   "q": "List the prime numbers between 20 and 40.",
+   "want": "23, 29, 31, 37",
+   "parsed": true,
+   "verifier": "23, 29, 31, 37",
+   "ok": true
+  },
+  {
+   "chapter": "5 Prime Time",
+   "q": "Two bells ring every 6 minutes and every 8 minutes. They ring together now. After how many minutes will they next ring together?",
+   "want": "24",
+   "parsed": true,
+   "verifier": "24 minutes",
+   "ok": true
+  },
+  {
+   "chapter": "6 Perimeter/Area",
+   "q": "Find the perimeter of a rectangle 12 cm long and 8 cm wide.",
+   "want": "40 cm",
+   "parsed": true,
+   "verifier": "40 cm",
+   "ok": true
+  },
+  {
+   "chapter": "6 Perimeter/Area",
+   "q": "Find the area of a square of side 9 m.",
+   "want": "81 sq m",
+   "parsed": true,
+   "verifier": "81 m²",
+   "ok": true
+  },
+  {
+   "chapter": "6 Perimeter/Area",
+   "q": "The perimeter of a square is 48 cm. Find its side.",
+   "want": "12 cm",
+   "parsed": true,
+   "verifier": "12 cm",
+   "ok": true
+  },
+  {
+   "chapter": "6 Perimeter/Area",
+   "q": "Find the perimeter of an equilateral triangle of side 7 cm.",
+   "want": "21 cm",
+   "parsed": true,
+   "verifier": "21 cm",
+   "ok": true
+  },
+  {
+   "chapter": "6 Perimeter/Area",
+   "q": "What would be the cost of fencing a rectangular park whose length is 150 m and breadth is 120 m, if the fence costs ₹40 per metre?",
+   "want": "₹21600",
+   "parsed": true,
+   "verifier": "₹21600",
+   "ok": true
+  },
+  {
+   "chapter": "6 Perimeter/Area",
+   "q": "A rectangle has area 96 sq cm and length 12 cm. Find its breadth.",
+   "want": "8 cm",
+   "parsed": true,
+   "verifier": "8 cm",
+   "ok": true
+  },
+  {
+   "chapter": "6 Perimeter/Area",
+   "q": "How many square tiles of side 2 m are needed to cover a floor 10 m long and 8 m wide?",
+   "want": "20",
+   "parsed": true,
+   "verifier": "20",
+   "ok": true
+  },
+  {
+   "chapter": "7 Fractions",
+   "q": "Evaluate: 3/4 + 5/6",
+   "want": "19/12",
+   "parsed": true,
+   "verifier": "19/12",
+   "ok": true
+  },
+  {
+   "chapter": "7 Fractions",
+   "q": "Reduce 18/24 to its lowest terms.",
+   "want": "3/4",
+   "parsed": true,
+   "verifier": "3/4",
+   "ok": true
+  },
+  {
+   "chapter": "7 Fractions",
+   "q": "Evaluate: 7/8 - 1/4",
+   "want": "5/8",
+   "parsed": true,
+   "verifier": "5/8",
+   "ok": true
+  },
+  {
+   "chapter": "7 Fractions",
+   "q": "Which is greater, 3/5 or 4/7?",
+   "want": "3/5",
+   "parsed": true,
+   "verifier": "3/5",
+   "ok": true
+  },
+  {
+   "chapter": "7 Fractions",
+   "q": "Convert 17/5 into a mixed fraction.",
+   "want": "3 2/5",
+   "parsed": true,
+   "verifier": "3 2/5",
+   "ok": true
+  },
+  {
+   "chapter": "7 Fractions",
+   "q": "Find 2/3 of 27.",
+   "want": "18",
+   "parsed": true,
+   "verifier": "18",
+   "ok": true
+  },
+  {
+   "chapter": "7 Fractions",
+   "q": "Evaluate: 2 1/2 + 1 3/4",
+   "want": "17/4",
+   "parsed": true,
+   "verifier": "17/4",
+   "ok": true
+  },
+  {
+   "chapter": "8 Constructions",
+   "q": "How many right angles does a rectangle have?",
+   "want": "4",
+   "parsed": true,
+   "verifier": "4",
+   "ok": true
+  },
+  {
+   "chapter": "8 Constructions",
+   "q": "What is the measure of each angle of a rectangle?",
+   "want": "90",
+   "parsed": true,
+   "verifier": "90°",
+   "ok": true
+  },
+  {
+   "chapter": "8 Constructions",
+   "q": "One diagonal of a rectangle is 10 cm. How long is the other diagonal?",
+   "want": "10 cm",
+   "parsed": true,
+   "verifier": "10 cm",
+   "ok": true
+  },
+  {
+   "chapter": "8 Constructions",
+   "q": "A circle has radius 4 cm. What is its diameter?",
+   "want": "8 cm",
+   "parsed": true,
+   "verifier": "8 cm",
+   "ok": true
+  },
+  {
+   "chapter": "8 Constructions",
+   "q": "Explain how to draw a square of side 5 cm with a ruler and compass.",
+   "want": "",
+   "parsed": false,
+   "verifier": null,
+   "ok": false
+  },
+  {
+   "chapter": "9 Symmetry",
+   "q": "How many lines of symmetry does a square have?",
+   "want": "4",
+   "parsed": true,
+   "verifier": "4",
+   "ok": true
+  },
+  {
+   "chapter": "9 Symmetry",
+   "q": "How many lines of symmetry does an equilateral triangle have?",
+   "want": "3",
+   "parsed": true,
+   "verifier": "3",
+   "ok": true
+  },
+  {
+   "chapter": "9 Symmetry",
+   "q": "How many lines of symmetry does a rectangle have?",
+   "want": "2",
+   "parsed": true,
+   "verifier": "2",
+   "ok": true
+  },
+  {
+   "chapter": "9 Symmetry",
+   "q": "How many lines of symmetry does a circle have?",
+   "want": "infinitely many",
+   "parsed": true,
+   "verifier": "infinitely many",
+   "ok": true
+  },
+  {
+   "chapter": "9 Symmetry",
+   "q": "What is the order of rotational symmetry of a square?",
+   "want": "4",
+   "parsed": true,
+   "verifier": "4",
+   "ok": true
+  },
+  {
+   "chapter": "9 Symmetry",
+   "q": "What is the smallest angle of rotational symmetry of a regular hexagon?",
+   "want": "60",
+   "parsed": true,
+   "verifier": "60 °",
+   "ok": true
+  },
+  {
+   "chapter": "10 Integers",
+   "q": "Evaluate: -7 + 12",
+   "want": "5",
+   "parsed": true,
+   "verifier": "5",
+   "ok": true
+  },
+  {
+   "chapter": "10 Integers",
+   "q": "Evaluate: -5 - 8",
+   "want": "-13",
+   "parsed": true,
+   "verifier": "-13",
+   "ok": true
+  },
+  {
+   "chapter": "10 Integers",
+   "q": "Evaluate: 6 - (-4)",
+   "want": "10",
+   "parsed": true,
+   "verifier": "10",
+   "ok": true
+  },
+  {
+   "chapter": "10 Integers",
+   "q": "A lift is at floor -2 and goes up 5 floors. Which floor is it on now?",
+   "want": "3",
+   "parsed": true,
+   "verifier": "3",
+   "ok": true
+  },
+  {
+   "chapter": "10 Integers",
+   "q": "The temperature is 3°C and it falls by 9°C. What is the new temperature?",
+   "want": "-6",
+   "parsed": true,
+   "verifier": "-6 °C",
+   "ok": true
+  },
+  {
+   "chapter": "10 Integers",
+   "q": "Which is smaller: -8 or -3?",
+   "want": "-8",
+   "parsed": true,
+   "verifier": "-8",
+   "ok": true
+  },
+  {
+   "chapter": "10 Integers",
+   "q": "Evaluate: -15 + (-10) + 20",
+   "want": "-5",
+   "parsed": true,
+   "verifier": "-5",
+   "ok": true
+  }
+ ]
+}

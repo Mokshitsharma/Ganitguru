@@ -1,0 +1,16 @@
+{
+ "checkpoint": "C:\\Users\\Administrator\\Desktop\\Mokshit\\GanitGuru\\checkpoints\\base_sft\\best.pt",
+ "n_pages": 200,
+ "minutes": 14.0,
+ "photo_rejected": 8,
+ "ocr_line_exact": 0.602,
+ "question_ok": 0.435,
+ "verdict_ok": 0.705,
+ "wrong_step_ok": 0.937,
+ "verdict_ok_per_kind": {
+  "int": 0.831,
+  "eq": 0.7,
+  "add": 0.574,
+  "frac": 0.725
+ }
+}

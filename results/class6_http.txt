@@ -1,0 +1,15 @@
+chapter            pass
+1 Patterns         7/7
+2 Angles           7/7
+3 Number Play      7/7
+4 Data             5/5
+5 Prime Time       8/8
+6 Perimeter/Area   7/7
+7 Fractions        7/7
+8 Constructions    5/5
+9 Symmetry         6/6
+10 Integers        7/7
+ALL                66/66
+marking            8/8
+
+FAILURES

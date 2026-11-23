@@ -1,0 +1,22 @@
+# Image-quality thresholds for vision/quality.py. All measured on a copy resized so that
+# the longer side is `work_size` pixels, so values do not depend on the phone's resolution.
+work_size: 1200
+
+min_side_px: 480            # original image shorter side below this -> "low resolution"
+blur_laplacian_var: 60.0    # variance of Laplacian below this -> "blurry"
+dark_mean: 70               # mean grey level below this -> "too dark"
+bright_mean: 245            # mean grey level above this with low contrast -> "overexposed"
+min_contrast_range: 40      # 98th - 2nd percentile grey level below this -> "low contrast" (ink vs paper)
+
+ink_min_ratio: 0.003        # fraction of ink pixels below this -> "blank page"
+ink_max_ratio: 0.30         # above this -> "too dark" / cluttered (shadows, coloured page)
+border_ink_ratio: 0.06      # ink density in the 2% border strip above this -> "cropped"
+max_skew_deg: 15            # |skew| above this -> "tilted" (we still deskew up to this angle)
+skew_search_deg: 20         # search range for the projection-profile skew estimate
+
+page_min_area: 0.30         # a 4-corner contour covering this much of the image = notebook page
+remove_ruled_lines: true    # drop long thin horizontal lines (notebook rules) from the ink mask
+
+# "is this handwritten maths?" heuristic
+maths_min_symbol_ratio: 0.45   # after OCR: fraction of characters that are digits/operators
+maths_min_components: 8        # without OCR: at least this many ink blobs of character size

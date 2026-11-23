@@ -1,0 +1,168 @@
+{
+  "checkpoint": "checkpoints\\base_sft\\best.pt",
+  "device": "cuda",
+  "synthetic": {
+    "n": 1160,
+    "acc": 0.6026,
+    "per_class": {
+      "6": {
+        "correct": 175,
+        "n": 320
+      },
+      "7": {
+        "correct": 330,
+        "n": 480
+      },
+      "8": {
+        "correct": 194,
+        "n": 360
+      }
+    },
+    "per_lang": {
+      "hi": {
+        "correct": 162,
+        "n": 281
+      },
+      "en": {
+        "correct": 537,
+        "n": 879
+      }
+    },
+    "per_chapter": {
+      "6|Data Handling and Presentation": {
+        "correct": 23,
+        "n": 40
+      },
+      "6|Fractions": {
+        "correct": 20,
+        "n": 40
+      },
+      "6|Lines and Angles": {
+        "correct": 27,
+        "n": 40
+      },
+      "6|Number Play": {
+        "correct": 25,
+        "n": 40
+      },
+      "6|Patterns in Mathematics": {
+        "correct": 3,
+        "n": 40
+      },
+      "6|Perimeter and Area": {
+        "correct": 22,
+        "n": 40
+      },
+      "6|Prime Time": {
+        "correct": 25,
+        "n": 40
+      },
+      "6|The Other Side of Zero": {
+        "correct": 30,
+        "n": 40
+      },
+      "7|A Peek Beyond the Point": {
+        "correct": 38,
+        "n": 40
+      },
+      "7|A Tale of Three Intersecting Lines": {
+        "correct": 39,
+        "n": 40
+      },
+      "7|Another Peek Beyond the Point": {
+        "correct": 40,
+        "n": 40
+      },
+      "7|Arithmetic Expressions": {
+        "correct": 40,
+        "n": 40
+      },
+      "7|Connecting the Dots": {
+        "correct": 28,
+        "n": 40
+      },
+      "7|Expressions using Letter-Numbers": {
+        "correct": 39,
+        "n": 40
+      },
+      "7|Finding Common Ground": {
+        "correct": 6,
+        "n": 40
+      },
+      "7|Finding the Unknown": {
+        "correct": 19,
+        "n": 40
+      },
+      "7|Large Numbers Around Us": {
+        "correct": 24,
+        "n": 40
+      },
+      "7|Operations with Integers": {
+        "correct": 30,
+        "n": 40
+      },
+      "7|Parallel and Intersecting Lines": {
+        "correct": 18,
+        "n": 40
+      },
+      "7|Working with Fractions": {
+        "correct": 9,
+        "n": 40
+      },
+      "8|A Square and a Cube": {
+        "correct": 28,
+        "n": 40
+      },
+      "8|Area": {
+        "correct": 19,
+        "n": 40
+      },
+      "8|Fractions in Disguise": {
+        "correct": 21,
+        "n": 40
+      },
+      "8|Power Play": {
+        "correct": 24,
+        "n": 40
+      },
+      "8|Proportional Reasoning-1": {
+        "correct": 28,
+        "n": 40
+      },
+      "8|Proportional Reasoning-2": {
+        "correct": 9,
+        "n": 40
+      },
+      "8|Quadrilaterals": {
+        "correct": 4,
+        "n": 40
+      },
+      "8|The Baudhayana-Pythagoras Theorem": {
+        "correct": 26,
+        "n": 40
+      },
+      "8|We Distribute Yet Things Multiply": {
+        "correct": 35,
+        "n": 40
+      }
+    },
+    "calc_calls": 2181,
+    "calc_errors": 22
+  },
+  "ncert": {
+    "n": 41,
+    "correct": 1
+  },
+  "mistakes": {
+    "n": 400,
+    "verdict_correct": 400,
+    "wrong_attempts": 54,
+    "first_wrong_step_correct": 54,
+    "own_answer_correct": 389,
+    "confusion": {
+      "correct->correct": 346,
+      "wrong->wrong": 54
+    }
+  },
+  "minutes": 23.2
+}

@@ -1,0 +1,1252 @@
+{
+ "rows": [
+  {
+   "chapter": "1 Patterns",
+   "q": "What is the next number in the sequence 2, 4, 6, 8, ...?",
+   "want": "10",
+   "got": "10",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "8",
+   "model_confident": false,
+   "steps": [
+    "Each term is 2 more than the one before.",
+    "8 + 2 = 10",
+    "Answer: 10"
+   ],
+   "s": 5.3
+  },
+  {
+   "chapter": "1 Patterns",
+   "q": "Find the next term: 1, 4, 9, 16, 25, ?",
+   "want": "36",
+   "got": "36",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "27",
+   "model_confident": false,
+   "steps": [
+    "Differences: 3, 5, 7, 9. They grow by 2 each time.",
+    "Next difference = 11, so next term = 25 + 11 = 36",
+    "Answer: 36"
+   ],
+   "s": 5.4
+  },
+  {
+   "chapter": "1 Patterns",
+   "q": "What is the sum of the first 10 odd numbers?",
+   "want": "100",
+   "got": "100",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "100",
+   "model_confident": true,
+   "steps": [
+    "The first 10 odd numbers are 1, 3, 5, ..., 39.",
+    "Pattern: the sum of the first n odd numbers is n × n (a square number).",
+    "Sum = 10 × 10 = 100"
+   ],
+   "s": 2.8
+  },
+  {
+   "chapter": "1 Patterns",
+   "q": "Find the next number: 1, 3, 6, 10, 15, ?",
+   "want": "21",
+   "got": "21",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "8",
+   "model_confident": false,
+   "steps": [
+    "Differences: 2, 3, 4, 5. They grow by 1 each time.",
+    "Next difference = 6, so next term = 15 + 6 = 21",
+    "Answer: 21"
+   ],
+   "s": 5.7
+  },
+  {
+   "chapter": "1 Patterns",
+   "q": "What is the 10th term of the sequence 3, 7, 11, 15, ...?",
+   "want": "39",
+   "got": "39",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "17",
+   "model_confident": false,
+   "steps": [
+    "Each term is 4 more than the one before.",
+    "Term 10 = first term + (10 − 1) × 4 = 3 + 9 × 4 = 39",
+    "Answer: 39"
+   ],
+   "s": 4.4
+  },
+  {
+   "chapter": "1 Patterns",
+   "q": "Find the next number: 1, 2, 4, 8, 16, ?",
+   "want": "32",
+   "got": "32",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "6",
+   "model_confident": false,
+   "steps": [
+    "Each term is 2 times the one before.",
+    "16 × 2 = 32",
+    "Answer: 32"
+   ],
+   "s": 5.4
+  },
+  {
+   "chapter": "1 Patterns",
+   "q": "Find the sum 1 + 2 + 3 + ... + 20.",
+   "want": "210",
+   "got": "210",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "p = 10<ans>p = 10<ans>1ाँ",
+   "model_confident": false,
+   "steps": [
+    "There are 20 terms, going up by 1.",
+    "Pair the first and last: 1 + 20 = 21. There are 20 ÷ 2 such pairs.",
+    "21 × 20 ÷ 2 = 210",
+    "Answer: 210"
+   ],
+   "s": 7.7
+  },
+  {
+   "chapter": "2 Angles",
+   "q": "What is the measure of a right angle in degrees?",
+   "want": "90",
+   "got": "90°",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "No",
+   "model_confident": false,
+   "steps": [
+    "Answer: 90°"
+   ],
+   "s": 5.7
+  },
+  {
+   "chapter": "2 Angles",
+   "q": "How many degrees are there in a straight angle?",
+   "want": "180",
+   "got": "180°",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "14°",
+   "model_confident": false,
+   "steps": [
+    "Answer: 180°"
+   ],
+   "s": 3.1
+  },
+  {
+   "chapter": "2 Angles",
+   "q": "Two angles together make a right angle. One angle is 35°. Find the other angle.",
+   "want": "55",
+   "got": "55°",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "35°",
+   "model_confident": false,
+   "steps": [
+    "Complementary angles add up to 90°.",
+    "90° − 35° = 55°",
+    "Answer: 55°"
+   ],
+   "s": 3.2
+  },
+  {
+   "chapter": "2 Angles",
+   "q": "Two angles together make a straight angle. One angle is 110°. Find the other angle.",
+   "want": "70",
+   "got": "70°",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "70°",
+   "model_confident": true,
+   "steps": [
+    "Angles in a linear pair add up to 180°.",
+    "Other angle = 180° − 110° = 70°"
+   ],
+   "s": 3.0
+  },
+  {
+   "chapter": "2 Angles",
+   "q": "What is the angle between the hands of a clock at 3 o'clock?",
+   "want": "90",
+   "got": "90°",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "Yes",
+   "model_confident": false,
+   "steps": [
+    "Hour hand: 30° per hour (+ 0.5° per minute) → 90° from 12.",
+    "Minute hand: 6° per minute → 0° from 12.",
+    "Difference = 90°",
+    "Answer: 90°"
+   ],
+   "s": 4.7
+  },
+  {
+   "chapter": "2 Angles",
+   "q": "Through how many degrees does the minute hand of a clock turn in 20 minutes?",
+   "want": "120",
+   "got": "120°",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "60 minutes",
+   "model_confident": false,
+   "steps": [
+    "The minute hand turns 360° in 60 minutes, so 6° each minute.",
+    "20 × 6° = 120°",
+    "Answer: 120°"
+   ],
+   "s": 5.7
+  },
+  {
+   "chapter": "2 Angles",
+   "q": "Is an angle of 120° acute, right or obtuse?",
+   "want": "obtuse",
+   "got": "obtuse",
+   "kind": "text",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "No",
+   "model_confident": false,
+   "steps": [
+    "Acute: less than 90°. Right: exactly 90°. Obtuse: between 90° and 180°. Straight: 180°. Reflex: between 180° and 360°.",
+    "Compare 120° with these.",
+    "Answer: obtuse"
+   ],
+   "s": 5.4
+  },
+  {
+   "chapter": "3 Number Play",
+   "q": "Write the largest 5-digit number using the digits 3, 8, 1, 5, 9 once each.",
+   "want": "98531",
+   "got": "98531",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "Yes",
+   "model_confident": false,
+   "steps": [
+    "For the largest number, put the digits in decreasing order.",
+    "Answer: 98531"
+   ],
+   "s": 5.5
+  },
+  {
+   "chapter": "3 Number Play",
+   "q": "What is the smallest 4-digit number?",
+   "want": "1000",
+   "got": "1000",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "No",
+   "model_confident": false,
+   "steps": [
+    "The smallest 4-digit number is 1 followed by 3 zeros.",
+    "Answer: 1000"
+   ],
+   "s": 4.5
+  },
+  {
+   "chapter": "3 Number Play",
+   "q": "What is the sum of the digits of 4567?",
+   "want": "22",
+   "got": "22",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "40",
+   "model_confident": false,
+   "steps": [
+    "4 + 5 + 6 + 7 = 22",
+    "Answer: 22"
+   ],
+   "s": 3.7
+  },
+  {
+   "chapter": "3 Number Play",
+   "q": "What is the place value of 7 in 47325?",
+   "want": "7000",
+   "got": "7000",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "70000",
+   "model_confident": false,
+   "steps": [
+    "In 47325, the digit 7 is in the thousands place.",
+    "7 × 1000 = 7000",
+    "Answer: 7000"
+   ],
+   "s": 4.1
+  },
+  {
+   "chapter": "3 Number Play",
+   "q": "Round 4682 to the nearest hundred.",
+   "want": "4700",
+   "got": "4700",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "4680",
+   "model_confident": false,
+   "steps": [
+    "4682 lies between 4600 and 4700; halfway is 4650.",
+    "4682 is at or above halfway, so round up.",
+    "Answer: 4700"
+   ],
+   "s": 5.5
+  },
+  {
+   "chapter": "3 Number Play",
+   "q": "How many 3-digit numbers are there?",
+   "want": "900",
+   "got": "900",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "No",
+   "model_confident": false,
+   "steps": [
+    "3-digit numbers go from 100 to 999.",
+    "999 − 100 + 1 = 900",
+    "Answer: 900"
+   ],
+   "s": 4.8
+  },
+  {
+   "chapter": "3 Number Play",
+   "q": "Which is greater: 45678 or 45768?",
+   "want": "45768",
+   "got": "45768",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "44",
+   "model_confident": false,
+   "steps": [
+    "Arrange in increasing order: 45678 < 45768",
+    "Answer: 45768"
+   ],
+   "s": 5.7
+  },
+  {
+   "chapter": "4 Data",
+   "q": "The marks of 5 students are 6, 8, 5, 9 and 7. What is the total of their marks?",
+   "want": "35",
+   "got": "35",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "No",
+   "model_confident": false,
+   "steps": [
+    "6 + 8 + 5 + 9 + 7 = 35",
+    "Answer: 35"
+   ],
+   "s": 4.6
+  },
+  {
+   "chapter": "4 Data",
+   "q": "A tally shows 4 groups of five marks and 3 more marks. What number does it show?",
+   "want": "23",
+   "got": "23",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "0",
+   "model_confident": false,
+   "steps": [
+    "Each tally group stands for 5.",
+    "4 × 5 + 3 = 23",
+    "Answer: 23"
+   ],
+   "s": 4.0
+  },
+  {
+   "chapter": "4 Data",
+   "q": "In a pictograph one symbol stands for 10 books. How many books do 7 symbols show?",
+   "want": "70",
+   "got": "70",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "47/55",
+   "model_confident": false,
+   "steps": [
+    "Each symbol (unit) stands for 10.",
+    "7 × 10 = 70",
+    "Answer: 70"
+   ],
+   "s": 5.3
+  },
+  {
+   "chapter": "4 Data",
+   "q": "In a bar graph the scale is 1 unit = 5 students. A bar is 6 units tall. How many students does it show?",
+   "want": "30",
+   "got": "30",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "Yes",
+   "model_confident": false,
+   "steps": [
+    "Each symbol (unit) stands for 5.",
+    "6 × 5 = 30",
+    "Answer: 30"
+   ],
+   "s": 5.3
+  },
+  {
+   "chapter": "4 Data",
+   "q": "What is the difference between the highest and the lowest of 12, 8, 15 and 5?",
+   "want": "10",
+   "got": "10",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "10",
+   "model_confident": true,
+   "steps": [
+    "The mode is the value with the highest frequency.",
+    "Highest frequency = 8, for the value 10."
+   ],
+   "s": 2.7
+  },
+  {
+   "chapter": "5 Prime Time",
+   "q": "Is 91 a prime number?",
+   "want": "no",
+   "got": "No",
+   "kind": "bool",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "No",
+   "model_confident": true,
+   "steps": [
+    "Check division by primes up to √91, i.e. primes ≤ 9: 2, 3, 5, 7.",
+    "91 ÷ 7 = 13, so 7 is a factor of 91.",
+    "91 has a factor other than 1 and itself, so it is not prime."
+   ],
+   "s": 3.1
+  },
+  {
+   "chapter": "5 Prime Time",
+   "q": "Find the HCF of 24 and 36.",
+   "want": "12",
+   "got": "12",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "12",
+   "model_confident": true,
+   "steps": [
+    "24 = 2 × 2 × 2 × 3",
+    "36 = 2 × 2 × 3 × 3",
+    "HCF = product of the common prime factors (smallest power of each).",
+    "HCF = 2 × 2 × 3 = 12"
+   ],
+   "s": 2.8
+  },
+  {
+   "chapter": "5 Prime Time",
+   "q": "Find the LCM of 12 and 18.",
+   "want": "36",
+   "got": "36",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "36",
+   "model_confident": true,
+   "steps": [
+    "12 = 2 × 2 × 3",
+    "18 = 2 × 3 × 3",
+    "LCM = product of each prime factor taken the greatest number of times it occurs.",
+    "LCM = 2 × 2 × 3 × 3 = 36"
+   ],
+   "s": 3.0
+  },
+  {
+   "chapter": "5 Prime Time",
+   "q": "Write the prime factorisation of 84.",
+   "want": "2 × 2 × 3 × 7",
+   "got": "2 × 2 × 3 × 7",
+   "kind": "factorisation",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "2 × 2 × 3 × 7",
+   "model_confident": true,
+   "steps": [
+    "Divide repeatedly by the smallest prime that divides the number.",
+    "84 ÷ 2 = 42",
+    "42 ÷ 2 = 21",
+    "21 ÷ 3 = 7",
+    "7 ÷ 7 = 1",
+    "So, 84 = 2 × 2 × 3 × 7"
+   ],
+   "s": 3.1
+  },
+  {
+   "chapter": "5 Prime Time",
+   "q": "Is 2346 divisible by 3?",
+   "want": "yes",
+   "got": "Yes",
+   "kind": "bool",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "Yes",
+   "model_confident": true,
+   "steps": [
+    "A number is divisible by 3 if the sum of its digits is divisible by 3.",
+    "Sum of digits = 2 + 3 + 4 + 6 = 15",
+    "15 is divisible by 3."
+   ],
+   "s": 2.7
+  },
+  {
+   "chapter": "5 Prime Time",
+   "q": "Is 1236 divisible by 4?",
+   "want": "yes",
+   "got": "Yes",
+   "kind": "bool",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "Yes",
+   "model_confident": true,
+   "steps": [
+    "A number is divisible by 4 if the number formed by its last two digits is divisible by 4.",
+    "Last 2 digits form 36.",
+    "36 is divisible by 4."
+   ],
+   "s": 2.5
+  },
+  {
+   "chapter": "5 Prime Time",
+   "q": "List the prime numbers between 20 and 40.",
+   "want": "23, 29, 31, 37",
+   "got": "23, 29, 31, 37",
+   "kind": "set",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "-100",
+   "model_confident": false,
+   "steps": [
+    "Check each number from 21 to 39; keep those with exactly two factors.",
+    "Answer: 23, 29, 31, 37"
+   ],
+   "s": 4.9
+  },
+  {
+   "chapter": "5 Prime Time",
+   "q": "Two bells ring every 6 minutes and every 8 minutes. They ring together now. After how many minutes will they next ring together?",
+   "want": "24",
+   "got": "24 minutes",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "24 minutes",
+   "model_confident": true,
+   "steps": [
+    "They meet again after a time that is a multiple of both numbers. We need the LCM.",
+    "6 = 2 × 3",
+    "8 = 2 × 2 × 2",
+    "LCM = product of each prime factor taken the greatest number of times it occurs.",
+    "LCM = 2 × 2 × 2 × 3 = 24"
+   ],
+   "s": 2.9
+  },
+  {
+   "chapter": "6 Perimeter/Area",
+   "q": "Find the perimeter of a rectangle 12 cm long and 8 cm wide.",
+   "want": "40 cm",
+   "got": "40 cm",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "40 cm",
+   "model_confident": true,
+   "steps": [
+    "Perimeter of a rectangle = 2 × (length + breadth)",
+    "= 2 × (12 + 8) = 2 × 20",
+    "= 40 cm"
+   ],
+   "s": 2.6
+  },
+  {
+   "chapter": "6 Perimeter/Area",
+   "q": "Find the area of a square of side 9 m.",
+   "want": "81 sq m",
+   "got": "81 m²",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "81 m²",
+   "model_confident": true,
+   "steps": [
+    "Area of a square = side × side",
+    "= 9 × 9 = 81 m²"
+   ],
+   "s": 2.4
+  },
+  {
+   "chapter": "6 Perimeter/Area",
+   "q": "The perimeter of a square is 48 cm. Find its side.",
+   "want": "12 cm",
+   "got": "12 cm",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "192 cm",
+   "model_confident": false,
+   "steps": [
+    "Perimeter = 4 × side, so side = perimeter ÷ 4",
+    "= 48 ÷ 4 = 12 cm",
+    "Answer: 12 cm"
+   ],
+   "s": 3.6
+  },
+  {
+   "chapter": "6 Perimeter/Area",
+   "q": "Find the perimeter of an equilateral triangle of side 7 cm.",
+   "want": "21 cm",
+   "got": "21 cm",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "28 cm",
+   "model_confident": false,
+   "steps": [
+    "All 3 sides are equal, so perimeter = 3 × side",
+    "= 3 × 7 = 21 cm",
+    "Answer: 21 cm"
+   ],
+   "s": 3.3
+  },
+  {
+   "chapter": "6 Perimeter/Area",
+   "q": "What would be the cost of fencing a rectangular park whose length is 150 m and breadth is 120 m, if the fence costs ₹40 per metre?",
+   "want": "₹21600",
+   "got": "₹21600",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "₹21600",
+   "model_confident": true,
+   "steps": [
+    "Length of fence = perimeter = 2 × (150 + 120) = 540 m",
+    "Cost = 540 × ₹40 = ₹21600"
+   ],
+   "s": 4.7
+  },
+  {
+   "chapter": "6 Perimeter/Area",
+   "q": "A rectangle has area 96 sq cm and length 12 cm. Find its breadth.",
+   "want": "8 cm",
+   "got": "8 cm",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "8 cm",
+   "model_confident": true,
+   "steps": [
+    "Area = length × breadth, so breadth = area ÷ length",
+    "= 96 ÷ 12 = 8 cm"
+   ],
+   "s": 2.5
+  },
+  {
+   "chapter": "6 Perimeter/Area",
+   "q": "How many square tiles of side 2 m are needed to cover a floor 10 m long and 8 m wide?",
+   "want": "20",
+   "got": "20",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "Yes",
+   "model_confident": false,
+   "steps": [
+    "Area of the floor = 10 × 8 = 80",
+    "Area of one tile = 2 × 2 = 4",
+    "Number of tiles = 80 ÷ 4 = 20",
+    "Answer: 20"
+   ],
+   "s": 4.2
+  },
+  {
+   "chapter": "7 Fractions",
+   "q": "Evaluate: 3/4 + 5/6",
+   "want": "19/12",
+   "got": "19/12",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "19/12",
+   "model_confident": true,
+   "steps": [
+    "LCM of the denominators 4 and 6 = 12",
+    "Make equivalent fractions: 3/4 = 9/12 and 5/6 = 10/12",
+    "Add the numerators: 9 + 10 = 19, so we get 19/12"
+   ],
+   "s": 3.1
+  },
+  {
+   "chapter": "7 Fractions",
+   "q": "Reduce 18/24 to its lowest terms.",
+   "want": "3/4",
+   "got": "3/4",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "3/4",
+   "model_confident": true,
+   "steps": [
+    "HCF of 18 and 24 = 6",
+    "Divide the numerator and the denominator by 6: 18 ÷ 6 = 3, 24 ÷ 6 = 4",
+    "So, 18/24 = 3/4"
+   ],
+   "s": 3.0
+  },
+  {
+   "chapter": "7 Fractions",
+   "q": "Evaluate: 7/8 - 1/4",
+   "want": "5/8",
+   "got": "5/8",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "5/8",
+   "model_confident": true,
+   "steps": [
+    "LCM of the denominators 8 and 4 = 8",
+    "Make equivalent fractions: 7/8 = 7/8 and 1/4 = 2/8",
+    "Subtract the numerators: 7 − 2 = 5, so we get 5/8"
+   ],
+   "s": 2.8
+  },
+  {
+   "chapter": "7 Fractions",
+   "q": "Which is greater, 3/5 or 4/7?",
+   "want": "3/5",
+   "got": "3/5",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "3/5",
+   "model_confident": true,
+   "steps": [
+    "LCM of 5 and 7 = 35",
+    "3/5 = (3 × 7)/(5 × 7) = 21/35",
+    "4/7 = (4 × 5)/(7 × 5) = 20/35",
+    "Same denominators, so compare numerators: 21 > 20.",
+    "So 3/5 is greater."
+   ],
+   "s": 3.1
+  },
+  {
+   "chapter": "7 Fractions",
+   "q": "Convert 17/5 into a mixed fraction.",
+   "want": "3 2/5",
+   "got": "3 2/5",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "0.34",
+   "model_confident": false,
+   "steps": [
+    "17 ÷ 5 = 3 remainder 2",
+    "Whole part 3, remainder 2 over 5: 3 2/5",
+    "Answer: 3 2/5"
+   ],
+   "s": 5.6
+  },
+  {
+   "chapter": "7 Fractions",
+   "q": "Find 2/3 of 27.",
+   "want": "18",
+   "got": "18",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "2/375",
+   "model_confident": false,
+   "steps": [
+    "2/3 of 27 means 27 ÷ 3 × 2",
+    "27 ÷ 3 = 9",
+    "9 × 2 = 18",
+    "Answer: 18"
+   ],
+   "s": 5.4
+  },
+  {
+   "chapter": "7 Fractions",
+   "q": "Evaluate: 2 1/2 + 1 3/4",
+   "want": "17/4",
+   "got": "17/4",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "5/4",
+   "model_confident": false,
+   "steps": [
+    "Change to improper fractions: 2 1/2 = 5/2, 1 3/4 = 7/4",
+    "LCM of 2 and 4 = 4: 10/4 + 7/4 = 17/4",
+    "As a mixed number: 4 1/4",
+    "Answer: 17/4"
+   ],
+   "s": 5.6
+  },
+  {
+   "chapter": "8 Constructions",
+   "q": "How many right angles does a rectangle have?",
+   "want": "4",
+   "got": "4",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "No",
+   "model_confident": false,
+   "steps": [
+    "Answer: 4"
+   ],
+   "s": 5.6
+  },
+  {
+   "chapter": "8 Constructions",
+   "q": "What is the measure of each angle of a rectangle?",
+   "want": "90",
+   "got": "90°",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "20",
+   "model_confident": false,
+   "steps": [
+    "Answer: 90°"
+   ],
+   "s": 5.7
+  },
+  {
+   "chapter": "8 Constructions",
+   "q": "One diagonal of a rectangle is 10 cm. How long is the other diagonal?",
+   "want": "10 cm",
+   "got": "10 cm",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "10 cm",
+   "model_confident": true,
+   "steps": [
+    "We need the greatest number that divides both exactly, i.e. the HCF.",
+    "10 = 2 × 5",
+    "10 = 2 × 5",
+    "HCF = product of the common prime factors (smallest power of each).",
+    "HCF = 2 × 5 = 10"
+   ],
+   "s": 2.8
+  },
+  {
+   "chapter": "8 Constructions",
+   "q": "A circle has radius 4 cm. What is its diameter?",
+   "want": "8 cm",
+   "got": "8 cm",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "Yes",
+   "model_confident": false,
+   "steps": [
+    "Diameter = 2 × radius",
+    "2 × 4 = 8 cm",
+    "Answer: 8 cm"
+   ],
+   "s": 5.2
+  },
+  {
+   "chapter": "8 Constructions",
+   "q": "Explain how to draw a square of side 5 cm with a ruler and compass.",
+   "want": "",
+   "got": "",
+   "kind": "manual",
+   "ok": true,
+   "verified_by": "none",
+   "model_answer": "0 cm",
+   "model_confident": false,
+   "steps": [
+    "This is a drawing or explaining question. I can only check questions with a number or exact answer, so I won't guess here. Follow the steps in your Ganita Prakash book and show your drawing to your teacher."
+   ],
+   "s": 2.8
+  },
+  {
+   "chapter": "9 Symmetry",
+   "q": "How many lines of symmetry does a square have?",
+   "want": "4",
+   "got": "4",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "No",
+   "model_confident": false,
+   "steps": [
+    "Fold the square along each possible line and count the folds where both halves match exactly.",
+    "Answer: 4"
+   ],
+   "s": 5.4
+  },
+  {
+   "chapter": "9 Symmetry",
+   "q": "How many lines of symmetry does an equilateral triangle have?",
+   "want": "3",
+   "got": "3",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "60 minutes",
+   "model_confident": false,
+   "steps": [
+    "Fold the equilateral triangle along each possible line and count the folds where both halves match exactly.",
+    "Answer: 3"
+   ],
+   "s": 5.6
+  },
+  {
+   "chapter": "9 Symmetry",
+   "q": "How many lines of symmetry does a rectangle have?",
+   "want": "2",
+   "got": "2",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "4",
+   "model_confident": false,
+   "steps": [
+    "Fold the rectangle along each possible line and count the folds where both halves match exactly.",
+    "Answer: 2"
+   ],
+   "s": 5.3
+  },
+  {
+   "chapter": "9 Symmetry",
+   "q": "How many lines of symmetry does a circle have?",
+   "want": "infinitely many",
+   "got": "infinitely many",
+   "kind": "text",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "60 minutes",
+   "model_confident": false,
+   "steps": [
+    "Fold the circle along each possible line and count the folds where both halves match exactly.",
+    "Answer: infinitely many"
+   ],
+   "s": 5.6
+  },
+  {
+   "chapter": "9 Symmetry",
+   "q": "What is the order of rotational symmetry of a square?",
+   "want": "4",
+   "got": "4",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "Yes",
+   "model_confident": false,
+   "steps": [
+    "Turn the square through one full turn and count how many times it looks exactly the same.",
+    "Answer: 4"
+   ],
+   "s": 4.4
+  },
+  {
+   "chapter": "9 Symmetry",
+   "q": "What is the smallest angle of rotational symmetry of a regular hexagon?",
+   "want": "60",
+   "got": "60°",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "No",
+   "model_confident": false,
+   "steps": [
+    "Smallest angle of rotational symmetry = 360° ÷ order of rotational symmetry.",
+    "Answer: 60°"
+   ],
+   "s": 5.5
+  },
+  {
+   "chapter": "10 Integers",
+   "q": "Evaluate: -7 + 12",
+   "want": "5",
+   "got": "5",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "5",
+   "model_confident": true,
+   "steps": [
+    "Both numbers have the same sign: add their sizes and keep the sign.",
+    "(-7) + 12 = 5"
+   ],
+   "s": 2.4
+  },
+  {
+   "chapter": "10 Integers",
+   "q": "Evaluate: -5 - 8",
+   "want": "-13",
+   "got": "-13",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "-13",
+   "model_confident": true,
+   "steps": [
+    "Subtracting 8 is the same as adding its opposite (-8).",
+    "(-5) − 8 = (-5) + (-8)",
+    "Both numbers have the same sign: add their sizes and keep the sign.",
+    "(-5) + (-8) = -13"
+   ],
+   "s": 2.9
+  },
+  {
+   "chapter": "10 Integers",
+   "q": "Evaluate: 6 - (-4)",
+   "want": "10",
+   "got": "10",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "10",
+   "model_confident": true,
+   "steps": [
+    "Subtracting (-4) is the same as adding its opposite 4.",
+    "6 − (-4) = 6 + 4",
+    "Both numbers have the same sign: add their sizes and keep the sign.",
+    "6 + 4 = 10"
+   ],
+   "s": 2.7
+  },
+  {
+   "chapter": "10 Integers",
+   "q": "A lift is at floor -2 and goes up 5 floors. Which floor is it on now?",
+   "want": "3",
+   "got": "3°C",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "3°C",
+   "model_confident": true,
+   "steps": [
+    "A rise means we add 5.",
+    "New temperature = (-2) + 5 = 3°C"
+   ],
+   "s": 3.0
+  },
+  {
+   "chapter": "10 Integers",
+   "q": "The temperature is 3°C and it falls by 9°C. What is the new temperature?",
+   "want": "-6",
+   "got": "-6°C",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "12°C",
+   "model_confident": false,
+   "steps": [
+    "Start at 3; going down subtracts 9.",
+    "3 − 9 = -6",
+    "Answer: -6°C"
+   ],
+   "s": 3.4
+  },
+  {
+   "chapter": "10 Integers",
+   "q": "Which is smaller: -8 or -3?",
+   "want": "-8",
+   "got": "-8",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "Yes",
+   "model_confident": false,
+   "steps": [
+    "Arrange in increasing order: -8 < -3",
+    "Answer: -8"
+   ],
+   "s": 4.8
+  },
+  {
+   "chapter": "10 Integers",
+   "q": "Evaluate: -15 + (-10) + 20",
+   "want": "-5",
+   "got": "-5",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "5",
+   "model_confident": false,
+   "steps": [
+    "Work it out in order (brackets, then × and ÷, then + and −): -15 + (-10) + 20 = -5",
+    "Answer: -5"
+   ],
+   "s": 3.9
+  }
+ ],
+ "marking": [
+  {
+   "q": "Evaluate: 3/4 + 5/6",
+   "steps": [
+    "3/4 + 5/6 = 9/12 + 10/12",
+    "= 19/24"
+   ],
+   "want": [
+    false,
+    2
+   ],
+   "got": [
+    false,
+    2
+   ],
+   "ok": true,
+   "feedback": "Good attempt, keep going! In step 2, you changed the denominators to 12 but did not multiply the numerators. Multiply each numerator by the same number as its denominator: 3/4 = 9/12 and 10/12 = 10/12. The correct answer is 19/12."
+  },
+  {
+   "q": "Evaluate: 3/4 + 5/6",
+   "steps": [
+    "3/4 + 5/6 = 9/12 + 10/12",
+    "= 19/12"
+   ],
+   "want": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ],
+   "ok": true,
+   "feedback": "Well done! Your answer 19/12 is correct."
+  },
+  {
+   "q": "Evaluate: -5 - 8",
+   "steps": [
+    "-5 - 8 = -5 + (-8)",
+    "= 3"
+   ],
+   "want": [
+    false,
+    2
+   ],
+   "got": [
+    false,
+    2
+   ],
+   "ok": true,
+   "feedback": "Good attempt, keep going! In step 2, you divided by -5, but there are 6 values. Mean = sum ÷ number of values = 344 ÷ 6. The correct answer is -13."
+  },
+  {
+   "q": "Evaluate: -7 + 12",
+   "steps": [
+    "-7 + 12 = 12 - 7",
+    "= 4"
+   ],
+   "want": [
+    false,
+    2
+   ],
+   "got": [
+    false,
+    2
+   ],
+   "ok": true,
+   "feedback": "Good attempt, keep going! In step 2, you divided by 7, but there are 8 values. Mean = sum ÷ number of values = 5<step>Mean = 3 ÷ 5 = <calc>3/5.0</calc>0.6<ans>0.6<critique><wrong><wrong_step>2<marks>1/3 Good attempt, keep going! In step 2, you divided by 7, but there are 8 values. Mean = sum ÷ number of values = 5 ÷ 5.6. The correct answer is 5."
+  },
+  {
+   "q": "Find the perimeter of a rectangle 12 cm long and 8 cm wide.",
+   "steps": [
+    "P = 12 + 8",
+    "= 20 cm"
+   ],
+   "want": [
+    false,
+    1
+   ],
+   "got": [
+    false,
+    1
+   ],
+   "ok": true,
+   "feedback": "Good attempt, keep going! In step 1, you multiplied 8 only with the first term, not with 8. Multiply 8 with every term inside the bracket: 8 × 12 = <calc>8*12</calc>96<step>8 × (8) = <calc>8*(8)</calc>64<step>So, 8(b + 8) = 96b + 64<ans>96b + 64<critique><wrong><wrong_step>1<marks>0/4 Good attempt, keep going! In step 1, you multiplied 8 only with the first term, not with 8. Multiply 8 with every term inside the bracket: 8 × 12 = <calc>8*12</calc>96<ans>96. The correct answer is 40 cm."
+  },
+  {
+   "q": "Find the HCF of 24 and 36.",
+   "steps": [
+    "24 = 2 × 2 × 2 × 3",
+    "36 = 2 × 2 × 3 × 3",
+    "HCF = 2 × 2 × 3 = 12"
+   ],
+   "want": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ],
+   "ok": true,
+   "feedback": "Excellent work! Every step is correct. The answer 12 is right. The correct answer is 12."
+  },
+  {
+   "q": "Evaluate: 7/8 - 1/4",
+   "steps": [
+    "7/8 - 1/4 = 7/8 - 2/8",
+    "= 5/8"
+   ],
+   "want": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ],
+   "ok": true,
+   "feedback": "Well done! Your answer 5/8 is correct."
+  },
+  {
+   "q": "Find 2/3 of 27.",
+   "steps": [
+    "27 ÷ 3 = 9",
+    "9 × 2 = 18"
+   ],
+   "want": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ],
+   "ok": true,
+   "feedback": "Excellent work! Every step is correct. The answer 18 is right. The correct answer is 18."
+  }
+ ]
+}

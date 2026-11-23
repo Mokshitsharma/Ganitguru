@@ -1,0 +1,1244 @@
+{
+ "rows": [
+  {
+   "chapter": "1 Patterns",
+   "q": "What is the next number in the sequence 2, 4, 6, 8, ...?",
+   "want": "10",
+   "got": "10",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "10",
+   "model_confident": true,
+   "steps": [
+    "Observe the given numbers: 2, 4, 6, 8.",
+    "Find the difference between consecutive terms: 4‑2 = 2, 6‑4 = 2, 8‑6 = 2.",
+    "Since the common difference is 2, the sequence is an arithmetic progression with first term a₁ = 2 and common difference d = 2.",
+    "Next term = last term + common difference = 8 + 2 = 10."
+   ],
+   "s": 3.8
+  },
+  {
+   "chapter": "1 Patterns",
+   "q": "Find the next term: 1, 4, 9, 16, 25, ?",
+   "want": "36",
+   "got": "36",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "36",
+   "model_confident": true,
+   "steps": [
+    "Observe the numbers: 1, 4, 9, 16, 25",
+    "Each number can be written as a square: 1=1², 4=2², 9=3², 16=4², 25=5²",
+    "The pattern is n² where n starts from 1 and increases by 1 each step",
+    "Therefore the next n is 6, so the next term is 6²=36"
+   ],
+   "s": 4.1
+  },
+  {
+   "chapter": "1 Patterns",
+   "q": "What is the sum of the first 10 odd numbers?",
+   "want": "100",
+   "got": "100",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "100",
+   "model_confident": true,
+   "steps": [
+    "List the first 10 odd numbers: 1, 3, 5, 7, 9, 11, 13, 15, 17, 19.",
+    "Add them directly or use the known formula: sum of first n odd numbers = n².",
+    "Here n = 10, so sum = 10² = 100."
+   ],
+   "s": 4.1
+  },
+  {
+   "chapter": "1 Patterns",
+   "q": "Find the next number: 1, 3, 6, 10, 15, ?",
+   "want": "21",
+   "got": "21",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "21",
+   "model_confident": true,
+   "steps": [
+    "Observe the differences between successive terms: 3-1=2, 6-3=3, 10-6=4, 15-10=5",
+    "The differences are consecutive natural numbers 2,3,4,5",
+    "Add the next natural number 6 to the last term 15",
+    "15+6=21"
+   ],
+   "s": 4.3
+  },
+  {
+   "chapter": "1 Patterns",
+   "q": "What is the 10th term of the sequence 3, 7, 11, 15, ...?",
+   "want": "39",
+   "got": "39",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "39",
+   "model_confident": true,
+   "steps": [
+    "Identify common difference d = 7-3 = 4",
+    "Use formula a_n = a1 + (n-1)d",
+    "Plug n=10: a_10 = 3 + (10-1)*4",
+    "Calculate: (10-1)*4 = 36",
+    "Add to first term: 3 + 36 = 39"
+   ],
+   "s": 4.3
+  },
+  {
+   "chapter": "1 Patterns",
+   "q": "Find the next number: 1, 2, 4, 8, 16, ?",
+   "want": "32",
+   "got": "32",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "32",
+   "model_confident": true,
+   "steps": [
+    "Observe the given numbers: 1, 2, 4, 8, 16.",
+    "Find the relation between consecutive terms: 2 ÷ 1 = 2, 4 ÷ 2 = 2, 8 ÷ 4 = 2, 16 ÷ 8 = 2.",
+    "Each term is obtained by multiplying the previous term by 2 (a geometric progression with common ratio 2).",
+    "Therefore the next term = 16 × 2 = 32."
+   ],
+   "s": 5.5
+  },
+  {
+   "chapter": "1 Patterns",
+   "q": "Find the sum 1 + 2 + 3 + ... + 20.",
+   "want": "210",
+   "got": "210",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "210",
+   "model_confident": true,
+   "steps": [
+    "The numbers 1,2,3,…,20 form an arithmetic series with first term a=1, last term l=20, and number of terms n=20.",
+    "Use the sum formula for an arithmetic series: Sum = n(a + l)/2.",
+    "Substitute the values: Sum = 20(1 + 20)/2.",
+    "Calculate inside the brackets: 1 + 20 = 21.",
+    "Multiply: 20 × 21 = 420.",
+    "Divide by 2: 420 ÷ 2 = 210."
+   ],
+   "s": 4.1
+  },
+  {
+   "chapter": "2 Angles",
+   "q": "What is the measure of a right angle in degrees?",
+   "want": "90",
+   "got": "90°",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "90°",
+   "model_confident": true,
+   "steps": [
+    "A right angle is the angle formed when two lines intersect to make a perfect L shape.",
+    "In a straight line the total angle is 180°.",
+    "A right angle is exactly half of a straight line, so 180° ÷ 2 = 90°."
+   ],
+   "s": 3.9
+  },
+  {
+   "chapter": "2 Angles",
+   "q": "How many degrees are there in a straight angle?",
+   "want": "180",
+   "got": "180°",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "180°",
+   "model_confident": true,
+   "steps": [
+    "A straight angle is the angle formed when the two arms lie on the same straight line.",
+    "A full rotation (a complete circle) measures 360°.",
+    "A straight line is exactly half of a full rotation, so a straight angle is half of 360°.",
+    "Therefore, 360° ÷ 2 = 180°."
+   ],
+   "s": 3.5
+  },
+  {
+   "chapter": "2 Angles",
+   "q": "Two angles together make a right angle. One angle is 35°. Find the other angle.",
+   "want": "55",
+   "got": "55°",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "55°",
+   "model_confident": true,
+   "steps": [
+    "A right angle measures 90°.",
+    "Given angle = 35°.",
+    "Other angle = 90° - 35° = 55°."
+   ],
+   "s": 3.9
+  },
+  {
+   "chapter": "2 Angles",
+   "q": "Two angles together make a straight angle. One angle is 110°. Find the other angle.",
+   "want": "70",
+   "got": "70°",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "70°",
+   "model_confident": true,
+   "steps": [
+    "Let the unknown angle be x degrees.",
+    "Since the two angles form a straight angle, their sum is 180°: 110 + x = 180.",
+    "Subtract 110 from both sides: x = 180 - 110.",
+    "x = 70°"
+   ],
+   "s": 3.9
+  },
+  {
+   "chapter": "2 Angles",
+   "q": "What is the angle between the hands of a clock at 3 o'clock?",
+   "want": "90",
+   "got": "90°",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "90°",
+   "model_confident": true,
+   "steps": [
+    "At 12 o'clock the hour and minute hands are together, angle 0°.",
+    "In 1 hour the minute hand moves 360° while the hour hand moves 30° (since 360°/12).",
+    "Therefore the relative speed = 360°‑30° = 330° per hour = 5.5° per minute.",
+    "At 3 o'clock the minute hand points at 12 and the hour hand points exactly at 3, which is 3×30° = 90° from 12."
+   ],
+   "s": 4.3
+  },
+  {
+   "chapter": "2 Angles",
+   "q": "Through how many degrees does the minute hand of a clock turn in 20 minutes?",
+   "want": "120",
+   "got": "120°",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "120°",
+   "model_confident": true,
+   "steps": [
+    "The minute hand makes a full circle (360°) in 60 minutes.",
+    "Therefore, in 1 minute it turns 360° ÷ 60 = 6°.",
+    "In 20 minutes it turns 20 × 6° = 120°."
+   ],
+   "s": 8.0
+  },
+  {
+   "chapter": "2 Angles",
+   "q": "Is an angle of 120° acute, right or obtuse?",
+   "want": "obtuse",
+   "ok": false,
+   "error": "HTTP 503: {\"error\":\"AllProvidersFailed: groq/openai/gpt-oss-120b try 1: rate_limit: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m83rs | gro"
+  },
+  {
+   "chapter": "3 Number Play",
+   "q": "Write the largest 5-digit number using the digits 3, 8, 1, 5, 9 once each.",
+   "want": "98531",
+   "got": "98531",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "98531",
+   "model_confident": true,
+   "steps": [
+    "List the given digits: 3, 8, 1, 5, 9.",
+    "Arrange them in decreasing order to get the biggest possible number: 9, 8, 5, 3, 1.",
+    "Write the digits together as a 5‑digit number: 98531."
+   ],
+   "s": 4.5
+  },
+  {
+   "chapter": "3 Number Play",
+   "q": "What is the smallest 4-digit number?",
+   "want": "1000",
+   "got": "1000",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "1000",
+   "model_confident": true,
+   "steps": [
+    "A 4‑digit number has four places: thousands, hundreds, tens and units.",
+    "The smallest digit that can appear in the thousands place (the leftmost place) is 1, because 0 would make it a 3‑digit number.",
+    "To make the overall number as small as possible, put the smallest digit 0 in the remaining three places.",
+    "Thus the number is 1 0 0 0, i.e. 1000."
+   ],
+   "s": 3.9
+  },
+  {
+   "chapter": "3 Number Play",
+   "q": "What is the sum of the digits of 4567?",
+   "want": "22",
+   "got": "22",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "22",
+   "model_confident": true,
+   "steps": [
+    "Write the number 4567 as its individual digits: 4, 5, 6, 7.",
+    "Add the digits: 4+5=9, 9+6=15, 15+7=22."
+   ],
+   "s": 8.2
+  },
+  {
+   "chapter": "3 Number Play",
+   "q": "What is the place value of 7 in 47325?",
+   "want": "7000",
+   "ok": false,
+   "error": "HTTP 503: {\"error\":\"AllProvidersFailed: groq/openai/gpt-oss-120b try 1: rate_limit: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m83rs | gro"
+  },
+  {
+   "chapter": "3 Number Play",
+   "q": "Round 4682 to the nearest hundred.",
+   "want": "4700",
+   "got": "4700",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "4700",
+   "model_confident": true,
+   "steps": [
+    "Identify the place value to which we have to round: the hundreds place.",
+    "Look at the digit right after the hundreds place, i.e., the tens digit.",
+    "In 4682, the hundreds digit is 6 and the tens digit is 8.",
+    "Since the tens digit (8) is 5 or more, we increase the hundreds digit by 1.",
+    "Thus 6 becomes 7 and replace the tens and units digits by 0.",
+    "The rounded number is 4700."
+   ],
+   "s": 5.1
+  },
+  {
+   "chapter": "3 Number Play",
+   "q": "How many 3-digit numbers are there?",
+   "want": "900",
+   "got": "900",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "900",
+   "model_confident": true,
+   "steps": [
+    "A 3‑digit number must be between 100 and 999 inclusive.",
+    "The smallest 3‑digit number is 100 and the largest is 999.",
+    "Number of integers from a to b inclusive = b‑a+1.",
+    "So count = 999‑100+1 = 900."
+   ],
+   "s": 4.9
+  },
+  {
+   "chapter": "3 Number Play",
+   "q": "Which is greater: 45678 or 45768?",
+   "want": "45768",
+   "got": "45768",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "45768 is greater",
+   "model_confident": false,
+   "steps": [
+    "Arrange in increasing order: 45678 < 45768",
+    "Answer: 45768"
+   ],
+   "s": 6.9
+  },
+  {
+   "chapter": "4 Data",
+   "q": "The marks of 5 students are 6, 8, 5, 9 and 7. What is the total of their marks?",
+   "want": "35",
+   "got": "35",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "35",
+   "model_confident": true,
+   "steps": [
+    "List the marks: 6, 8, 5, 9, 7",
+    "Add the first two numbers: 6+8=14",
+    "Add the next number: 14+5=19",
+    "Add the next number: 19+9=28",
+    "Add the last number: 28+7=35"
+   ],
+   "s": 3.8
+  },
+  {
+   "chapter": "4 Data",
+   "q": "A tally shows 4 groups of five marks and 3 more marks. What number does it show?",
+   "want": "23",
+   "ok": false,
+   "error": "HTTP 503: {\"error\":\"AllProvidersFailed: groq/openai/gpt-oss-120b try 1: rate_limit: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m83rs | gro"
+  },
+  {
+   "chapter": "4 Data",
+   "q": "In a pictograph one symbol stands for 10 books. How many books do 7 symbols show?",
+   "want": "70",
+   "got": "70 books",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "70 books",
+   "model_confident": true,
+   "steps": [
+    "One symbol = 10 books",
+    "Number of symbols = 7",
+    "Total books = 7 × 10",
+    "Calculate 7 × 10 = 70"
+   ],
+   "s": 5.4
+  },
+  {
+   "chapter": "4 Data",
+   "q": "In a bar graph the scale is 1 unit = 5 students. A bar is 6 units tall. How many students does it show?",
+   "want": "30",
+   "got": "30 students",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "30 students",
+   "model_confident": true,
+   "steps": [
+    "Identify the scale: 1 unit represents 5 students.",
+    "The bar is 6 units tall, so multiply the number of units by the number of students per unit.",
+    "Students shown = 6 × 5 = 30."
+   ],
+   "s": 4.9
+  },
+  {
+   "chapter": "4 Data",
+   "q": "What is the difference between the highest and the lowest of 12, 8, 15 and 5?",
+   "want": "10",
+   "got": "10",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "10",
+   "model_confident": true,
+   "steps": [
+    "List the numbers: 12, 8, 15, 5",
+    "Identify the highest number: 15",
+    "Identify the lowest number: 5",
+    "Subtract the lowest from the highest: 15-5 = 10"
+   ],
+   "s": 4.4
+  },
+  {
+   "chapter": "5 Prime Time",
+   "q": "Is 91 a prime number?",
+   "want": "no",
+   "got": "No, 91 is not a prime number because 91 = 7 × 13",
+   "kind": "bool",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "No, 91 is not a prime number because 91 = 7 × 13",
+   "model_confident": true,
+   "steps": [
+    "Step 1: To check if a number n is prime, test divisibility by all prime numbers up to √n.",
+    "Step 2: √91 is about 9.5, so we only need to try the primes 2,3,5,7.",
+    "Step 3: 91 is odd, so not divisible by 2.",
+    "Step 4: Sum of digits 9+1=10, not a multiple of 3, so not divisible by 3.",
+    "Step 5: Last digit is not 0 or 5, so not divisible by 5.",
+    "Step 6: Divide 91 by 7: 91 ÷ 7 = 13, which is an integer.",
+    "Step 7: Since 91 = 7 × 13, it has factors other than 1 and itself."
+   ],
+   "s": 4.6
+  },
+  {
+   "chapter": "5 Prime Time",
+   "q": "Find the HCF of 24 and 36.",
+   "want": "12",
+   "got": "12",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "12",
+   "model_confident": true,
+   "steps": [
+    "Write the prime factorisation of each number.",
+    "24 = 2 × 2 × 2 × 3 = 2³ × 3",
+    "36 = 2 × 2 × 3 × 3 = 2² × 3²",
+    "Identify the common prime factors with the smallest powers: 2² and 3¹",
+    "Multiply the common factors: 2² × 3 = 4 × 3 = 12"
+   ],
+   "s": 5.7
+  },
+  {
+   "chapter": "5 Prime Time",
+   "q": "Find the LCM of 12 and 18.",
+   "want": "36",
+   "got": "36",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "36",
+   "model_confident": true,
+   "steps": [
+    "Write the prime factorisation of each number: 12 = 2^2 × 3, 18 = 2 × 3^2.",
+    "Take the highest power of each prime that appears: 2^2 and 3^2.",
+    "Multiply these highest powers: 2^2 × 3^2 = 4 × 9 = 36."
+   ],
+   "s": 8.6
+  },
+  {
+   "chapter": "5 Prime Time",
+   "q": "Write the prime factorisation of 84.",
+   "want": "2 × 2 × 3 × 7",
+   "got": "2 × 2 × 3 × 7",
+   "kind": "factorisation",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "84 = 2 × 2 × 3 × 7",
+   "model_confident": false,
+   "steps": [
+    "84 ÷ 2 = 42",
+    "42 ÷ 2 = 21",
+    "21 ÷ 3 = 7",
+    "7 ÷ 7 = 1",
+    "84 = 2 × 2 × 3 × 7",
+    "Answer: 2 × 2 × 3 × 7"
+   ],
+   "s": 9.5
+  },
+  {
+   "chapter": "5 Prime Time",
+   "q": "Is 2346 divisible by 3?",
+   "want": "yes",
+   "got": "Yes, 2346 is divisible by 3.",
+   "kind": "bool",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "Yes, 2346 is divisible by 3.",
+   "model_confident": true,
+   "steps": [
+    "Add the digits of the number: 2+3+4+6 = 15.",
+    "Check if the sum 15 is divisible by 3. Since 15 ÷ 3 = 5 with no remainder, the sum is divisible by 3.",
+    "Therefore the original number 2346 is also divisible by 3."
+   ],
+   "s": 6.1
+  },
+  {
+   "chapter": "5 Prime Time",
+   "q": "Is 1236 divisible by 4?",
+   "want": "yes",
+   "got": "Yes, 1236 is divisible by 4 because the last two digits 36 are divisible by 4.",
+   "kind": "bool",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "Yes, 1236 is divisible by 4 because the last two digits 36 are divisible by 4.",
+   "model_confident": true,
+   "steps": [
+    "Step 1: For divisibility by 4, look at the last two digits of the number.",
+    "Step 2: The last two digits of 1236 are 36.",
+    "Step 3: Divide 36 by 4. 36 ÷ 4 = 9 with remainder 0.",
+    "Step 4: Since the remainder is 0, the number formed by the last two digits is divisible by 4, so the whole number 1236 is divisible by 4."
+   ],
+   "s": 5.7
+  },
+  {
+   "chapter": "5 Prime Time",
+   "q": "List the prime numbers between 20 and 40.",
+   "want": "23, 29, 31, 37",
+   "ok": false,
+   "error": "HTTP 503: {\"error\":\"AllProvidersFailed: groq/openai/gpt-oss-120b try 1: rate_limit: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m83rs | gro"
+  },
+  {
+   "chapter": "5 Prime Time",
+   "q": "Two bells ring every 6 minutes and every 8 minutes. They ring together now. After how many minutes will they next ring together?",
+   "want": "24",
+   "got": "24 minutes",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "24 minutes",
+   "model_confident": true,
+   "steps": [
+    "The two bells ring at regular intervals of 6 min and 8 min.",
+    "To find when they will ring together again, we need the Least Common Multiple (LCM) of 6 and 8.",
+    "Prime factorise: 6 = 2 × 3, 8 = 2 × 2 × 2.",
+    "Take the highest power of each prime: 2³ = 8 and 3¹ = 3.",
+    "LCM = 8 × 3 = 24.",
+    "Therefore the bells will ring together after 24 minutes."
+   ],
+   "s": 4.5
+  },
+  {
+   "chapter": "6 Perimeter/Area",
+   "q": "Find the perimeter of a rectangle 12 cm long and 8 cm wide.",
+   "want": "40 cm",
+   "got": "40 cm",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "40 cm",
+   "model_confident": true,
+   "steps": [
+    "Perimeter of a rectangle = 2 × (length + width)",
+    "Substitute length = 12 cm and width = 8 cm",
+    "Add length and width: 12 + 8 = 20 cm",
+    "Multiply by 2: 2 × 20 = 40 cm"
+   ],
+   "s": 5.5
+  },
+  {
+   "chapter": "6 Perimeter/Area",
+   "q": "Find the area of a square of side 9 m.",
+   "want": "81 sq m",
+   "ok": false,
+   "error": "HTTP 503: {\"error\":\"AllProvidersFailed: groq/openai/gpt-oss-120b try 1: rate_limit: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m83rs | gro"
+  },
+  {
+   "chapter": "6 Perimeter/Area",
+   "q": "The perimeter of a square is 48 cm. Find its side.",
+   "want": "12 cm",
+   "got": "12 cm",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "12 cm",
+   "model_confident": true,
+   "steps": [
+    "Perimeter of a square = 4 × side",
+    "Given perimeter = 48 cm, so 4 × side = 48",
+    "Divide both sides by 4: side = 48 ÷ 4",
+    "Calculate: side = 12 cm"
+   ],
+   "s": 5.5
+  },
+  {
+   "chapter": "6 Perimeter/Area",
+   "q": "Find the perimeter of an equilateral triangle of side 7 cm.",
+   "want": "21 cm",
+   "got": "21 cm",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "21 cm",
+   "model_confident": true,
+   "steps": [
+    "An equilateral triangle has all three sides equal.",
+    "Perimeter = sum of all three sides = 3 × side length.",
+    "Given side = 7 cm, so Perimeter = 3 × 7 cm = 21 cm."
+   ],
+   "s": 4.1
+  },
+  {
+   "chapter": "6 Perimeter/Area",
+   "q": "What would be the cost of fencing a rectangular park whose length is 150 m and breadth is 120 m, if the fence costs ₹40 per metre?",
+   "want": "₹21600",
+   "got": "₹21,600",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "₹21,600",
+   "model_confident": true,
+   "steps": [
+    "Perimeter of a rectangle = 2 × (length + breadth)",
+    "Substitute length = 150 m and breadth = 120 m: Perimeter = 2 × (150 + 120)",
+    "Add inside the brackets: 150 + 120 = 270 m",
+    "Multiply by 2: Perimeter = 2 × 270 = 540 m",
+    "Cost = Perimeter × cost per metre = 540 × 40"
+   ],
+   "s": 9.0
+  },
+  {
+   "chapter": "6 Perimeter/Area",
+   "q": "A rectangle has area 96 sq cm and length 12 cm. Find its breadth.",
+   "want": "8 cm",
+   "got": "8 cm",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "8 cm",
+   "model_confident": true,
+   "steps": [
+    "Area of a rectangle = length × breadth",
+    "Breadth = Area ÷ length",
+    "Breadth = 96 ÷ 12",
+    "Breadth = 8 cm"
+   ],
+   "s": 8.8
+  },
+  {
+   "chapter": "6 Perimeter/Area",
+   "q": "How many square tiles of side 2 m are needed to cover a floor 10 m long and 8 m wide?",
+   "want": "20",
+   "got": "20",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "20",
+   "model_confident": true,
+   "steps": [
+    "Area of the floor = length × breadth = 10 m × 8 m = 80 m²",
+    "Area of one square tile = side × side = 2 m × 2 m = 4 m²",
+    "Number of tiles needed = Area of floor ÷ Area of one tile = 80 m² ÷ 4 m² = 20"
+   ],
+   "s": 4.0
+  },
+  {
+   "chapter": "7 Fractions",
+   "q": "Evaluate: 3/4 + 5/6",
+   "want": "19/12",
+   "got": "19/12",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "19/12 or 1 ⅞",
+   "model_confident": false,
+   "steps": [
+    "LCM of the denominators 4 and 6 = 12",
+    "Make equivalent fractions: 3/4 = 9/12 and 5/6 = 10/12",
+    "Add the numerators: 9 + 10 = 19, so we get 19/12",
+    "Answer: 19/12"
+   ],
+   "s": 9.4
+  },
+  {
+   "chapter": "7 Fractions",
+   "q": "Reduce 18/24 to its lowest terms.",
+   "want": "3/4",
+   "got": "3/4",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "3/4",
+   "model_confident": true,
+   "steps": [
+    "Identify the greatest common divisor (GCD) of numerator 18 and denominator 24.",
+    "Prime factorise: 18 = 2 × 3², 24 = 2³ × 3.",
+    "Common factors are 2 and 3, so GCD = 2 × 3 = 6.",
+    "Divide both numerator and denominator by 6: 18 ÷ 6 = 3, 24 ÷ 6 = 4."
+   ],
+   "s": 4.7
+  },
+  {
+   "chapter": "7 Fractions",
+   "q": "Evaluate: 7/8 - 1/4",
+   "want": "5/8",
+   "got": "5/8",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "5/8",
+   "model_confident": true,
+   "steps": [
+    "Write both fractions with a common denominator.",
+    "The denominator 8 works for both because 8 is a multiple of 4.",
+    "Convert 1/4 to an equivalent fraction with denominator 8: 1/4 = (1×2)/(4×2) = 2/8.",
+    "Now subtract: 7/8 - 2/8 = (7-2)/8 = 5/8."
+   ],
+   "s": 3.7
+  },
+  {
+   "chapter": "7 Fractions",
+   "q": "Which is greater, 3/5 or 4/7?",
+   "want": "3/5",
+   "ok": false,
+   "error": "HTTP 503: {\"error\":\"AllProvidersFailed: groq/openai/gpt-oss-120b try 1: rate_limit: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m83rs | gro"
+  },
+  {
+   "chapter": "7 Fractions",
+   "q": "Convert 17/5 into a mixed fraction.",
+   "want": "3 2/5",
+   "got": "3 2/5",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "3 2/5",
+   "model_confident": true,
+   "steps": [
+    "Divide the numerator 17 by the denominator 5.",
+    "17 ÷ 5 = 3 remainder 2.",
+    "The whole number part of the mixed fraction is the quotient 3.",
+    "The fractional part is the remainder over the original denominator, i.e., 2/5."
+   ],
+   "s": 3.2
+  },
+  {
+   "chapter": "7 Fractions",
+   "q": "Find 2/3 of 27.",
+   "want": "18",
+   "got": "18",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "18",
+   "model_confident": true,
+   "steps": [
+    "Write 2/3 of 27 as (2/3)×27.",
+    "Multiply numerator with 27: 2×27 = 54.",
+    "Divide the product by denominator 3: 54 ÷ 3 = 18.",
+    "Therefore, 2/3 of 27 = 18."
+   ],
+   "s": 8.9
+  },
+  {
+   "chapter": "7 Fractions",
+   "q": "Evaluate: 2 1/2 + 1 3/4",
+   "want": "17/4",
+   "got": "4 1/4",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "4 1/4",
+   "model_confident": true,
+   "steps": [
+    "Convert mixed numbers to improper fractions: 2 1/2 = (2×2+1)/2 = 5/2; 1 3/4 = (1×4+3)/4 = 7/4.",
+    "Find a common denominator (LCM of 2 and 4 is 4). Convert 5/2 to fourths: 5/2 = (5×2)/(2×2) = 10/4.",
+    "Add the fractions: 10/4 + 7/4 = (10+7)/4 = 17/4.",
+    "Convert back to a mixed number: 17 ÷ 4 = 4 remainder 1, so 17/4 = 4 1/4."
+   ],
+   "s": 5.3
+  },
+  {
+   "chapter": "8 Constructions",
+   "q": "How many right angles does a rectangle have?",
+   "want": "4",
+   "got": "4",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "4",
+   "model_confident": true,
+   "steps": [
+    "A rectangle is a quadrilateral with all four sides opposite each other equal and each interior angle a right angle.",
+    "By definition, each corner of a rectangle forms a 90° angle.",
+    "Since a rectangle has four corners, it has four right angles."
+   ],
+   "s": 7.8
+  },
+  {
+   "chapter": "8 Constructions",
+   "q": "What is the measure of each angle of a rectangle?",
+   "want": "90",
+   "got": "90°",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "90°",
+   "model_confident": true,
+   "steps": [
+    "A rectangle is a quadrilateral with opposite sides parallel and all four angles are right angles.",
+    "The sum of interior angles of any quadrilateral is 360° (since (n‑2)×180° for n=4).",
+    "If all four angles are equal, each angle = 360° ÷ 4 = 90°."
+   ],
+   "s": 4.1
+  },
+  {
+   "chapter": "8 Constructions",
+   "q": "One diagonal of a rectangle is 10 cm. How long is the other diagonal?",
+   "want": "10 cm",
+   "got": "10 cm",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "10 cm",
+   "model_confident": true,
+   "steps": [
+    "In a rectangle, opposite sides are equal and the angles are right angles.",
+    "A rectangle is a special type of parallelogram where the diagonals are equal in length.",
+    "Therefore both diagonals have the same length.",
+    "Given one diagonal = 10 cm, the other diagonal is also 10 cm."
+   ],
+   "s": 3.7
+  },
+  {
+   "chapter": "8 Constructions",
+   "q": "A circle has radius 4 cm. What is its diameter?",
+   "want": "8 cm",
+   "got": "8 cm",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "8 cm",
+   "model_confident": true,
+   "steps": [
+    "The diameter of a circle is twice its radius.",
+    "Given radius r = 4 cm, multiply by 2: D = 2 × r = 2 × 4 cm = 8 cm."
+   ],
+   "s": 4.5
+  },
+  {
+   "chapter": "8 Constructions",
+   "q": "Explain how to draw a square of side 5 cm with a ruler and compass.",
+   "want": "",
+   "got": "",
+   "kind": "manual",
+   "ok": true,
+   "verified_by": "none",
+   "model_answer": "A square of side 5 cm can be constructed by the above steps.",
+   "model_confident": false,
+   "steps": [
+    "This is a drawing or explaining question. I can only check questions with a number or exact answer, so I won't guess here. Follow the steps in your Ganita Prakash book and show your drawing to your teacher."
+   ],
+   "s": 10.1
+  },
+  {
+   "chapter": "9 Symmetry",
+   "q": "How many lines of symmetry does a square have?",
+   "want": "4",
+   "ok": false,
+   "error": "HTTP 503: {\"error\":\"AllProvidersFailed: groq/openai/gpt-oss-120b try 1: rate_limit: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m83rs | gro"
+  },
+  {
+   "chapter": "9 Symmetry",
+   "q": "How many lines of symmetry does an equilateral triangle have?",
+   "want": "3",
+   "got": "3",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "3",
+   "model_confident": true,
+   "steps": [
+    "An equilateral triangle has all three sides equal and all three interior angles equal (60° each).",
+    "A line of symmetry is a line that divides the figure into two mirror‑image halves.",
+    "If we draw a line from any vertex to the midpoint of the opposite side, the two halves match exactly because the sides and angles on each side are equal.",
+    "There are three vertices, so we can draw three such lines, each passing through a different vertex and the midpoint of the opposite side.",
+    "No other line can produce two identical halves, so the total number of lines of symmetry is 3."
+   ],
+   "s": 6.1
+  },
+  {
+   "chapter": "9 Symmetry",
+   "q": "How many lines of symmetry does a rectangle have?",
+   "want": "2",
+   "got": "2",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "2",
+   "model_confident": true,
+   "steps": [
+    "A line of symmetry is a line that divides a figure into two mirror‑image halves.",
+    "A rectangle has two pairs of opposite sides that are equal and parallel.",
+    "If we draw a line joining the mid‑points of the longer sides, the rectangle folds onto itself – this is a vertical line of symmetry.",
+    "If we draw a line joining the mid‑points of the shorter sides, the rectangle also folds onto itself – this is a horizontal line of symmetry.",
+    "No other line (diagonal or any other angle) will produce two identical halves because the opposite sides are of different lengths.",
+    "Hence the rectangle has exactly two lines of symmetry."
+   ],
+   "s": 5.3
+  },
+  {
+   "chapter": "9 Symmetry",
+   "q": "How many lines of symmetry does a circle have?",
+   "want": "infinitely many",
+   "got": "infinitely many",
+   "kind": "text",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "Infinitely many (or an infinite number)",
+   "model_confident": false,
+   "steps": [
+    "Fold the circle along each possible line and count the folds where both halves match exactly.",
+    "Answer: infinitely many"
+   ],
+   "s": 4.1
+  },
+  {
+   "chapter": "9 Symmetry",
+   "q": "What is the order of rotational symmetry of a square?",
+   "want": "4",
+   "got": "4",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "4",
+   "model_confident": true,
+   "steps": [
+    "A square can be rotated about its centre.",
+    "When rotated 90° it coincides with its original position.",
+    "When rotated 180° it again coincides with its original position.",
+    "When rotated 270° it again coincides with its original position.",
+    "A full turn of 360° brings it back to the start.",
+    "Thus the square matches its original position 4 times in one complete turn."
+   ],
+   "s": 4.1
+  },
+  {
+   "chapter": "9 Symmetry",
+   "q": "What is the smallest angle of rotational symmetry of a regular hexagon?",
+   "want": "60",
+   "got": "60°",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "60°",
+   "model_confident": true,
+   "steps": [
+    "A regular hexagon has 6 equal sides and 6 equal angles.",
+    "Rotational symmetry means the figure looks the same after a rotation about its centre.",
+    "The smallest rotation that maps the hexagon onto itself is turning it so that one vertex takes the place of the next vertex.",
+    "Since there are 6 vertices, a full turn (360°) is divided into 6 equal parts.",
+    "Therefore the smallest angle of rotational symmetry = 360° ÷ 6 = 60°."
+   ],
+   "s": 5.5
+  },
+  {
+   "chapter": "10 Integers",
+   "q": "Evaluate: -7 + 12",
+   "want": "5",
+   "got": "5",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "5",
+   "model_confident": true,
+   "steps": [
+    "Identify the integers: -7 and +12.",
+    "Add them: -7 + 12 = 5."
+   ],
+   "s": 3.9
+  },
+  {
+   "chapter": "10 Integers",
+   "q": "Evaluate: -5 - 8",
+   "want": "-13",
+   "got": "-13",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "-13",
+   "model_confident": true,
+   "steps": [
+    "Write the expression: -5 - 8",
+    "Combine the two negative numbers by adding their absolute values: 5 + 8 = 13",
+    "Since both numbers are negative, keep the negative sign: -13"
+   ],
+   "s": 7.6
+  },
+  {
+   "chapter": "10 Integers",
+   "q": "Evaluate: 6 - (-4)",
+   "want": "10",
+   "got": "10",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "10",
+   "model_confident": true,
+   "steps": [
+    "Subtracting a negative is same as adding its positive.",
+    "6 - (-4) = 6 + 4",
+    "6 + 4 = 10"
+   ],
+   "s": 5.3
+  },
+  {
+   "chapter": "10 Integers",
+   "q": "A lift is at floor -2 and goes up 5 floors. Which floor is it on now?",
+   "want": "3",
+   "got": "3",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "3",
+   "model_confident": true,
+   "steps": [
+    "Start from the given floor: -2.",
+    "Going up 5 floors means add 5 to the current floor.",
+    "-2 + 5 = 3."
+   ],
+   "s": 5.0
+  },
+  {
+   "chapter": "10 Integers",
+   "q": "The temperature is 3°C and it falls by 9°C. What is the new temperature?",
+   "want": "-6",
+   "got": "-6°C",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "-6°C",
+   "model_confident": true,
+   "steps": [
+    "Initial temperature = 3°C",
+    "Temperature falls by 9°C, so we subtract: 3°C - 9°C",
+    "3 - 9 = -6",
+    "New temperature = -6°C"
+   ],
+   "s": 7.6
+  },
+  {
+   "chapter": "10 Integers",
+   "q": "Which is smaller: -8 or -3?",
+   "want": "-8",
+   "got": "-8",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "-8",
+   "model_confident": true,
+   "steps": [
+    "Place the numbers on a number line: ... -8 ---- -5 ---- -3 ---- 0 ...",
+    "On a number line, the point farther to the left represents the smaller value.",
+    "Since -8 lies to the left of -3, -8 is the smaller number."
+   ],
+   "s": 8.9
+  },
+  {
+   "chapter": "10 Integers",
+   "q": "Evaluate: -15 + (-10) + 20",
+   "want": "-5",
+   "got": "-5",
+   "kind": "auto",
+   "ok": true,
+   "verified_by": "sympy",
+   "model_answer": "-5",
+   "model_confident": true,
+   "steps": [
+    "Step 1: Add the first two numbers: -15 + (-10) = -25",
+    "Step 2: Add the result to 20: -25 + 20 = -5"
+   ],
+   "s": 4.0
+  }
+ ],
+ "marking": [
+  {
+   "q": "Evaluate: 3/4 + 5/6",
+   "steps": [
+    "3/4 + 5/6 = 9/12 + 10/12",
+    "= 19/24"
+   ],
+   "want": [
+    false,
+    2
+   ],
+   "got": [
+    false,
+    2
+   ],
+   "ok": true,
+   "feedback": "Great effort in finding a common denominator! In step 2 you added the denominators again, writing 19/24 instead of keeping the denominator 12, so the sum should be 19/12. The correct answer is 19/12."
+  },
+  {
+   "q": "Evaluate: 3/4 + 5/6",
+   "steps": [
+    "3/4 + 5/6 = 9/12 + 10/12",
+    "= 19/12"
+   ],
+   "want": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ],
+   "ok": true,
+   "feedback": "Well done! You correctly found the common denominator (12) and added the fractions to get 19/12. No mistakes in your steps. Keep it up! The correct answer is 19/12."
+  },
+  {
+   "q": "Evaluate: -5 - 8",
+   "steps": [
+    "-5 - 8 = -5 + (-8)",
+    "= 3"
+   ],
+   "want": [
+    false,
+    2
+   ],
+   "got": [
+    false,
+    2
+   ],
+   "ok": true,
+   "feedback": "Good job writing -5 - 8 as -5 + (-8); that shows you know the rule for subtraction of integers. The mistake is in step 2 where you wrote the result as 3. Adding two negative numbers gives a negative sum, not a positive one. The correct calculation is -5 + (-8) = -13. The correct answer is -13."
+  },
+  {
+   "q": "Evaluate: -7 + 12",
+   "steps": [
+    "-7 + 12 = 12 - 7",
+    "= 4"
+   ],
+   "want": [
+    false,
+    2
+   ],
+   "got": [
+    false,
+    2
+   ],
+   "ok": true,
+   "feedback": "Well done for changing the order to 12 - 7 – that is correct. The mistake is in the subtraction: 12 - 7 equals 5, not 4. The correct answer is 5."
+  },
+  {
+   "q": "Find the perimeter of a rectangle 12 cm long and 8 cm wide.",
+   "steps": [
+    "P = 12 + 8",
+    "= 20 cm"
+   ],
+   "want": [
+    false,
+    1
+   ],
+   "got": [
+    false,
+    1
+   ],
+   "ok": true,
+   "feedback": "Good try! You added the length and width correctly, but the perimeter formula needs both sides counted twice. The first step missed the factor 2, so the result is half of the true perimeter. The correct calculation is P = 2 × (12 + 8) = 40 cm. The correct answer is 40 cm."
+  },
+  {
+   "q": "Find the HCF of 24 and 36.",
+   "steps": [
+    "24 = 2 × 2 × 2 × 3",
+    "36 = 2 × 2 × 3 × 3",
+    "HCF = 2 × 2 × 3 = 12"
+   ],
+   "want": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ],
+   "ok": true,
+   "feedback": "Well done! You correctly wrote the prime factorisation of both numbers and multiplied the common factors to get 12, which is the right HCF. Keep practicing with different numbers to become even faster. The correct answer is 12."
+  },
+  {
+   "q": "Evaluate: 7/8 - 1/4",
+   "steps": [
+    "7/8 - 1/4 = 7/8 - 2/8",
+    "= 5/8"
+   ],
+   "want": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ],
+   "ok": true,
+   "feedback": "Well done! You correctly found a common denominator (8) and subtracted the numerators to get 5/8. Keep using this method for all fraction problems. The correct answer is 5/8."
+  },
+  {
+   "q": "Find 2/3 of 27.",
+   "steps": [
+    "27 ÷ 3 = 9",
+    "9 × 2 = 18"
+   ],
+   "want": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ],
+   "ok": true,
+   "feedback": "Well done! You correctly divided 27 by 3 and then multiplied by 2, arriving at 18. Keep using this clear two‑step method for fractions of a number. The correct answer is 18."
+  }
+ ]
+}
