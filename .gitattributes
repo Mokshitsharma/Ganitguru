@@ -1,0 +1,2 @@
+# Keep the frozen test set byte-identical on every checkout (its SHA-256 is published in README.md)
+data/test_frozen.jsonl -text

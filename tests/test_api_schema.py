@@ -120,10 +120,10 @@ def test_text_with_student_work_and_schema(monkeypatch):
 
 
 def test_rate_limit_retries_then_falls_back(monkeypatch):
-    pool, log = make_pool(monkeypatch, {"groq": [RateLimit("slow down")] * 3, "gemini": [llm_json()]})
+    pool, log = make_pool(monkeypatch, {"groq": [RateLimit("slow down")] * 4, "gemini": [llm_json()]})
     r = APITeacher(pool).evaluate(text=Q, student_steps=WORK)
     assert r.meta.provider == "gemini"
-    assert [m for m, *_ in log][:3] == [TEXT_MODEL] * 3
+    assert [m for m, *_ in log][:4] == [TEXT_MODEL] * 4  # attempts_per_provider: 4
 
 
 def test_fatal_error_skips_retries(monkeypatch):
@@ -133,7 +133,7 @@ def test_fatal_error_skips_retries(monkeypatch):
 
 
 def test_all_fail(monkeypatch):
-    pool, _ = make_pool(monkeypatch, {"groq": [RateLimit("x")] * 3})
+    pool, _ = make_pool(monkeypatch, {"groq": [RateLimit("x")] * 4})
     with pytest.raises(AllProvidersFailed):
         APITeacher(pool).evaluate(text=Q)
 
@@ -240,3 +240,41 @@ def test_api_photo_without_vision_model_gives_clear_error(monkeypatch):
     with pytest.raises(ValueError, match="cannot read photos"):
         APITeacher(pool).evaluate(image=cv2.imencode(".png", page)[1].tobytes())
     assert log == []
+
+
+class RateLimitWithHeader(Exception):
+    status_code = 429
+
+    def __init__(self, wait):
+        super().__init__("rate limited")
+        self.response = SimpleNamespace(headers={"retry-after": str(wait)})
+
+
+def test_retry_after_parsing():
+    from ganitguru.engine2.providers import retry_after_s
+    assert retry_after_s(RateLimitWithHeader(7)) == 7.0
+    assert retry_after_s(Exception("Rate limit reached. Please try again in 1m2.5s. Visit ...")) == 62.5
+    assert retry_after_s(Exception("Please try again in 820ms.")) == 0.82
+    assert retry_after_s(Exception("no hint")) is None
+
+
+def test_429_honours_retry_after_with_exponential_floor(monkeypatch):
+    pool, log = make_pool(monkeypatch, {"groq": [RateLimitWithHeader(5), RateLimit("x"), llm_json(image_check=False)]})
+    waits = []
+    pool.sleep = waits.append
+    r = APITeacher(pool).evaluate(text=Q)
+    assert r.meta.provider == "groq"
+    assert waits == [5.0, 2.0]  # header 5 s beats backoff 1 s; then backoff 2 s (no header)
+
+
+def test_429_with_long_retry_after_falls_back_to_gemini(monkeypatch):
+    pool, log = make_pool(monkeypatch, {"groq": [RateLimitWithHeader(600)], "gemini": [llm_json(image_check=False)]})
+    waits = []
+    pool.sleep = waits.append
+    r = APITeacher(pool).evaluate(text=Q)
+    assert r.meta.provider == "gemini" and waits == []
+
+
+def test_backoff_is_capped(monkeypatch):
+    pool, _ = make_pool(monkeypatch, {"groq": []})
+    assert pool._wait_s(RateLimit("x"), "rate_limit", 10, [1]) == 20.0

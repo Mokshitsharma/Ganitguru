@@ -1,0 +1,1819 @@
+{
+ "summary": {
+  "n": 112,
+  "recognised": 111,
+  "shown_correct": 111,
+  "not_checked": 1,
+  "model_alone": 40,
+  "shown_with_steps": 112,
+  "errors": 0,
+  "by_chapter": {
+   "1 Patterns": "7/7",
+   "10 Integers": "7/7",
+   "2 Angles": "7/7",
+   "3 Number Play": "7/7",
+   "4 Data": "5/5",
+   "5 Prime Time": "8/8",
+   "6 Perimeter/Area": "7/7",
+   "7 Fractions": "7/7",
+   "8 Constructions": "4/5",
+   "9 Symmetry": "6/6",
+   "dev-b": "46/46"
+  },
+  "avg_s": 2.2,
+  "marking": "8/8"
+ },
+ "results": [
+  {
+   "id": "DA001",
+   "s": 3.2,
+   "error": null,
+   "got": "10",
+   "verified_by": "sympy",
+   "model_answer": "8",
+   "steps": [
+    "Each term is 2 more than the one before.",
+    "8 + 2 = 10",
+    "Answer: 10"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA002",
+   "s": 2.8,
+   "error": null,
+   "got": "36",
+   "verified_by": "sympy",
+   "model_answer": "27",
+   "steps": [
+    "Differences: 3, 5, 7, 9. They grow by 2 each time.",
+    "Next difference = 11, so next term = 25 + 11 = 36",
+    "Answer: 36"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA003",
+   "s": 0.6,
+   "error": null,
+   "got": "100",
+   "verified_by": "sympy",
+   "model_answer": "100",
+   "steps": [
+    "The first 10 odd numbers are 1, 3, 5, ..., 39.",
+    "Pattern: the sum of the first n odd numbers is n × n (a square number).",
+    "Sum = 10 × 10 = 100"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA004",
+   "s": 3.5,
+   "error": null,
+   "got": "21",
+   "verified_by": "sympy",
+   "model_answer": "8",
+   "steps": [
+    "Differences: 2, 3, 4, 5. They grow by 1 each time.",
+    "Next difference = 6, so next term = 15 + 6 = 21",
+    "Answer: 21"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA005",
+   "s": 2.1,
+   "error": null,
+   "got": "39",
+   "verified_by": "sympy",
+   "model_answer": "17",
+   "steps": [
+    "Each term is 4 more than the one before.",
+    "Term 10 = first term + (10 − 1) × 4 = 3 + 9 × 4 = 39",
+    "Answer: 39"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA006",
+   "s": 3.1,
+   "error": null,
+   "got": "32",
+   "verified_by": "sympy",
+   "model_answer": "6",
+   "steps": [
+    "Each term is 2 times the one before.",
+    "16 × 2 = 32",
+    "Answer: 32"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA007",
+   "s": 5.1,
+   "error": null,
+   "got": "210",
+   "verified_by": "sympy",
+   "model_answer": "p = 10<ans>p = 10<ans>1ाँ",
+   "steps": [
+    "There are 20 terms, going up by 1.",
+    "Pair the first and last: 1 + 20 = 21. There are 20 ÷ 2 such pairs.",
+    "21 × 20 ÷ 2 = 210",
+    "Answer: 210"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA008",
+   "s": 3.5,
+   "error": null,
+   "got": "90°",
+   "verified_by": "sympy",
+   "model_answer": "No",
+   "steps": [
+    "Answer: 90°"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA009",
+   "s": 1.0,
+   "error": null,
+   "got": "180°",
+   "verified_by": "sympy",
+   "model_answer": "14°",
+   "steps": [
+    "Answer: 180°"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA010",
+   "s": 1.2,
+   "error": null,
+   "got": "55°",
+   "verified_by": "sympy",
+   "model_answer": "35°",
+   "steps": [
+    "Complementary angles add up to 90°.",
+    "90° − 35° = 55°",
+    "Answer: 55°"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA011",
+   "s": 1.0,
+   "error": null,
+   "got": "70°",
+   "verified_by": "sympy",
+   "model_answer": "70°",
+   "steps": [
+    "Angles in a linear pair add up to 180°.",
+    "Other angle = 180° − 110° = 70°"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA012",
+   "s": 2.7,
+   "error": null,
+   "got": "90°",
+   "verified_by": "sympy",
+   "model_answer": "Yes",
+   "steps": [
+    "Hour hand: 30° per hour (+ 0.5° per minute) → 90° from 12.",
+    "Minute hand: 6° per minute → 0° from 12.",
+    "Difference = 90°",
+    "Answer: 90°"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA013",
+   "s": 3.8,
+   "error": null,
+   "got": "120°",
+   "verified_by": "sympy",
+   "model_answer": "60 minutes",
+   "steps": [
+    "The minute hand turns 360° in 60 minutes, so 6° each minute.",
+    "20 × 6° = 120°",
+    "Answer: 120°"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA014",
+   "s": 3.3,
+   "error": null,
+   "got": "obtuse",
+   "verified_by": "sympy",
+   "model_answer": "No",
+   "steps": [
+    "Acute: less than 90°. Right: exactly 90°. Obtuse: between 90° and 180°. Straight: 180°. Reflex: between 180° and 360°.",
+    "Compare 120° with these.",
+    "Answer: obtuse"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA015",
+   "s": 3.8,
+   "error": null,
+   "got": "98531",
+   "verified_by": "sympy",
+   "model_answer": "Yes",
+   "steps": [
+    "For the largest number, put the digits in decreasing order.",
+    "Answer: 98531"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA016",
+   "s": 3.0,
+   "error": null,
+   "got": "1000",
+   "verified_by": "sympy",
+   "model_answer": "No",
+   "steps": [
+    "The smallest 4-digit number is 1 followed by 3 zeros.",
+    "Answer: 1000"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA017",
+   "s": 1.8,
+   "error": null,
+   "got": "22",
+   "verified_by": "sympy",
+   "model_answer": "40",
+   "steps": [
+    "4 + 5 + 6 + 7 = 22",
+    "Answer: 22"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA018",
+   "s": 2.3,
+   "error": null,
+   "got": "7000",
+   "verified_by": "sympy",
+   "model_answer": "70000",
+   "steps": [
+    "In 47325, the digit 7 is in the thousands place.",
+    "7 × 1000 = 7000",
+    "Answer: 7000"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA019",
+   "s": 3.5,
+   "error": null,
+   "got": "4700",
+   "verified_by": "sympy",
+   "model_answer": "4680",
+   "steps": [
+    "4682 lies between 4600 and 4700; halfway is 4650.",
+    "4682 is at or above halfway, so round up.",
+    "Answer: 4700"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA020",
+   "s": 2.9,
+   "error": null,
+   "got": "900",
+   "verified_by": "sympy",
+   "model_answer": "No",
+   "steps": [
+    "3-digit numbers go from 100 to 999.",
+    "999 − 100 + 1 = 900",
+    "Answer: 900"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA021",
+   "s": 4.0,
+   "error": null,
+   "got": "45768",
+   "verified_by": "sympy",
+   "model_answer": "44",
+   "steps": [
+    "Arrange in increasing order: 45678 < 45768",
+    "Answer: 45768"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA022",
+   "s": 2.5,
+   "error": null,
+   "got": "35",
+   "verified_by": "sympy",
+   "model_answer": "No",
+   "steps": [
+    "6 + 8 + 5 + 9 + 7 = 35",
+    "Answer: 35"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA023",
+   "s": 1.9,
+   "error": null,
+   "got": "23",
+   "verified_by": "sympy",
+   "model_answer": "0",
+   "steps": [
+    "Each tally group stands for 5.",
+    "4 × 5 + 3 = 23",
+    "Answer: 23"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA024",
+   "s": 3.4,
+   "error": null,
+   "got": "70",
+   "verified_by": "sympy",
+   "model_answer": "47/55",
+   "steps": [
+    "Each symbol (unit) stands for 10.",
+    "7 × 10 = 70",
+    "Answer: 70"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA025",
+   "s": 3.4,
+   "error": null,
+   "got": "30",
+   "verified_by": "sympy",
+   "model_answer": "Yes",
+   "steps": [
+    "Each symbol (unit) stands for 5.",
+    "6 × 5 = 30",
+    "Answer: 30"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA026",
+   "s": 0.7,
+   "error": null,
+   "got": "10",
+   "verified_by": "sympy",
+   "model_answer": "10",
+   "steps": [
+    "The mode is the value with the highest frequency.",
+    "Highest frequency = 8, for the value 10."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA027",
+   "s": 0.9,
+   "error": null,
+   "got": "No",
+   "verified_by": "sympy",
+   "model_answer": "No",
+   "steps": [
+    "Check division by primes up to √91, i.e. primes ≤ 9: 2, 3, 5, 7.",
+    "91 ÷ 7 = 13, so 7 is a factor of 91.",
+    "91 has a factor other than 1 and itself, so it is not prime."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA028",
+   "s": 0.8,
+   "error": null,
+   "got": "12",
+   "verified_by": "sympy",
+   "model_answer": "12",
+   "steps": [
+    "24 = 2 × 2 × 2 × 3",
+    "36 = 2 × 2 × 3 × 3",
+    "HCF = product of the common prime factors (smallest power of each).",
+    "HCF = 2 × 2 × 3 = 12"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA029",
+   "s": 0.8,
+   "error": null,
+   "got": "36",
+   "verified_by": "sympy",
+   "model_answer": "36",
+   "steps": [
+    "12 = 2 × 2 × 3",
+    "18 = 2 × 3 × 3",
+    "LCM = product of each prime factor taken the greatest number of times it occurs.",
+    "LCM = 2 × 2 × 3 × 3 = 36"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA030",
+   "s": 1.0,
+   "error": null,
+   "got": "2 × 2 × 3 × 7",
+   "verified_by": "sympy",
+   "model_answer": "2 × 2 × 3 × 7",
+   "steps": [
+    "Divide repeatedly by the smallest prime that divides the number.",
+    "84 ÷ 2 = 42",
+    "42 ÷ 2 = 21",
+    "21 ÷ 3 = 7",
+    "7 ÷ 7 = 1",
+    "So, 84 = 2 × 2 × 3 × 7"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA031",
+   "s": 0.7,
+   "error": null,
+   "got": "Yes",
+   "verified_by": "sympy",
+   "model_answer": "Yes",
+   "steps": [
+    "A number is divisible by 3 if the sum of its digits is divisible by 3.",
+    "Sum of digits = 2 + 3 + 4 + 6 = 15",
+    "15 is divisible by 3."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA032",
+   "s": 0.5,
+   "error": null,
+   "got": "Yes",
+   "verified_by": "sympy",
+   "model_answer": "Yes",
+   "steps": [
+    "A number is divisible by 4 if the number formed by its last two digits is divisible by 4.",
+    "Last 2 digits form 36.",
+    "36 is divisible by 4."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA033",
+   "s": 3.0,
+   "error": null,
+   "got": "23, 29, 31, 37",
+   "verified_by": "sympy",
+   "model_answer": "-100",
+   "steps": [
+    "Check each number from 21 to 39; keep those with exactly two factors.",
+    "Answer: 23, 29, 31, 37"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA034",
+   "s": 1.0,
+   "error": null,
+   "got": "24 minutes",
+   "verified_by": "sympy",
+   "model_answer": "24 minutes",
+   "steps": [
+    "They meet again after a time that is a multiple of both numbers. We need the LCM.",
+    "6 = 2 × 3",
+    "8 = 2 × 2 × 2",
+    "LCM = product of each prime factor taken the greatest number of times it occurs.",
+    "LCM = 2 × 2 × 2 × 3 = 24"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA035",
+   "s": 0.8,
+   "error": null,
+   "got": "40 cm",
+   "verified_by": "sympy",
+   "model_answer": "40 cm",
+   "steps": [
+    "Perimeter of a rectangle = 2 × (length + breadth)",
+    "= 2 × (12 + 8) = 2 × 20",
+    "= 40 cm"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA036",
+   "s": 0.4,
+   "error": null,
+   "got": "81 m²",
+   "verified_by": "sympy",
+   "model_answer": "81 m²",
+   "steps": [
+    "Area of a square = side × side",
+    "= 9 × 9 = 81 m²"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA037",
+   "s": 1.5,
+   "error": null,
+   "got": "12 cm",
+   "verified_by": "sympy",
+   "model_answer": "192 cm",
+   "steps": [
+    "Perimeter = 4 × side, so side = perimeter ÷ 4",
+    "= 48 ÷ 4 = 12 cm",
+    "Answer: 12 cm"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA038",
+   "s": 1.3,
+   "error": null,
+   "got": "21 cm",
+   "verified_by": "sympy",
+   "model_answer": "28 cm",
+   "steps": [
+    "All 3 sides are equal, so perimeter = 3 × side",
+    "= 3 × 7 = 21 cm",
+    "Answer: 21 cm"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA039",
+   "s": 2.9,
+   "error": null,
+   "got": "₹21600",
+   "verified_by": "sympy",
+   "model_answer": "₹21600",
+   "steps": [
+    "Length of fence = perimeter = 2 × (150 + 120) = 540 m",
+    "Cost = 540 × ₹40 = ₹21600"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA040",
+   "s": 0.4,
+   "error": null,
+   "got": "8 cm",
+   "verified_by": "sympy",
+   "model_answer": "8 cm",
+   "steps": [
+    "Area = length × breadth, so breadth = area ÷ length",
+    "= 96 ÷ 12 = 8 cm"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA041",
+   "s": 2.1,
+   "error": null,
+   "got": "20",
+   "verified_by": "sympy",
+   "model_answer": "Yes",
+   "steps": [
+    "Area of the floor = 10 × 8 = 80",
+    "Area of one tile = 2 × 2 = 4",
+    "Number of tiles = 80 ÷ 4 = 20",
+    "Answer: 20"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA042",
+   "s": 1.0,
+   "error": null,
+   "got": "19/12",
+   "verified_by": "sympy",
+   "model_answer": "19/12",
+   "steps": [
+    "LCM of the denominators 4 and 6 = 12",
+    "Make equivalent fractions: 3/4 = 9/12 and 5/6 = 10/12",
+    "Add the numerators: 9 + 10 = 19, so we get 19/12"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA043",
+   "s": 0.9,
+   "error": null,
+   "got": "3/4",
+   "verified_by": "sympy",
+   "model_answer": "3/4",
+   "steps": [
+    "HCF of 18 and 24 = 6",
+    "Divide the numerator and the denominator by 6: 18 ÷ 6 = 3, 24 ÷ 6 = 4",
+    "So, 18/24 = 3/4"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA044",
+   "s": 1.0,
+   "error": null,
+   "got": "5/8",
+   "verified_by": "sympy",
+   "model_answer": "5/8",
+   "steps": [
+    "LCM of the denominators 8 and 4 = 8",
+    "Make equivalent fractions: 7/8 = 7/8 and 1/4 = 2/8",
+    "Subtract the numerators: 7 − 2 = 5, so we get 5/8"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA045",
+   "s": 1.2,
+   "error": null,
+   "got": "3/5",
+   "verified_by": "sympy",
+   "model_answer": "3/5",
+   "steps": [
+    "LCM of 5 and 7 = 35",
+    "3/5 = (3 × 7)/(5 × 7) = 21/35",
+    "4/7 = (4 × 5)/(7 × 5) = 20/35",
+    "Same denominators, so compare numerators: 21 > 20.",
+    "So 3/5 is greater."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA046",
+   "s": 3.7,
+   "error": null,
+   "got": "3 2/5",
+   "verified_by": "sympy",
+   "model_answer": "0.34",
+   "steps": [
+    "17 ÷ 5 = 3 remainder 2",
+    "Whole part 3, remainder 2 over 5: 3 2/5",
+    "Answer: 3 2/5"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA047",
+   "s": 3.4,
+   "error": null,
+   "got": "18",
+   "verified_by": "sympy",
+   "model_answer": "2/375",
+   "steps": [
+    "2/3 of 27 means 27 ÷ 3 × 2",
+    "27 ÷ 3 = 9",
+    "9 × 2 = 18",
+    "Answer: 18"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA048",
+   "s": 3.6,
+   "error": null,
+   "got": "17/4",
+   "verified_by": "sympy",
+   "model_answer": "5/4",
+   "steps": [
+    "Change to improper fractions: 2 1/2 = 5/2, 1 3/4 = 7/4",
+    "LCM of 2 and 4 = 4: 10/4 + 7/4 = 17/4",
+    "As a mixed number: 4 1/4",
+    "Answer: 17/4"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA049",
+   "s": 3.5,
+   "error": null,
+   "got": "4",
+   "verified_by": "sympy",
+   "model_answer": "No",
+   "steps": [
+    "Answer: 4"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA050",
+   "s": 3.7,
+   "error": null,
+   "got": "90°",
+   "verified_by": "sympy",
+   "model_answer": "20",
+   "steps": [
+    "Answer: 90°"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA051",
+   "s": 0.8,
+   "error": null,
+   "got": "10 cm",
+   "verified_by": "sympy",
+   "model_answer": "10 cm",
+   "steps": [
+    "We need the greatest number that divides both exactly, i.e. the HCF.",
+    "10 = 2 × 5",
+    "10 = 2 × 5",
+    "HCF = product of the common prime factors (smallest power of each).",
+    "HCF = 2 × 5 = 10"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA052",
+   "s": 3.0,
+   "error": null,
+   "got": "8 cm",
+   "verified_by": "sympy",
+   "model_answer": "Yes",
+   "steps": [
+    "Diameter = 2 × radius",
+    "2 × 4 = 8 cm",
+    "Answer: 8 cm"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA053",
+   "s": 0.8,
+   "error": null,
+   "got": "",
+   "verified_by": "none",
+   "model_answer": "0 cm",
+   "steps": [
+    "This is a drawing or explaining question. I can only check questions with a number or exact answer, so I won't guess here. Follow the steps in your Ganita Prakash book and show your drawing to your teacher."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA054",
+   "s": 3.6,
+   "error": null,
+   "got": "4",
+   "verified_by": "sympy",
+   "model_answer": "No",
+   "steps": [
+    "Fold the square along each possible line and count the folds where both halves match exactly.",
+    "Answer: 4"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA055",
+   "s": 3.6,
+   "error": null,
+   "got": "3",
+   "verified_by": "sympy",
+   "model_answer": "60 minutes",
+   "steps": [
+    "Fold the equilateral triangle along each possible line and count the folds where both halves match exactly.",
+    "Answer: 3"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA056",
+   "s": 3.4,
+   "error": null,
+   "got": "2",
+   "verified_by": "sympy",
+   "model_answer": "4",
+   "steps": [
+    "Fold the rectangle along each possible line and count the folds where both halves match exactly.",
+    "Answer: 2"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA057",
+   "s": 3.7,
+   "error": null,
+   "got": "infinitely many",
+   "verified_by": "sympy",
+   "model_answer": "60 minutes",
+   "steps": [
+    "Fold the circle along each possible line and count the folds where both halves match exactly.",
+    "Answer: infinitely many"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA058",
+   "s": 2.6,
+   "error": null,
+   "got": "4",
+   "verified_by": "sympy",
+   "model_answer": "Yes",
+   "steps": [
+    "Turn the square through one full turn and count how many times it looks exactly the same.",
+    "Answer: 4"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA059",
+   "s": 3.6,
+   "error": null,
+   "got": "60°",
+   "verified_by": "sympy",
+   "model_answer": "No",
+   "steps": [
+    "Smallest angle of rotational symmetry = 360° ÷ order of rotational symmetry.",
+    "Answer: 60°"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA060",
+   "s": 0.4,
+   "error": null,
+   "got": "5",
+   "verified_by": "sympy",
+   "model_answer": "5",
+   "steps": [
+    "Both numbers have the same sign: add their sizes and keep the sign.",
+    "(-7) + 12 = 5"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA061",
+   "s": 0.7,
+   "error": null,
+   "got": "-13",
+   "verified_by": "sympy",
+   "model_answer": "-13",
+   "steps": [
+    "Subtracting 8 is the same as adding its opposite (-8).",
+    "(-5) − 8 = (-5) + (-8)",
+    "Both numbers have the same sign: add their sizes and keep the sign.",
+    "(-5) + (-8) = -13"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA062",
+   "s": 0.7,
+   "error": null,
+   "got": "10",
+   "verified_by": "sympy",
+   "model_answer": "10",
+   "steps": [
+    "Subtracting (-4) is the same as adding its opposite 4.",
+    "6 − (-4) = 6 + 4",
+    "Both numbers have the same sign: add their sizes and keep the sign.",
+    "6 + 4 = 10"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA063",
+   "s": 1.1,
+   "error": null,
+   "got": "3°C",
+   "verified_by": "sympy",
+   "model_answer": "3°C",
+   "steps": [
+    "A rise means we add 5.",
+    "New temperature = (-2) + 5 = 3°C"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA064",
+   "s": 1.5,
+   "error": null,
+   "got": "-6°C",
+   "verified_by": "sympy",
+   "model_answer": "12°C",
+   "steps": [
+    "Start at 3; going down subtracts 9.",
+    "3 − 9 = -6",
+    "Answer: -6°C"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA065",
+   "s": 3.0,
+   "error": null,
+   "got": "-8",
+   "verified_by": "sympy",
+   "model_answer": "Yes",
+   "steps": [
+    "Arrange in increasing order: -8 < -3",
+    "Answer: -8"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DA066",
+   "s": 2.2,
+   "error": null,
+   "got": "-5",
+   "verified_by": "sympy",
+   "model_answer": "5",
+   "steps": [
+    "Work it out in order (brackets, then × and ÷, then + and −): -15 + (-10) + 20 = -5",
+    "Answer: -5"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB001",
+   "s": 2.5,
+   "error": null,
+   "got": "25",
+   "verified_by": "sympy",
+   "model_answer": "22",
+   "steps": [
+    "Each term is 5 more than the one before.",
+    "20 + 5 = 25",
+    "Answer: 25"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB002",
+   "s": 0.7,
+   "error": null,
+   "got": "225",
+   "verified_by": "sympy",
+   "model_answer": "225",
+   "steps": [
+    "The first 15 odd numbers are 1, 3, 5, ..., 39.",
+    "Pattern: the sum of the first n odd numbers is n × n (a square number).",
+    "Sum = 15 × 15 = 225"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB003",
+   "s": 2.6,
+   "error": null,
+   "got": "36",
+   "verified_by": "sympy",
+   "model_answer": "64",
+   "steps": [
+    "The sum 1 + 2 + … + n is n × (n + 1) ÷ 2.",
+    "8 × 9 ÷ 2 = 36",
+    "Answer: 36"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB004",
+   "s": 2.2,
+   "error": null,
+   "got": "486",
+   "verified_by": "sympy",
+   "model_answer": "60",
+   "steps": [
+    "Each term is 3 times the one before.",
+    "Term 6 = 2 × 3^5 = 486",
+    "Answer: 486"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB005",
+   "s": 0.5,
+   "error": null,
+   "got": "50°",
+   "verified_by": "sympy",
+   "model_answer": "50°",
+   "steps": [
+    "Two angles are complementary if they add up to 90°.",
+    "Complement = 90° − 40° = 50°"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB006",
+   "s": 0.5,
+   "error": null,
+   "got": "115°",
+   "verified_by": "sympy",
+   "model_answer": "115°",
+   "steps": [
+    "Two angles are supplementary if they add up to 180°.",
+    "Supplement = 180° − 65° = 115°"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB007",
+   "s": 2.6,
+   "error": null,
+   "got": "180°",
+   "verified_by": "sympy",
+   "model_answer": "Yes",
+   "steps": [
+    "Hour hand: 30° per hour (+ 0.5° per minute) → 180° from 12.",
+    "Minute hand: 6° per minute → 0° from 12.",
+    "Difference = 180°",
+    "Answer: 180°"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB008",
+   "s": 1.9,
+   "error": null,
+   "got": "120°",
+   "verified_by": "sympy",
+   "model_answer": "86°",
+   "steps": [
+    "Hour hand: 30° per hour (+ 0.5° per minute) → 120° from 12.",
+    "Minute hand: 6° per minute → 0° from 12.",
+    "Difference = 120°",
+    "Answer: 120°"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB009",
+   "s": 3.4,
+   "error": null,
+   "got": "90°",
+   "verified_by": "sympy",
+   "model_answer": "No",
+   "steps": [
+    "The hour hand turns 360° in 12 hours, so 30° each hour.",
+    "3 × 30° = 90°",
+    "Answer: 90°"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB010",
+   "s": 3.2,
+   "error": null,
+   "got": "acute",
+   "verified_by": "sympy",
+   "model_answer": "No",
+   "steps": [
+    "Acute: less than 90°. Right: exactly 90°. Obtuse: between 90° and 180°. Straight: 180°. Reflex: between 180° and 360°.",
+    "Compare 45° with these.",
+    "Answer: acute"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB011",
+   "s": 2.3,
+   "error": null,
+   "got": "2057",
+   "verified_by": "sympy",
+   "model_answer": "7",
+   "steps": [
+    "For the smallest number, put the digits in increasing order (a number cannot start with 0).",
+    "Answer: 2057"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB012",
+   "s": 3.1,
+   "error": null,
+   "got": "999999",
+   "verified_by": "sympy",
+   "model_answer": "No",
+   "steps": [
+    "The largest 6-digit number has 6 nines.",
+    "Answer: 999999"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB013",
+   "s": 2.5,
+   "error": null,
+   "got": "7350",
+   "verified_by": "sympy",
+   "model_answer": "0",
+   "steps": [
+    "7349 lies between 7340 and 7350; halfway is 7345.",
+    "7349 is at or above halfway, so round up.",
+    "Answer: 7350"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB014",
+   "s": 2.3,
+   "error": null,
+   "got": "50000",
+   "verified_by": "sympy",
+   "model_answer": "500000",
+   "steps": [
+    "In 352816, the digit 5 is in the ten thousands place.",
+    "5 × 10000 = 50000",
+    "Answer: 50000"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB015",
+   "s": 2.5,
+   "error": null,
+   "got": "203",
+   "verified_by": "sympy",
+   "model_answer": "206",
+   "steps": [
+    "Arrange in increasing order: 203 < 230 < 302 < 320",
+    "Answer: 203"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB016",
+   "s": 2.7,
+   "error": null,
+   "got": "150",
+   "verified_by": "sympy",
+   "model_answer": "37.5",
+   "steps": [
+    "45 + 30 + 62 + 13 = 150",
+    "Answer: 150"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB017",
+   "s": 1.6,
+   "error": null,
+   "got": "55",
+   "verified_by": "sympy",
+   "model_answer": "33",
+   "steps": [
+    "Highest = 67, lowest = 12",
+    "67 − 12 = 55",
+    "Answer: 55"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB018",
+   "s": 2.4,
+   "error": null,
+   "got": "5",
+   "verified_by": "sympy",
+   "model_answer": "4",
+   "steps": [
+    "Sum = 4 + 8 + 6 + 2 = 20",
+    "Mean = sum ÷ number of values = 20 ÷ 4 = 5",
+    "Answer: 5"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB019",
+   "s": 2.5,
+   "error": null,
+   "got": "45",
+   "verified_by": "sympy",
+   "model_answer": "513",
+   "steps": [
+    "Each symbol (unit) stands for 5.",
+    "9 × 5 = 45",
+    "Answer: 45"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB020",
+   "s": 0.7,
+   "error": null,
+   "got": "9",
+   "verified_by": "sympy",
+   "model_answer": "9",
+   "steps": [
+    "18 = 2 × 3 × 3",
+    "27 = 3 × 3 × 3",
+    "45 = 3 × 3 × 5",
+    "HCF = product of the common prime factors (smallest power of each).",
+    "HCF = 3 × 3 = 9"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB021",
+   "s": 0.7,
+   "error": null,
+   "got": "60",
+   "verified_by": "sympy",
+   "model_answer": "60",
+   "steps": [
+    "4 = 2 × 2",
+    "6 = 2 × 3",
+    "10 = 2 × 5",
+    "LCM = product of each prime factor taken the greatest number of times it occurs.",
+    "LCM = 2 × 2 × 3 × 5 = 60"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB022",
+   "s": 3.6,
+   "error": null,
+   "got": "72",
+   "verified_by": "sympy",
+   "model_answer": "₹18",
+   "steps": [
+    "18 = 2 × 3 × 3",
+    "24 = 2 × 2 × 2 × 3",
+    "Take each prime the greatest number of times it appears: LCM = 2 × 2 × 2 × 3 × 3 = 72",
+    "Answer: 72"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB023",
+   "s": 0.7,
+   "error": null,
+   "got": "Yes",
+   "verified_by": "sympy",
+   "model_answer": "Yes",
+   "steps": [
+    "A number is divisible by 9 if the sum of its digits is divisible by 9.",
+    "Sum of digits = 7 + 1 + 7 + 1 + 2 = 18",
+    "18 is divisible by 9."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB024",
+   "s": 4.7,
+   "error": null,
+   "got": "Yes",
+   "verified_by": "sympy",
+   "model_answer": "160/70",
+   "steps": [
+    "Check division by primes up to √97 ≈ 9: none divides 97 exactly.",
+    "So 97 has only two factors, 1 and 97.",
+    "Answer: Yes"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB025",
+   "s": 0.9,
+   "error": null,
+   "got": "36 minutes",
+   "verified_by": "sympy",
+   "model_answer": "36 minutes",
+   "steps": [
+    "They meet again after a time that is a multiple of both numbers. We need the LCM.",
+    "4 = 2 × 2",
+    "9 = 3 × 3",
+    "LCM = product of each prime factor taken the greatest number of times it occurs.",
+    "LCM = 2 × 2 × 3 × 3 = 36"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB026",
+   "s": 0.7,
+   "error": null,
+   "got": "50 cm",
+   "verified_by": "sympy",
+   "model_answer": "50 cm",
+   "steps": [
+    "Perimeter of a rectangle = 2 × (length + breadth)",
+    "= 2 × (15 + 10) = 2 × 25",
+    "= 50 cm"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB027",
+   "s": 0.4,
+   "error": null,
+   "got": "28 m²",
+   "verified_by": "sympy",
+   "model_answer": "28 m²",
+   "steps": [
+    "Area of a rectangle = length × breadth",
+    "= 7 × 4 = 28 m²"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB028",
+   "s": 0.4,
+   "error": null,
+   "got": "100 m",
+   "verified_by": "sympy",
+   "model_answer": "100 m",
+   "steps": [
+    "Perimeter of a square = 4 × side",
+    "= 4 × 25 = 100 m"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB029",
+   "s": 1.6,
+   "error": null,
+   "got": "8",
+   "verified_by": "sympy",
+   "model_answer": "11/36",
+   "steps": [
+    "Area = side × side, so find the number that multiplied by itself gives the area.",
+    "8 × 8 = 64",
+    "Answer: 8"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB030",
+   "s": 1.3,
+   "error": null,
+   "got": "30 cm",
+   "verified_by": "sympy",
+   "model_answer": "24 cm",
+   "steps": [
+    "All 5 sides are equal, so perimeter = 5 × side",
+    "= 5 × 6 = 30 cm",
+    "Answer: 30 cm"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB031",
+   "s": 0.4,
+   "error": null,
+   "got": "1000 m²",
+   "verified_by": "sympy",
+   "model_answer": "1000 m²",
+   "steps": [
+    "Area of a rectangle = length × breadth",
+    "= 40 × 25 = 1000 m²"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB032",
+   "s": 2.7,
+   "error": null,
+   "got": "1/2",
+   "verified_by": "sympy",
+   "model_answer": "5/2",
+   "steps": [
+    "LCM of the denominators 6 and 3 = 6",
+    "Make equivalent fractions: 5/6 = 5/6 and 1/3 = 2/6",
+    "Subtract the numerators: 5 - 2 = 3, so we get 3/6",
+    "Divide top and bottom by 3: 3/6 = 1/2",
+    "Answer: 1/2"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB033",
+   "s": 6.6,
+   "error": null,
+   "got": "3 1/2",
+   "verified_by": "sympy",
+   "model_answer": "3 1/2",
+   "steps": [
+    "Convert to improper fractions: 1 1/3 = 4/3, 2 1/6 = 13/6",
+    "LCM of the denominators 3 and 6 = 6",
+    "Make equivalent fractions: 4/3 = 8/6 and 13/6 = 13/6",
+    "Add the numerators: 8 + 13 = 21, so we get 21/6",
+    "Simplify by dividing by 3: 21/6 = 7/2",
+    "As a mixed number: 7/2 = 3 1/2"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB034",
+   "s": 3.0,
+   "error": null,
+   "got": "24",
+   "verified_by": "sympy",
+   "model_answer": "0.6",
+   "steps": [
+    "3/5 of 40 means 40 ÷ 5 × 3",
+    "40 ÷ 5 = 8",
+    "8 × 3 = 24",
+    "Answer: 24"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB035",
+   "s": 0.8,
+   "error": null,
+   "got": "3/4",
+   "verified_by": "sympy",
+   "model_answer": "3/4",
+   "steps": [
+    "HCF of 15 and 20 = 5",
+    "Divide the numerator and the denominator by 5: 15 ÷ 5 = 3, 20 ÷ 5 = 4",
+    "So, 15/20 = 3/4"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB036",
+   "s": 3.4,
+   "error": null,
+   "got": "13/4",
+   "verified_by": "sympy",
+   "model_answer": "0.75",
+   "steps": [
+    "3 × 4 + 1 = 13",
+    "Keep the denominator 4: 13/4",
+    "Answer: 13/4"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB037",
+   "s": 1.2,
+   "error": null,
+   "got": "2/3",
+   "verified_by": "sympy",
+   "model_answer": "2/3",
+   "steps": [
+    "LCM of 8 and 3 = 24",
+    "5/8 = (5 × 3)/(8 × 3) = 15/24",
+    "2/3 = (2 × 8)/(3 × 8) = 16/24",
+    "Same denominators, so compare numerators: 16 > 15.",
+    "So 2/3 is greater."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB038",
+   "s": 0.4,
+   "error": null,
+   "got": "-12",
+   "verified_by": "sympy",
+   "model_answer": "-12",
+   "steps": [
+    "Both numbers have the same sign: add their sizes and keep the sign.",
+    "(-3) + (-9) = -12"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB039",
+   "s": 0.9,
+   "error": null,
+   "got": "-7",
+   "verified_by": "sympy",
+   "model_answer": "-7",
+   "steps": [
+    "Subtracting 11 is the same as adding its opposite (-11).",
+    "4 − 11 = 4 + (-11)",
+    "The signs are different: subtract the smaller size from the bigger and take the sign of the number with the bigger size.",
+    "4 + (-11) = -7"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB040",
+   "s": 3.5,
+   "error": null,
+   "got": "-7",
+   "verified_by": "sympy",
+   "model_answer": "Yes",
+   "steps": [
+    "Start at -12; going up adds 5.",
+    "-12 + 5 = -7",
+    "Answer: -7"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB041",
+   "s": 0.4,
+   "error": null,
+   "got": "6°C",
+   "verified_by": "sympy",
+   "model_answer": "6°C",
+   "steps": [
+    "A rise means we add 10.",
+    "New temperature = (-4) + 10 = 6°C"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB042",
+   "s": 4.2,
+   "error": null,
+   "got": "-9",
+   "verified_by": "sympy",
+   "model_answer": "5/9",
+   "steps": [
+    "Arrange in increasing order: -15 < -9",
+    "Answer: -9"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB043",
+   "s": 4.1,
+   "error": null,
+   "got": "5",
+   "verified_by": "sympy",
+   "model_answer": "60 minutes",
+   "steps": [
+    "A regular polygon with n sides has n lines of symmetry and rotational symmetry of order n.",
+    "Answer: 5"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB044",
+   "s": 4.1,
+   "error": null,
+   "got": "1",
+   "verified_by": "sympy",
+   "model_answer": "No",
+   "steps": [
+    "Fold the isosceles triangle along each possible line and count the folds where both halves match exactly.",
+    "Answer: 1"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB045",
+   "s": 3.5,
+   "error": null,
+   "got": "120°",
+   "verified_by": "sympy",
+   "model_answer": "No",
+   "steps": [
+    "Smallest angle of rotational symmetry = 360° ÷ order of rotational symmetry.",
+    "Answer: 120°"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DB046",
+   "s": 2.5,
+   "error": null,
+   "got": "7 cm",
+   "verified_by": "sympy",
+   "model_answer": "166°",
+   "steps": [
+    "Radius = diameter ÷ 2",
+    "14 ÷ 2 = 7 cm",
+    "Answer: 7 cm"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DM001",
+   "s": 9.3,
+   "error": null,
+   "got": "19/12",
+   "verified_by": "sympy",
+   "model_answer": "19/12",
+   "steps": [
+    "LCM of the denominators 4 and 6 = 12",
+    "Make equivalent fractions: 3/4 = 9/12 and 10/12 = 10/12",
+    "Add the numerators: 9 + 10 = 19, so we get 19/12"
+   ],
+   "student_correct": false,
+   "first_wrong_step": 2
+  },
+  {
+   "id": "DM002",
+   "s": 8.5,
+   "error": null,
+   "got": "19/12",
+   "verified_by": "sympy",
+   "model_answer": "19/12",
+   "steps": [
+    "LCM of the denominators 4 and 6 = 12",
+    "Make equivalent fractions: 3/4 = 9/12 and 10/12 = 10/12",
+    "Add the numerators: 9 + 10 = 19, so we get 19/12"
+   ],
+   "student_correct": true,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DM003",
+   "s": 2.2,
+   "error": null,
+   "got": "-13",
+   "verified_by": "sympy",
+   "model_answer": "-13",
+   "steps": [
+    "Subtracting 8 is the same as adding its opposite (-8).",
+    "(-5) − 8 = (-5) + (-8)",
+    "Both numbers have the same sign: add their sizes and keep the sign.",
+    "(-5) + (-8) = -13"
+   ],
+   "student_correct": false,
+   "first_wrong_step": 2
+  },
+  {
+   "id": "DM004",
+   "s": 2.5,
+   "error": null,
+   "got": "5",
+   "verified_by": "sympy",
+   "model_answer": "5",
+   "steps": [
+    "Both numbers have the same sign: add their sizes and keep the sign.",
+    "(-7 + 12 = 5"
+   ],
+   "student_correct": false,
+   "first_wrong_step": 2
+  },
+  {
+   "id": "DM005",
+   "s": 2.7,
+   "error": null,
+   "got": "40 cm",
+   "verified_by": "sympy",
+   "model_answer": "40 cm",
+   "steps": [
+    "Perimeter of a rectangle = 2 × (length + breadth)",
+    "= 2 × (12 + 8) = 2 × 20",
+    "= 40 cm"
+   ],
+   "student_correct": false,
+   "first_wrong_step": 1
+  },
+  {
+   "id": "DM006",
+   "s": 1.1,
+   "error": null,
+   "got": "12",
+   "verified_by": "sympy",
+   "model_answer": "12",
+   "steps": [
+    "24 = 2 × 2 × 2 × 3",
+    "36 = 2 × 2 × 3 × 3",
+    "HCF = product of the common prime factors (smallest power of each).",
+    "HCF = 2 × 2 × 3 = 12"
+   ],
+   "student_correct": true,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DM007",
+   "s": 1.8,
+   "error": null,
+   "got": "5/8",
+   "verified_by": "sympy",
+   "model_answer": "5/8",
+   "steps": [
+    "LCM of the denominators 8 and 4 = 8",
+    "Make equivalent fractions: 7/8 = 7/8 and 1/4 = 2/8",
+    "Subtract the numerators: 7 − 2 = 5, so we get 5/8"
+   ],
+   "student_correct": true,
+   "first_wrong_step": null
+  },
+  {
+   "id": "DM008",
+   "s": 1.0,
+   "error": null,
+   "got": "18",
+   "verified_by": "sympy",
+   "model_answer": "18",
+   "steps": [
+    "2/3 of 27 = 27 × 2/3",
+    "First divide by 3: 27 ÷ 3 = 9",
+    "Then multiply by 2: 9 × 2 = 18"
+   ],
+   "student_correct": true,
+   "first_wrong_step": null
+  }
+ ]
+}

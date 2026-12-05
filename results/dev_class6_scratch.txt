@@ -1,0 +1,10 @@
+== dev set · engine scratch
+recognised by checker : 111/112 (99.1%)
+correct as shown      : 111/112 (99.1%)
+'not checked' warning : 1/112 (0.9%)
+model alone correct   : 40/112 (35.7%)
+shown with steps      : 112/112 (100.0%)
+errors (HTTP/provider): 0/112 (0.0%)
+avg time per question : 2.2 s
+marking cases         : 8/8
+by chapter (correct as shown): 1 Patterns: 7/7, 10 Integers: 7/7, 2 Angles: 7/7, 3 Number Play: 7/7, 4 Data: 5/5, 5 Prime Time: 8/8, 6 Perimeter/Area: 7/7, 7 Fractions: 7/7, 8 Constructions: 4/5, 9 Symmetry: 6/6, dev-b: 46/46

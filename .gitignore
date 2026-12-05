@@ -32,3 +32,9 @@ data/build_log.txt
 docs/demo/*.mp4
 
 # Results: JSON reports over 1 MB are listed here when they appear (none today)
+
+# GanitGuru Lens: the notebook scans are tracked as data/gradepulse/student_A.pdf / student_B.pdf
+# (with page PNGs and the LLM cache); the root copies are duplicates.
+/5_0*.pdf
+# full-spread renders are duplicates of the L/R page PNGs (rebuild with: python -m ganitguru.lens pages)
+data/gradepulse/pages/*-scan.png

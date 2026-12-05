@@ -1,0 +1,3529 @@
+{
+ "summary": {
+  "n": 225,
+  "recognised": 52,
+  "shown_correct": 39,
+  "not_checked": 173,
+  "model_alone": 24,
+  "shown_with_steps": 225,
+  "errors": 0,
+  "by_chapter": {
+   "1 Patterns": "1/2",
+   "10 The Other Side of Zero": "6/72",
+   "2 Lines and Angles": "0/5",
+   "3 Number Play": "0/10",
+   "5 Prime Time": "12/56",
+   "6 Perimeter and Area": "0/14",
+   "7 Fractions": "20/59",
+   "9 Symmetry": "0/7"
+  },
+  "avg_s": 1.3
+ },
+ "results": [
+  {
+   "id": "F001",
+   "s": 2.3,
+   "error": null,
+   "got": "61",
+   "verified_by": "sympy",
+   "model_answer": "121",
+   "steps": [
+    "Differences: 6, 12, 18. They grow by 6 each time.",
+    "Next difference = 24, so next term = 37 + 24 = 61",
+    "Answer: 61"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F002",
+   "s": 2.3,
+   "error": null,
+   "got": "4950",
+   "verified_by": "sympy",
+   "model_answer": "107",
+   "steps": [
+    "There are 99 terms, going up by 1.",
+    "Pair the first and last: 1 + 99 = 100. There are 99 ÷ 2 such pairs.",
+    "100 × 99 ÷ 2 = 4950",
+    "Answer: 4950"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F003",
+   "s": 1.0,
+   "error": null,
+   "got": "30 minutes",
+   "verified_by": "none",
+   "model_answer": "30 minutes",
+   "steps": [
+    "They meet again after a time that is a multiple of both numbers. We need the LCM.",
+    "15 = 3 × 5",
+    "30 = 2 × 3 × 5",
+    "LCM = product of each prime factor taken the greatest number of times it occurs.",
+    "LCM = 2 × 3 × 5 = 30"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F004",
+   "s": 0.8,
+   "error": null,
+   "got": "30 minutes",
+   "verified_by": "none",
+   "model_answer": "30 minutes",
+   "steps": [
+    "They meet again after a time that is a multiple of both numbers. We need the LCM.",
+    "15 = 3 × 5",
+    "30 = 2 × 3 × 5",
+    "LCM = product of each prime factor taken the greatest number of times it occurs.",
+    "LCM = 2 × 3 × 5 = 30"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F005",
+   "s": 0.8,
+   "error": null,
+   "got": "30 minutes",
+   "verified_by": "none",
+   "model_answer": "30 minutes",
+   "steps": [
+    "They meet again after a time that is a multiple of both numbers. We need the LCM.",
+    "15 = 3 × 5",
+    "30 = 2 × 3 × 5",
+    "LCM = product of each prime factor taken the greatest number of times it occurs.",
+    "LCM = 2 × 3 × 5 = 30"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F006",
+   "s": 0.2,
+   "error": null,
+   "got": "24°",
+   "verified_by": "none",
+   "model_answer": "24°",
+   "steps": [
+    "Vertically opposite angles are equal.",
+    "So the angle = 24°"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F007",
+   "s": 0.8,
+   "error": null,
+   "got": "6",
+   "verified_by": "none",
+   "model_answer": "6",
+   "steps": [
+    "We need the greatest number that divides both exactly, i.e. the HCF.",
+    "24 = 2 × 2 × 2 × 3",
+    "18 = 2 × 3 × 3",
+    "HCF = product of the common prime factors (smallest power of each).",
+    "HCF = 2 × 3 = 6"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F008",
+   "s": 0.8,
+   "error": null,
+   "got": "No",
+   "verified_by": "none",
+   "model_answer": "No",
+   "steps": [
+    "Check division by primes up to √14, i.e. primes ≤ 3: 2, 3.",
+    "14 ÷ 2 = 7, so 2 is a factor of 14.",
+    "14 has a factor other than 1 and itself, so it is not prime."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F009",
+   "s": 0.6,
+   "error": null,
+   "got": "Yes",
+   "verified_by": "none",
+   "model_answer": "Yes",
+   "steps": [
+    "Check division by primes up to √14, i.e. primes ≤ 3: 2, 3.",
+    "None of these primes divides 5.",
+    "So 5 has only two factors, 1 and 5. It is prime."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F010",
+   "s": 0.7,
+   "error": null,
+   "got": "5",
+   "verified_by": "none",
+   "model_answer": "5",
+   "steps": [
+    "We need the greatest number that divides both exactly, i.e. the HCF.",
+    "50 = 2 × 5 × 5",
+    "5 = 5 × 5",
+    "HCF = product of the common prime factors (smallest power of each).",
+    "HCF = 5 = 5"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F011",
+   "s": 0.7,
+   "error": null,
+   "got": "₹5605",
+   "verified_by": "none",
+   "model_answer": "₹5605",
+   "steps": [
+    "Increase = 5% of ₹5900 = 5/100 × 5900 = ₹295",
+    "Selling price = ₹5900 − ₹295 = ₹5605"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F012",
+   "s": 0.8,
+   "error": null,
+   "got": "10 minutes",
+   "verified_by": "none",
+   "model_answer": "10 minutes",
+   "steps": [
+    "They meet again after a time that is a multiple of both numbers. We need the LCM.",
+    "10 = 2 × 5",
+    "10 = 2 × 5",
+    "LCM = product of each prime factor taken the greatest number of times it occurs.",
+    "LCM = 2 × 5 = 10"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F013",
+   "s": 1.2,
+   "error": null,
+   "got": "6 5/72",
+   "verified_by": "none",
+   "model_answer": "6 5/72",
+   "steps": [
+    "Check division by primes up to √5683 = ERR = 568 ÷ 14 = 284/72 and 5/8 = 45/72",
+    "Add the numerators: 284 + 45 = 329, so we get 329/72",
+    "As a mixed number: 329/72 = 6 5/72"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F014",
+   "s": 0.8,
+   "error": null,
+   "got": "25",
+   "verified_by": "none",
+   "model_answer": "25",
+   "steps": [
+    "We need the greatest number that divides both exactly, i.e. the HCF.",
+    "50 = 2 × 5 × 5",
+    "75 = 3 × 5 × 5",
+    "HCF = product of the common prime factors (smallest power of each).",
+    "HCF = 5 × 5 = 25"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F015",
+   "s": 0.6,
+   "error": null,
+   "got": "Yes",
+   "verified_by": "none",
+   "model_answer": "Yes",
+   "steps": [
+    "Check division by primes up to √35, i.e. primes ≤ 6: 2, 3, 5.",
+    "None of these primes divides 35.",
+    "So 35 has only two factors, 1 and 35. It is prime."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F016",
+   "s": 0.6,
+   "error": null,
+   "got": "Yes",
+   "verified_by": "none",
+   "model_answer": "Yes",
+   "steps": [
+    "Check division by primes up to √75, i.e. primes ≤ 8: 2, 3, 5, 7.",
+    "None of these primes divides 75.",
+    "So 75 has only two factors, 1 and 75. It is prime."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F017",
+   "s": 0.9,
+   "error": null,
+   "got": "₹332.5",
+   "verified_by": "none",
+   "model_answer": "₹332.5",
+   "steps": [
+    "Remainder part = 40 − 310 = -270",
+    "Percentage = ( -270 ÷ 400) × 100 = -67.5",
+    "Selling price = ₹400 − ₹67.5 = ₹332.5"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F018",
+   "s": 0.9,
+   "error": null,
+   "got": "49/3",
+   "verified_by": "none",
+   "model_answer": "49/3",
+   "steps": [
+    "By the Baudhayana-Pythagoras theorem: other side² = hypotenuse² − known side²",
+    "= 7² − 4² = 49 − 16 = 33",
+    "Other side = √33 = ERR = 49 ÷ 3 = 49/3"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F019",
+   "s": 1.2,
+   "error": null,
+   "got": "m = 1",
+   "verified_by": "none",
+   "model_answer": "m = 1",
+   "steps": [
+    "By the Baudhayana-Pythagoras theorem: hypotenuse² = leg₁² + leg₂²",
+    "= 3² + 5² = 9 + 25 = 34",
+    "Hypotenuse = √34 = ERR = 10",
+    "Divide both sides by 10: m = 10 ÷ (10) = 1",
+    "Check: LHS = 3"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F020",
+   "s": 0.5,
+   "error": null,
+   "got": "2700",
+   "verified_by": "none",
+   "model_answer": "2700",
+   "steps": [
+    "Remainder part = 28 − 1 = 27",
+    "Percentage = (27 ÷ 1) × 100 = 2700"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F021",
+   "s": 0.6,
+   "error": null,
+   "got": "4",
+   "verified_by": "none",
+   "model_answer": "4",
+   "steps": [
+    "20 = 2 × 2 × 5",
+    "28 = 2 × 2 × 7",
+    "HCF = product of the common prime factors (smallest power of each).",
+    "HCF = 2 × 2 = 4"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F022",
+   "s": 0.4,
+   "error": null,
+   "got": "15/50",
+   "verified_by": "none",
+   "model_answer": "15/50",
+   "steps": [
+    "Remainder part = 35 − 50 = -15, so we get 15/50"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F023",
+   "s": 0.6,
+   "error": null,
+   "got": "4",
+   "verified_by": "none",
+   "model_answer": "4",
+   "steps": [
+    "4 = 2 × 2",
+    "8 = 2 × 2 × 2",
+    "12 = 2 × 2 × 3",
+    "HCF = product of the common prime factors (smallest power of each).",
+    "HCF = 2 × 2 = 4"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F024",
+   "s": 0.8,
+   "error": null,
+   "got": "15 m",
+   "verified_by": "none",
+   "model_answer": "15 m",
+   "steps": [
+    "By the Baudhayana-Pythagoras theorem: hypotenuse² = leg₁² + leg₂²",
+    "= 5² + 15² = 25 + 225 = 250",
+    "Hypotenuse = √250 = ERR30 m"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F025",
+   "s": 0.6,
+   "error": null,
+   "got": "10/11",
+   "verified_by": "none",
+   "model_answer": "10/11",
+   "steps": [
+    "Make the denominator a power of 10: multiply top and bottom by 1.",
+    "10/11 = (10 × 1)/(11 × 1) = 10/11"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F026",
+   "s": 0.6,
+   "error": null,
+   "got": "10",
+   "verified_by": "none",
+   "model_answer": "10",
+   "steps": [
+    "10 = 2 × 5",
+    "10 = 2 × 5",
+    "LCM = product of each prime factor taken the greatest number of times it occurs.",
+    "LCM = 2 × 5 = 10"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F027",
+   "s": 0.7,
+   "error": null,
+   "got": "No",
+   "verified_by": "none",
+   "model_answer": "No",
+   "steps": [
+    "Check division by primes up to √2, i.e. primes ≤ 4: 2, 3.",
+    "2 ÷ 2 = 1, so 2 is a factor of 2.",
+    "2 has a factor other than 1 and itself, so it is not prime."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F028",
+   "s": 0.7,
+   "error": null,
+   "got": "Yes",
+   "verified_by": "none",
+   "model_answer": "Yes",
+   "steps": [
+    "Check division by primes up to √100, i.e. primes ≤ 10: 2, 3, 5, 7.",
+    "None of these primes divides 100.",
+    "So 100 has only two factors, 1 and 100. It is prime."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F029",
+   "s": 1.0,
+   "error": null,
+   "got": "20",
+   "verified_by": "none",
+   "model_answer": "20",
+   "steps": [
+    "We need the greatest number that divides both exactly, i.e. the HCF.",
+    "100 = 2 × 2 × 5 × 5",
+    "100 = 2 × 2 × 5 × 5",
+    "HCF = product of the common prime factors (smallest power of each).",
+    "HCF = 2 × 2 × 5 = 20"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F030",
+   "s": 0.6,
+   "error": null,
+   "got": "37",
+   "verified_by": "none",
+   "model_answer": "37",
+   "steps": [
+    "Arrange in ascending order: 23, 26, 37, 51, 51",
+    "n = 5 is odd, so the median is the ((n + 1) ÷ 2) = 3th value = 37"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F031",
+   "s": 1.2,
+   "error": null,
+   "got": "831/631",
+   "verified_by": "none",
+   "model_answer": "831/631",
+   "steps": [
+    "Sum = 45 + 60 + 91 + 105 + 330 = 631",
+    "Number of values = 6",
+    "Mean = 631 ÷ 6 = 631/63 and 330/9 = 1980",
+    "831/63 = 831/631"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F032",
+   "s": 1.3,
+   "error": null,
+   "got": "3 13/25",
+   "verified_by": "none",
+   "model_answer": "3 13/25",
+   "steps": [
+    "More people means fewer days: this is inverse proportion, so people × days stays the same.",
+    "Total work = 2 × 45 = 90",
+    "Days for 4 = 90 ÷ 4 = 45/25 and 5/4 = 25/25",
+    "Add the numerators: 45 + 25 = 70, so we get 70/25",
+    "As a mixed number: 70/25 = 3 13/25"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F033",
+   "s": 1.3,
+   "error": null,
+   "got": "2 × 2 × 2 × 2 × 2 × 2",
+   "verified_by": "sympy",
+   "model_answer": "2 × 2 × 2 × 2 × 2 × 2",
+   "steps": [
+    "Divide repeatedly by the smallest prime that divides the number.",
+    "64 ÷ 2 = 32",
+    "32 ÷ 2 = 16",
+    "16 ÷ 2 = 8",
+    "8 ÷ 2 = 4",
+    "4 ÷ 2 = 2",
+    "2 ÷ 2 = 1",
+    "So, 64 = 2 × 2 × 2 × 2 × 2 × 2"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F034",
+   "s": 1.0,
+   "error": null,
+   "got": "2 × 2 × 2 × 13",
+   "verified_by": "sympy",
+   "model_answer": "2 × 2 × 2 × 13",
+   "steps": [
+    "Divide repeatedly by the smallest prime that divides the number.",
+    "104 ÷ 2 = 52",
+    "52 ÷ 2 = 26",
+    "26 ÷ 2 = 13",
+    "13 ÷ 13 = 1",
+    "So, 104 = 2 × 2 × 2 × 13"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F035",
+   "s": 0.8,
+   "error": null,
+   "got": "3 × 5 × 7",
+   "verified_by": "sympy",
+   "model_answer": "3 × 5 × 7",
+   "steps": [
+    "Divide repeatedly by the smallest prime that divides the number.",
+    "105 ÷ 3 = 35",
+    "35 ÷ 5 = 7",
+    "7 ÷ 7 = 1",
+    "So, 105 = 3 × 5 × 7"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F036",
+   "s": 1.2,
+   "error": null,
+   "got": "3 × 3 × 3 × 3 × 3",
+   "verified_by": "sympy",
+   "model_answer": "3 × 3 × 3 × 3 × 3",
+   "steps": [
+    "Divide repeatedly by the smallest prime that divides the number.",
+    "243 ÷ 3 = 81",
+    "81 ÷ 3 = 27",
+    "27 ÷ 3 = 9",
+    "9 ÷ 3 = 3",
+    "3 ÷ 3 = 1",
+    "So, 243 = 3 × 3 × 3 × 3 × 3"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F037",
+   "s": 1.6,
+   "error": null,
+   "got": "2 × 2 × 2 × 2 × 2 × 2 × 5",
+   "verified_by": "sympy",
+   "model_answer": "2 × 2 × 2 × 2 × 2 × 2 × 5",
+   "steps": [
+    "Divide repeatedly by the smallest prime that divides the number.",
+    "320 ÷ 2 = 160",
+    "160 ÷ 2 = 80",
+    "80 ÷ 2 = 40",
+    "40 ÷ 2 = 20",
+    "20 ÷ 2 = 10",
+    "10 ÷ 2 = 5",
+    "5 ÷ 5 = 1",
+    "So, 320 = 2 × 2 × 2 × 2 × 2 × 2 × 5"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F038",
+   "s": 0.7,
+   "error": null,
+   "got": "3 × 47",
+   "verified_by": "sympy",
+   "model_answer": "3 × 47",
+   "steps": [
+    "Divide repeatedly by the smallest prime that divides the number.",
+    "141 ÷ 3 = 47",
+    "47 ÷ 47 = 1",
+    "So, 141 = 3 × 47"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F039",
+   "s": 8.5,
+   "error": null,
+   "got": "2 × 2 × 2 × 2 × 2 × 2 × 3 × 3 × 3",
+   "verified_by": "sympy",
+   "model_answer": "2 × 2 × 2 × 2 × 3 × 3 × 3",
+   "steps": [
+    "1728 ÷ 2 = 864",
+    "864 ÷ 2 = 432",
+    "432 ÷ 2 = 216",
+    "216 ÷ 2 = 108",
+    "108 ÷ 2 = 54",
+    "54 ÷ 2 = 27",
+    "27 ÷ 3 = 9",
+    "9 ÷ 3 = 3",
+    "3 ÷ 3 = 1",
+    "1728 = 2 × 2 × 2 × 2 × 2 × 2 × 3 × 3 × 3",
+    "Answer: 2 × 2 × 2 × 2 × 2 × 2 × 3 × 3 × 3"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F040",
+   "s": 1.5,
+   "error": null,
+   "got": "3 × 3 × 3 × 3 × 3 × 3",
+   "verified_by": "sympy",
+   "model_answer": "3 × 3 × 3 × 3 × 3 × 3",
+   "steps": [
+    "Divide repeatedly by the smallest prime that divides the number.",
+    "729 ÷ 3 = 243",
+    "243 ÷ 3 = 81",
+    "81 ÷ 3 = 27",
+    "27 ÷ 3 = 9",
+    "9 ÷ 3 = 3",
+    "3 ÷ 3 = 1",
+    "So, 729 = 3 × 3 × 3 × 3 × 3 × 3"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F041",
+   "s": 17.3,
+   "error": null,
+   "got": "2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2",
+   "verified_by": "sympy",
+   "model_answer": "2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2",
+   "steps": [
+    "Divide repeatedly by the smallest prime that divides the number.",
+    "1024 ÷ 2 = 512",
+    "512 ÷ 2 = 256",
+    "256 ÷ 2 = 128",
+    "128 ÷ 2 = 64",
+    "64 ÷ 2 = 32",
+    "32 ÷ 2 = 16",
+    "16 ÷ 2 = 8",
+    "8 ÷ 2 = 4",
+    "4 ÷ 2 = 2",
+    "2 ÷ 2 = 1",
+    "So, 1024 = 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F042",
+   "s": 1.4,
+   "error": null,
+   "got": "11 × 11 × 11",
+   "verified_by": "sympy",
+   "model_answer": "11 × 11 × 11",
+   "steps": [
+    "Divide repeatedly by the smallest prime that divides the number.",
+    "1331 ÷ 11 = 121",
+    "121 ÷ 11 = 11",
+    "11 ÷ 11 = 1",
+    "So, 1331 = 11 × 11 × 11"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F043",
+   "s": 2.2,
+   "error": null,
+   "got": "2 × 2 × 2 × 5 × 5 × 5",
+   "verified_by": "sympy",
+   "model_answer": "5000",
+   "steps": [
+    "1000 ÷ 2 = 500",
+    "500 ÷ 2 = 250",
+    "250 ÷ 2 = 125",
+    "125 ÷ 5 = 25",
+    "25 ÷ 5 = 5",
+    "5 ÷ 5 = 1",
+    "1000 = 2 × 2 × 2 × 5 × 5 × 5",
+    "Answer: 2 × 2 × 2 × 5 × 5 × 5"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F044",
+   "s": 3.2,
+   "error": null,
+   "got": "2",
+   "verified_by": "sympy",
+   "model_answer": "0",
+   "steps": [
+    "2 ÷ 2 = 1",
+    "2 = 2",
+    "Answer: 2"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F045",
+   "s": 1.0,
+   "error": null,
+   "got": "38025",
+   "verified_by": "none",
+   "model_answer": "38025",
+   "steps": [
+    "Use (a + b)² = a² + 2ab + b² with a = 190, b = 5.",
+    "= 36100 + 1900 + 25",
+    "= 38025"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F046",
+   "s": 1.1,
+   "error": null,
+   "got": "2 × 2 × 2 × 7",
+   "verified_by": "sympy",
+   "model_answer": "2 × 2 × 2 × 7",
+   "steps": [
+    "Divide repeatedly by the smallest prime that divides the number.",
+    "56 ÷ 2 = 28",
+    "28 ÷ 2 = 14",
+    "14 ÷ 2 = 7",
+    "7 ÷ 7 = 1",
+    "So, 56 = 2 × 2 × 2 × 7"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F047",
+   "s": 2.2,
+   "error": null,
+   "got": "2 × 2 × 3 × 3 × 3",
+   "verified_by": "sympy",
+   "model_answer": "2 × 2 × 3 × 3 × 3",
+   "steps": [
+    "Divide repeatedly by the smallest prime that divides the number.",
+    "108 ÷ 2 = 54",
+    "54 ÷ 2 = 27",
+    "27 ÷ 3 = 9",
+    "9 ÷ 3 = 3",
+    "3 ÷ 3 = 1",
+    "So, 108 = 2 × 2 × 3 × 3 × 3"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F048",
+   "s": 1.9,
+   "error": null,
+   "got": "2 × 2 × 2 × 5 × 5 × 5",
+   "verified_by": "sympy",
+   "model_answer": "2 × 2 × 2 × 5 × 5 × 5",
+   "steps": [
+    "Divide repeatedly by the smallest prime that divides the number.",
+    "1000 ÷ 2 = 500",
+    "500 ÷ 2 = 250",
+    "250 ÷ 2 = 125",
+    "125 ÷ 5 = 25",
+    "25 ÷ 5 = 5",
+    "5 ÷ 5 = 1",
+    "So, 1000 = 2 × 2 × 2 × 5 × 5 × 5"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F049",
+   "s": 1.2,
+   "error": null,
+   "got": "No",
+   "verified_by": "none",
+   "model_answer": "No",
+   "steps": [
+    "Check division by primes up to √161, i.e. primes ≤ 12: 2, 3, 5, 7, 11.",
+    "161 ÷ 7 = 23, so 7 is a factor of 161.",
+    "161 has a factor other than 1 and itself, so it is not prime."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F050",
+   "s": 1.1,
+   "error": null,
+   "got": "No",
+   "verified_by": "none",
+   "model_answer": "No",
+   "steps": [
+    "Check division by primes up to √161, i.e. primes ≤ 12: 2, 3, 5, 7, 11.",
+    "161 ÷ 7 = 23, so 7 is a factor of 161.",
+    "161 has a factor other than 1 and itself, so it is not prime."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F051",
+   "s": 1.3,
+   "error": null,
+   "got": "45 days",
+   "verified_by": "none",
+   "model_answer": "45 days",
+   "steps": [
+    "By the Baudhayana-Pythagoras theorem: hypotenuse² = leg₁² + leg₂²",
+    "= 30² + 45² = 900 + 2025 = 2925",
+    "Hypotenuse = √2925 = ERR = 30 × 3 = 90",
+    "Days for 2 = 90 ÷ 2 = 45 days"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F052",
+   "s": 1.4,
+   "error": null,
+   "got": "m = 1",
+   "verified_by": "none",
+   "model_answer": "m = 1",
+   "steps": [
+    "By the Baudhayana-Pythagoras theorem: hypotenuse² = leg₁² + leg₂²",
+    "= 57² + 85² = 3249 + 7225 = 10474",
+    "Hypotenuse = √10474 = ERR = 10",
+    "Divide both sides by 10: m = 10 ÷ (10) = 1",
+    "Check: LHS = 5"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F053",
+   "s": 1.1,
+   "error": null,
+   "got": "140°",
+   "verified_by": "none",
+   "model_answer": "140°",
+   "steps": [
+    "By the Baudhayana-Pythagoras theorem: hypotenuse² = leg₁² + leg₂²",
+    "= 121² + 133² = 14641 + 17689 = 32330",
+    "Hypotenuse = √32330 = ERR = 140°"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F054",
+   "s": 1.1,
+   "error": null,
+   "got": "16/9",
+   "verified_by": "none",
+   "model_answer": "16/9",
+   "steps": [
+    "By the Baudhayana-Pythagoras theorem: hypotenuse² = leg₁² + leg₂²",
+    "= 343² + 216² = 117649 + 46656 = 164305",
+    "Hypotenuse = √164305 = ERR = 16/9"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F055",
+   "s": 2.5,
+   "error": null,
+   "got": "3 × 3 × 5 × 5",
+   "verified_by": "sympy",
+   "model_answer": "15",
+   "steps": [
+    "225 ÷ 3 = 75",
+    "75 ÷ 3 = 25",
+    "25 ÷ 5 = 5",
+    "5 ÷ 5 = 1",
+    "225 = 3 × 3 × 5 × 5",
+    "Answer: 3 × 3 × 5 × 5"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F056",
+   "s": 1.4,
+   "error": null,
+   "got": "2 × 2 × 2 × 2 × 2 × 3",
+   "verified_by": "sympy",
+   "model_answer": "2 × 2 × 2 × 2 × 2 × 3",
+   "steps": [
+    "Divide repeatedly by the smallest prime that divides the number.",
+    "96 ÷ 2 = 48",
+    "48 ÷ 2 = 24",
+    "24 ÷ 2 = 12",
+    "12 ÷ 2 = 6",
+    "6 ÷ 2 = 3",
+    "3 ÷ 3 = 1",
+    "So, 96 = 2 × 2 × 2 × 2 × 2 × 3"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F057",
+   "s": 2.3,
+   "error": null,
+   "got": "7 × 7 × 7",
+   "verified_by": "sympy",
+   "model_answer": "11",
+   "steps": [
+    "343 ÷ 7 = 49",
+    "49 ÷ 7 = 7",
+    "7 ÷ 7 = 1",
+    "343 = 7 × 7 × 7",
+    "Answer: 7 × 7 × 7"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F058",
+   "s": 2.7,
+   "error": null,
+   "got": "3 × 3 × 3 × 37",
+   "verified_by": "sympy",
+   "model_answer": "9",
+   "steps": [
+    "999 ÷ 3 = 333",
+    "333 ÷ 3 = 111",
+    "111 ÷ 3 = 37",
+    "37 ÷ 37 = 1",
+    "999 = 3 × 3 × 3 × 37",
+    "Answer: 3 × 3 × 3 × 37"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F059",
+   "s": 2.5,
+   "error": null,
+   "got": "2",
+   "verified_by": "sympy",
+   "model_answer": "6",
+   "steps": [
+    "2 ÷ 2 = 1",
+    "2 = 2",
+    "Answer: 2"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F060",
+   "s": 0.7,
+   "error": null,
+   "got": "2",
+   "verified_by": "sympy",
+   "model_answer": "2",
+   "steps": [
+    "We need the greatest number that divides both exactly, i.e. the HCF.",
+    "2 = 2 × 2",
+    "3 × 3 × 3",
+    "HCF = product of the common prime factors (smallest power of each).",
+    "HCF = 2 = 2"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F061",
+   "s": 0.9,
+   "error": null,
+   "got": "No",
+   "verified_by": "none",
+   "model_answer": "No",
+   "steps": [
+    "Check division by primes up to √156, i.e. primes ≤ 12: 2, 3, 5, 7, 11.",
+    "156 ÷ 2 = 78, so 2 is a factor of 156.",
+    "156 has a factor other than 1 and itself, so it is not prime."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F062",
+   "s": 0.7,
+   "error": null,
+   "got": "51/20",
+   "verified_by": "none",
+   "model_answer": "51/20",
+   "steps": [
+    "Let the unknown be x.",
+    "Equation: 4x + 202 = 100",
+    "4x = 100 − 202 = -102",
+    "x = -102 ÷ 4 = 51/20"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F063",
+   "s": 3.9,
+   "error": null,
+   "got": "9999",
+   "verified_by": "sympy",
+   "model_answer": "",
+   "steps": [
+    "The largest 4-digit number has 4 nines.",
+    "Answer: 9999"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F064",
+   "s": 2.9,
+   "error": null,
+   "got": "1000",
+   "verified_by": "sympy",
+   "model_answer": "No",
+   "steps": [
+    "The smallest 4-digit number is 1 followed by 3 zeros.",
+    "Answer: 1000"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F065",
+   "s": 0.7,
+   "error": null,
+   "got": "2b + 20",
+   "verified_by": "none",
+   "model_answer": "2b + 20",
+   "steps": [
+    "Multiply 2 with each term inside the bracket.",
+    "2 × 1b = 2b",
+    "2 × (10) = 20",
+    "So, 2(b + 10) = 2b + 20"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F066",
+   "s": 0.8,
+   "error": null,
+   "got": "2b + 20",
+   "verified_by": "none",
+   "model_answer": "2b + 20",
+   "steps": [
+    "Multiply 2 with each term inside the bracket.",
+    "2 × 1b = 2b",
+    "2 × (10) = 20",
+    "So, 2(b + 10) = 2b + 20"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F067",
+   "s": 0.7,
+   "error": null,
+   "got": "78",
+   "verified_by": "none",
+   "model_answer": "78",
+   "steps": [
+    "2/3 of 117 = 117 × 2/3",
+    "First divide by 3: 117 ÷ 3 = 39",
+    "Then multiply by 2: 39 × 2 = 78"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F068",
+   "s": 0.4,
+   "error": null,
+   "got": "",
+   "verified_by": "none",
+   "model_answer": "",
+   "steps": [
+    "2/3 Well done! You have solved it step by step correctly. The answer 572,0b is right.<hint>Keep writing every step clearly like this."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F069",
+   "s": 0.4,
+   "error": null,
+   "got": "",
+   "verified_by": "none",
+   "model_answer": "",
+   "steps": [
+    "2/3 Well done! You have solved it step by step correctly. The answer 10 980b is right.<hint>Keep writing every step clearly like this."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F070",
+   "s": 0.8,
+   "error": null,
+   "got": "222",
+   "verified_by": "none",
+   "model_answer": "222",
+   "steps": [
+    "2/7 of 111 = 111 × 2/7",
+    "First divide by 7: 111 ÷ 7 = 111/7",
+    "Then multiply by 2: 111 × 2 = 222"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F071",
+   "s": 0.7,
+   "error": null,
+   "got": "32",
+   "verified_by": "none",
+   "model_answer": "32",
+   "steps": [
+    "2/7 of 112 = 112 × 2/7",
+    "First divide by 7: 112 ÷ 7 = 16",
+    "Then multiply by 2: 16 × 2 = 32"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F072",
+   "s": 0.7,
+   "error": null,
+   "got": "2,354,235,600",
+   "verified_by": "none",
+   "model_answer": "2,354,235,600",
+   "steps": [
+    "Starting from the right, put a comma after every 3 digits (thousands, millions, billions).",
+    "So, 2354 + 5600 is written as 2,354,235,600."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F073",
+   "s": 0.4,
+   "error": null,
+   "got": "7 cm",
+   "verified_by": "none",
+   "model_answer": "7 cm",
+   "steps": [
+    "LCM = 14:length + breadth = area ÷ length",
+    "= 14 ÷ 2 = 7 cm"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F074",
+   "s": 0.5,
+   "error": null,
+   "got": "8000 m³",
+   "verified_by": "none",
+   "model_answer": "8000 m³",
+   "steps": [
+    "Volume of a cube = side × side × side = side³",
+    "= 20 × 20 × 20 = 8000 cm³"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F075",
+   "s": 0.4,
+   "error": null,
+   "got": "4 m",
+   "verified_by": "none",
+   "model_answer": "4 m",
+   "steps": [
+    "Area = length × breadth, so breadth = area ÷ length",
+    "= 12 ÷ 3 = 4 m"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F076",
+   "s": 0.6,
+   "error": null,
+   "got": "Yes",
+   "verified_by": "none",
+   "model_answer": "Yes",
+   "steps": [
+    "Check division by primes up to √3, i.e. primes ≤ 5: 2, 3, 5.",
+    "None of these primes divides 3.",
+    "So 3 has only two factors, 1 and 3. It is prime."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F077",
+   "s": 1.0,
+   "error": null,
+   "got": "266 cm²",
+   "verified_by": "none",
+   "model_answer": "266 cm²",
+   "steps": [
+    "By the Baudhayana-Pythagoras theorem: other side² = hypotenuse² − known side²",
+    "= 55² − 14² = 3025 − 196 = 2829",
+    "Other side = √2829 = ERR = 19 × 14 = 266 cm²"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F078",
+   "s": 0.4,
+   "error": null,
+   "got": "1296 cm²",
+   "verified_by": "none",
+   "model_answer": "1296 cm²",
+   "steps": [
+    "36 = 36 × 36 = 1296 cm²"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F079",
+   "s": 1.0,
+   "error": null,
+   "got": "18 cm",
+   "verified_by": "none",
+   "model_answer": "18 cm",
+   "steps": [
+    "We need the greatest number that divides both exactly, i.e. the HCF.",
+    "36 = 2 × 2 × 3 × 3",
+    "18 = 2 × 3 × 3",
+    "HCF = product of the common prime factors (smallest power of each).",
+    "HCF = 2 × 3 × 3 = 18"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F080",
+   "s": 0.9,
+   "error": null,
+   "got": "No",
+   "verified_by": "none",
+   "model_answer": "No",
+   "steps": [
+    "Check division by primes up to √36, i.e. primes ≤ 6: 2, 3, 5.",
+    "36 ÷ 2 = 18, so 2 is a factor of 36.",
+    "36 has a factor other than 1 and itself, so it is not prime."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F081",
+   "s": 1.0,
+   "error": null,
+   "got": "10",
+   "verified_by": "none",
+   "model_answer": "10",
+   "steps": [
+    "We need the greatest number that divides both exactly, i.e. the HCF.",
+    "230 = 2 × 3 × 5 × 7",
+    "160 = 2 × 2 × 2 × 2 × 2 × 5",
+    "HCF = product of the common prime factors (smallest power of each).",
+    "HCF = 2 × 5 = 10"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F082",
+   "s": 0.7,
+   "error": null,
+   "got": "₹4000",
+   "verified_by": "none",
+   "model_answer": "₹4000",
+   "steps": [
+    "Length of fence = perimeter = 2 × (50 + 200) = 500 m",
+    "Cost = 500 × ₹8 = ₹4000"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F083",
+   "s": 0.6,
+   "error": null,
+   "got": "20",
+   "verified_by": "none",
+   "model_answer": "20",
+   "steps": [
+    "1/5 of 50 = 50 × 25",
+    "First divide by 5: 50 ÷ 5 = 10",
+    "Then multiply by 2: 10 × 2 = 20"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F084",
+   "s": 0.8,
+   "error": null,
+   "got": "10",
+   "verified_by": "none",
+   "model_answer": "10",
+   "steps": [
+    "We need the greatest number that divides both exactly, i.e. the HCF.",
+    "50 = 2 × 5 × 5",
+    "100 = 2 × 2 × 5 × 5",
+    "HCF = product of the common prime factors (smallest power of each).",
+    "HCF = 2 × 5 = 10"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F085",
+   "s": 1.3,
+   "error": null,
+   "got": "20 m²",
+   "verified_by": "sympy",
+   "model_answer": "15 m²",
+   "steps": [
+    "Area of a rectangle = length × breadth",
+    "= 5 × 4 = 20 m²",
+    "Answer: 20 m²"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F086",
+   "s": 3.0,
+   "error": null,
+   "got": "180 m²",
+   "verified_by": "sympy",
+   "model_answer": "Yes",
+   "steps": [
+    "Area of a rectangle = length × breadth",
+    "= 15 × 12 = 180 m²",
+    "Answer: 180 m²"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F087",
+   "s": 0.6,
+   "error": null,
+   "got": "0 kg",
+   "verified_by": "none",
+   "model_answer": "0 kg",
+   "steps": [
+    "Let the unknown be x.",
+    "Equation: 2x + 1 = 1",
+    "2x = 1 − 1 = 0",
+    "x = 0 ÷ 2 = 0"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F088",
+   "s": 1.2,
+   "error": null,
+   "got": "6",
+   "verified_by": "none",
+   "model_answer": "6",
+   "steps": [
+    "We need the greatest number that divides both exactly, i.e. the HCF.",
+    "18 = 2 × 3 × 3",
+    "16 = 2 × 2 × 2 × 2",
+    "HCF = product of the common prime factors (smallest power of each).",
+    "HCF = 2 × 3 = 6"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F089",
+   "s": 0.6,
+   "error": null,
+   "got": "₹2130",
+   "verified_by": "none",
+   "model_answer": "₹2130",
+   "steps": [
+    "Length of fence = perimeter = 2 × (37 + 34) = 142 m",
+    "Cost = 142 × ₹15 = ₹2130"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F090",
+   "s": 0.7,
+   "error": null,
+   "got": "3 kg",
+   "verified_by": "none",
+   "model_answer": "3 kg",
+   "steps": [
+    "We need the greatest number that divides both exactly, i.e. the HCF.",
+    "12 = 2 × 2 × 3",
+    "1 = 3",
+    "HCF = product of the common prime factors (smallest power of each).",
+    "HCF = 3 = 3"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F091",
+   "s": 1.2,
+   "error": null,
+   "got": "7/11",
+   "verified_by": "none",
+   "model_answer": "7/11",
+   "steps": [
+    "LCM of 2 and 11 = 22",
+    "1/2 = (1 × 11)/(2 × 11) = 11/22",
+    "7/11 = (7 × 2)/(11 × 2) = 14/22",
+    "Same denominators, so compare numerators: 14 > 11.",
+    "So 7/11 is greater."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F092",
+   "s": 1.0,
+   "error": null,
+   "got": "4/3",
+   "verified_by": "none",
+   "model_answer": "4/3",
+   "steps": [
+    "LCM of 3 and 3 = 3",
+    "4/3 = (4 × 2)/(3 × 2) = 8/3",
+    "1/3 = (1 × 2)/(3 × 2) = 2/3",
+    "Same denominators, so compare numerators: 8 > 2.",
+    "So 4/3 is greater."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F093",
+   "s": 1.2,
+   "error": null,
+   "got": "7/11",
+   "verified_by": "none",
+   "model_answer": "7/11",
+   "steps": [
+    "LCM of 3 and 11 = 33",
+    "1/3 = (1 × 11)/(3 × 11) = 11/33",
+    "7/11 = (7 × 3)/(11 × 3) = 21/33",
+    "Same denominators, so compare numerators: 21 > 11.",
+    "So 7/11 is greater."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F094",
+   "s": 4.2,
+   "error": null,
+   "got": "8/3",
+   "verified_by": "sympy",
+   "model_answer": "13/33",
+   "steps": [
+    "Change mixed numbers to improper fractions and work it out: (8/3) = 8/3",
+    "Answer: 8/3"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F095",
+   "s": 4.7,
+   "error": null,
+   "got": "11/5",
+   "verified_by": "sympy",
+   "model_answer": "11/5",
+   "steps": [
+    "LCM of 12 and 5 = 60",
+    "7/12 = (7 × 5)/(12 × 5) = 35/60",
+    "11/5 = (11 × 12)/(5 × 12) = 132/60",
+    "Same denominators, so compare numerators: 132 > 35.",
+    "So 11/5 is greater."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F096",
+   "s": 3.9,
+   "error": null,
+   "got": "9/4",
+   "verified_by": "sympy",
+   "model_answer": "7/12",
+   "steps": [
+    "Change mixed numbers to improper fractions and work it out: (9/4) = 9/4",
+    "Answer: 9/4"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F097",
+   "s": 4.6,
+   "error": null,
+   "got": "9/2",
+   "verified_by": "sympy",
+   "model_answer": "1/2",
+   "steps": [
+    "Change mixed numbers to improper fractions and work it out: (9/2) = 9/2",
+    "Answer: 9/2"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F098",
+   "s": 4.3,
+   "error": null,
+   "got": "9/5",
+   "verified_by": "sympy",
+   "model_answer": "9/10",
+   "steps": [
+    "Change mixed numbers to improper fractions and work it out: (9/5) = 9/5",
+    "Answer: 9/5"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F099",
+   "s": 7.3,
+   "error": null,
+   "got": "21/19",
+   "verified_by": "sympy",
+   "model_answer": "21/19",
+   "steps": [
+    "Make the denominator a power of 10: multiply top and bottom by 5.",
+    "21/19 = (21 × 5)/(19 × 5) = 105/95",
+    "105/95 = 21/19"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F100",
+   "s": 6.5,
+   "error": null,
+   "got": "47/9",
+   "verified_by": "sympy",
+   "model_answer": "5 11/18",
+   "steps": [
+    "Change mixed numbers to improper fractions and work it out: (47/9) = 47/9",
+    "Answer: 47/9"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F101",
+   "s": 5.5,
+   "error": null,
+   "got": "12/11",
+   "verified_by": "sympy",
+   "model_answer": "10/11",
+   "steps": [
+    "Change mixed numbers to improper fractions and work it out: (12/11) = 12/11",
+    "Answer: 12/11"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F102",
+   "s": 6.7,
+   "error": null,
+   "got": "19/6",
+   "verified_by": "sympy",
+   "model_answer": "2 2/3",
+   "steps": [
+    "Change mixed numbers to improper fractions and work it out: (19/6) = 19/6",
+    "Answer: 19/6"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F103",
+   "s": 1.1,
+   "error": null,
+   "got": "1/2",
+   "verified_by": "none",
+   "model_answer": "1/2",
+   "steps": [
+    "LCM of 2 and 6 = 6",
+    "1/2 = (1 × 3)/(2 × 3) = 3/6",
+    "3/6 = (3 × 1)/(6 × 1) = 3/6",
+    "Same denominators, so compare numerators: 3 > 3.",
+    "So 1/2 is greater."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F104",
+   "s": 1.0,
+   "error": null,
+   "got": "2/3",
+   "verified_by": "none",
+   "model_answer": "2/3",
+   "steps": [
+    "LCM of 3 and 6 = 6",
+    "2/3 = (2 × 2)/(3 × 2) = 4/6",
+    "4/6 = (4 × 1)/(6 × 1) = 4/6",
+    "Same denominators, so compare numerators: 4 > 4.",
+    "So 2/3 is greater."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F105",
+   "s": 0.9,
+   "error": null,
+   "got": "1/2",
+   "verified_by": "none",
+   "model_answer": "1/2",
+   "steps": [
+    "LCM of 6 and 2 = 6",
+    "1/6 = (1 × 1)/(6 × 1) = 1/6",
+    "1/2 = (1 × 3)/(2 × 3) = 3/6",
+    "Same denominators, so compare numerators: 3 > 1.",
+    "So 1/2 is greater."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F106",
+   "s": 1.0,
+   "error": null,
+   "got": "1/3",
+   "verified_by": "none",
+   "model_answer": "1/3",
+   "steps": [
+    "LCM of 6 and 3 = 6",
+    "1/6 = (1 × 1)/(6 × 1) = 1/6",
+    "1/3 = (1 × 2)/(3 × 2) = 2/6",
+    "Same denominators, so compare numerators: 2 > 1.",
+    "So 1/3 is greater."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F107",
+   "s": 1.0,
+   "error": null,
+   "got": "3/6",
+   "verified_by": "none",
+   "model_answer": "3/6",
+   "steps": [
+    "LCM of 6 and 10 = 30",
+    "3/6 = (3 × 5)/(6 × 5) = 15/30",
+    "5/10 = (5 × 3)/(10 × 3) = 15/30",
+    "Same denominators, so compare numerators: 15 > 15.",
+    "So 3/6 is greater."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F108",
+   "s": 0.6,
+   "error": null,
+   "got": "Yes",
+   "verified_by": "none",
+   "model_answer": "Yes",
+   "steps": [
+    "Check division by primes up to √5, i.e. primes ≤ 3: 2.",
+    "None of these primes divides 5.",
+    "So 5 has only two factors, 1 and 5. It is prime."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F109",
+   "s": 0.6,
+   "error": null,
+   "got": "Yes",
+   "verified_by": "none",
+   "model_answer": "Yes",
+   "steps": [
+    "Check division by primes up to √7, i.e. primes ≤ 3: 2.",
+    "None of these primes divides 7.",
+    "So 7 has only two factors, 1 and 7. It is prime."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F110",
+   "s": 0.5,
+   "error": null,
+   "got": "Yes",
+   "verified_by": "none",
+   "model_answer": "Yes",
+   "steps": [
+    "Check division by primes up to √5, i.e. primes ≤ 2: 2.",
+    "None of these primes divides 5.",
+    "So 5 has only two factors, 1 and 5. It is prime."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F111",
+   "s": 1.1,
+   "error": null,
+   "got": "5 1/6",
+   "verified_by": "none",
+   "model_answer": "5 1/6",
+   "steps": [
+    "LCM of the denominators 3 and 2 = 6",
+    "Make equivalent fractions: 8/3 = 16/6 and 5/2 = 15/6",
+    "Add the numerators: 16 + 15 = 31, so we get 31/6",
+    "As a mixed number: 31/6 = 5 1/6"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F112",
+   "s": 0.9,
+   "error": null,
+   "got": "1/63",
+   "verified_by": "none",
+   "model_answer": "1/63",
+   "steps": [
+    "LCM of the denominators 9 and 7 = 63",
+    "Make equivalent fractions: 4/9 = 28/63 and 3/7 = 27/63",
+    "Subtract the numerators: 28 − 27 = 1, so we get 1/63"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F113",
+   "s": 0.9,
+   "error": null,
+   "got": "-3/70",
+   "verified_by": "none",
+   "model_answer": "-3/70",
+   "steps": [
+    "LCM of the denominators 10 and 14 = 70",
+    "Make equivalent fractions: 7/10 = 42/70 and 9/14 = 45/70",
+    "Subtract the numerators: 42 − 45 = -3, so we get /70"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F114",
+   "s": 1.3,
+   "error": null,
+   "got": "4 8/15",
+   "verified_by": "none",
+   "model_answer": "4 8/15",
+   "steps": [
+    "LCM of the denominators 5 and 5 = 5",
+    "Make equivalent fractions: 12/5 = 12/5 and 8/5 = 8/5",
+    "Add the numerators: 12 + 8 = 20, so we get 20/5",
+    "Simplify by dividing by 2: 20/5 = 16/1",
+    "As a mixed number: 16/1 = 4 8/15"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F115",
+   "s": 0.8,
+   "error": null,
+   "got": "1/4",
+   "verified_by": "none",
+   "model_answer": "1/4",
+   "steps": [
+    "LCM of the denominators 4 and 2 = 4",
+    "Make equivalent fractions: 9/4 = 9/4 and 5/2 = 10/4",
+    "Subtract the numerators: 9 − 10 = -1, so we get 1/4"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F116",
+   "s": 1.2,
+   "error": null,
+   "got": "3/2",
+   "verified_by": "none",
+   "model_answer": "3/2",
+   "steps": [
+    "LCM of the denominators 10 and 5 = 10",
+    "Make equivalent fractions: 11/10 = 11/10 and 2/5 = 4/10",
+    "Add the numerators: 11 + 4 = 15, so we get 15/10",
+    "Simplify by dividing by 5: 15/10 = 3/2"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F117",
+   "s": 1.2,
+   "error": null,
+   "got": "6 1/12",
+   "verified_by": "none",
+   "model_answer": "6 1/12",
+   "steps": [
+    "LCM of the denominators 2 and 12 = 12",
+    "Make equivalent fractions: 5/2 = 30/12 and 7/12 = 7/12",
+    "Add the numerators: 30 + 7 = 37, so we get 37/12",
+    "As a mixed number: 37/12 = 6 1/12"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F118",
+   "s": 1.3,
+   "error": null,
+   "got": "5 29/48",
+   "verified_by": "none",
+   "model_answer": "5 29/48",
+   "steps": [
+    "LCM of the denominators 16 and 3 = 48",
+    "Make equivalent fractions: 7/16 = 21/48 and 13/3 = 208/48",
+    "Add the numerators: 21 + 208 = 229, so we get 229/48",
+    "As a mixed number: 229/48 = 5 29/48"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F119",
+   "s": 1.1,
+   "error": null,
+   "got": "3 3/4",
+   "verified_by": "none",
+   "model_answer": "3 3/4",
+   "steps": [
+    "LCM of the denominators 4 and 4 = 4",
+    "Make equivalent fractions: 12/4 = 12/4 and 7/4 = 7/4",
+    "Add the numerators: 12 + 7 = 19, so we get 19/4",
+    "As a mixed number: 19/4 = 3 3/4"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F120",
+   "s": 3.3,
+   "error": null,
+   "got": "13/7",
+   "verified_by": "sympy",
+   "model_answer": "8/7",
+   "steps": [
+    "Change mixed numbers to improper fractions and work it out: (2/7) + (5/7) + (6/7) = 13/7",
+    "Answer: 13/7"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F121",
+   "s": 1.0,
+   "error": null,
+   "got": "13/12",
+   "verified_by": "sympy",
+   "model_answer": "13/12",
+   "steps": [
+    "LCM of the denominators 4 and 3 = 12",
+    "Make equivalent fractions: 3/4 = 9/12 and 1/3 = 4/12",
+    "Add the numerators: 9 + 4 = 13, so we get 13/12"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F122",
+   "s": 1.0,
+   "error": null,
+   "got": "3/2",
+   "verified_by": "sympy",
+   "model_answer": "3/2",
+   "steps": [
+    "LCM of the denominators 3 and 6 = 6",
+    "Make equivalent fractions: 2/3 = 4/6 and 5/6 = 5/6",
+    "Add the numerators: 4 + 5 = 9, so we get 9/6",
+    "Simplify by dividing by 3: 9/6 = 3/2"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F123",
+   "s": 0.9,
+   "error": null,
+   "got": "20/21",
+   "verified_by": "sympy",
+   "model_answer": "20/21",
+   "steps": [
+    "LCM of the denominators 3 and 7 = 21",
+    "Make equivalent fractions: 2/3 = 14/21 and 2/7 = 6/21",
+    "Add the numerators: 14 + 6 = 20, so we get 20/21"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F124",
+   "s": 3.6,
+   "error": null,
+   "got": "77/60",
+   "verified_by": "sympy",
+   "model_answer": "19/20",
+   "steps": [
+    "Change mixed numbers to improper fractions and work it out: (3/4) + (1/3) + (1/5) = 77/60",
+    "Answer: 77/60"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F125",
+   "s": 1.0,
+   "error": null,
+   "got": "22/15",
+   "verified_by": "sympy",
+   "model_answer": "22/15",
+   "steps": [
+    "LCM of the denominators 3 and 5 = 15",
+    "Make equivalent fractions: 2/3 = 10/15 and 4/5 = 12/15",
+    "Add the numerators: 10 + 12 = 22, so we get 22/15"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F126",
+   "s": 1.0,
+   "error": null,
+   "got": "22/15",
+   "verified_by": "sympy",
+   "model_answer": "22/15",
+   "steps": [
+    "LCM of the denominators 5 and 3 = 15",
+    "Make equivalent fractions: 4/5 = 12/15 and 2/3 = 10/15",
+    "Add the numerators: 12 + 10 = 22, so we get 22/15"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F127",
+   "s": 1.0,
+   "error": null,
+   "got": "49/40",
+   "verified_by": "sympy",
+   "model_answer": "49/40",
+   "steps": [
+    "LCM of the denominators 5 and 8 = 40",
+    "Make equivalent fractions: 3/5 = 24/40 and 5/8 = 25/40",
+    "Add the numerators: 24 + 25 = 49, so we get 49/40"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F128",
+   "s": 1.1,
+   "error": null,
+   "got": "5 3/4",
+   "verified_by": "sympy",
+   "model_answer": "5 3/4",
+   "steps": [
+    "LCM of the denominators 2 and 4 = 4",
+    "Make equivalent fractions: 9/2 = 18/4 and 5/4 = 5/4",
+    "Add the numerators: 18 + 5 = 23, so we get 23/4",
+    "As a mixed number: 23/4 = 5 3/4"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F129",
+   "s": 0.9,
+   "error": null,
+   "got": "62/21",
+   "verified_by": "sympy",
+   "model_answer": "62/21",
+   "steps": [
+    "LCM of the denominators 3 and 7 = 21",
+    "Make equivalent fractions: 8/3 = 56/21 and 2/7 = 6/21",
+    "Add the numerators: 56 + 6 = 62, so we get 62/21"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F130",
+   "s": 3.8,
+   "error": null,
+   "got": "199/105",
+   "verified_by": "sympy",
+   "model_answer": "26/21",
+   "steps": [
+    "Change mixed numbers to improper fractions and work it out: (2/3) + (4/5) + (3/7) = 199/105",
+    "Answer: 199/105"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F131",
+   "s": 4.2,
+   "error": null,
+   "got": "83/12",
+   "verified_by": "sympy",
+   "model_answer": "6 1/4",
+   "steps": [
+    "Change mixed numbers to improper fractions and work it out: (9/2) + (5/4) + (7/6) = 83/12",
+    "Answer: 83/12"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F132",
+   "s": 0.4,
+   "error": null,
+   "got": "27 m³",
+   "verified_by": "none",
+   "model_answer": "27 m³",
+   "steps": [
+    "Volume of a cube = side × side × side = side³",
+    "= 3 × 3 × 3 = 27 m³"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F133",
+   "s": 0.6,
+   "error": null,
+   "got": "5",
+   "verified_by": "none",
+   "model_answer": "5",
+   "steps": [
+    "We need the greatest number that divides both exactly, i.e. the HCF.",
+    "25 = 5 × 5",
+    "10 = 2 × 5",
+    "HCF = product of the common prime factors (smallest power of each).",
+    "HCF = 5 = 5"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F134",
+   "s": 0.6,
+   "error": null,
+   "got": "3",
+   "verified_by": "none",
+   "model_answer": "3",
+   "steps": [
+    "3/4 of 1 = 3 × 3/4",
+    "First divide by 4: 1 ÷ 4 = 1/4",
+    "Then multiply by 3: 1 × 3 = 3"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F135",
+   "s": 1.0,
+   "error": null,
+   "got": "1/4",
+   "verified_by": "none",
+   "model_answer": "1/4",
+   "steps": [
+    "LCM of the denominators 8 and 8 = 8",
+    "Make equivalent fractions: 5/8 = 5/8 and 3/8 = 3/8",
+    "Subtract the numerators: 5 − 3 = 2, so we get 2/8",
+    "Simplify by dividing by 2: 2/8 = 1/4"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F136",
+   "s": 0.9,
+   "error": null,
+   "got": "2/9",
+   "verified_by": "none",
+   "model_answer": "2/9",
+   "steps": [
+    "LCM of the denominators 9 and 9 = 9",
+    "Make equivalent fractions: 7/9 = 7/9 and 5/9 = 5/9",
+    "Subtract the numerators: 7 − 5 = 2, so we get 2/9"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F137",
+   "s": 1.3,
+   "error": null,
+   "got": "7 2/3",
+   "verified_by": "none",
+   "model_answer": "7 2/3",
+   "steps": [
+    "LCM of the denominators 2 and 3 = 6",
+    "Make equivalent fractions: 10/2 = 30/6 and 10/3 = 20/6",
+    "Add the numerators: 30 + 20 = 50, so we get 50/6",
+    "Simplify by dividing by 2: 50/6 = 25/3",
+    "As a mixed number: 25/3 = 7 2/3"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F138",
+   "s": 1.0,
+   "error": null,
+   "got": "64/33",
+   "verified_by": "none",
+   "model_answer": "64/33",
+   "steps": [
+    "LCM of the denominators 3 and 11 = 33",
+    "Make equivalent fractions: 8/3 = 88/33 and 8/11 = 24/33",
+    "Subtract the numerators: 88 − 24 = 64, so we get 64/33"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F139",
+   "s": 1.1,
+   "error": null,
+   "got": "4/15",
+   "verified_by": "none",
+   "model_answer": "4/15",
+   "steps": [
+    "LCM of the denominators 3 and 10 = 30",
+    "Make equivalent fractions: 2/3 = 20/30 and 4/10 = 12/30",
+    "Subtract the numerators: 20 − 12 = 8, so we get 8/30",
+    "Simplify by dividing by 2: 8/30 = 4/15"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F140",
+   "s": 0.9,
+   "error": null,
+   "got": "11/9",
+   "verified_by": "none",
+   "model_answer": "11/9",
+   "steps": [
+    "LCM of the denominators 3 and 9 = 9",
+    "Make equivalent fractions: 5/3 = 15/9 and 4/9 = 4/9",
+    "Subtract the numerators: 15 − 4 = 11, so we get 11/9"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F141",
+   "s": 1.1,
+   "error": null,
+   "got": "2/3",
+   "verified_by": "none",
+   "model_answer": "2/3",
+   "steps": [
+    "LCM of 3 and 11 = 33",
+    "2/3 = (2 × 11)/(3 × 11) = 22/33",
+    "1/11 = (1 × 3)/(11 × 3) = 3/33",
+    "Same denominators, so compare numerators: 22 > 3.",
+    "So 2/3 is greater."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F142",
+   "s": 1.2,
+   "error": null,
+   "got": "7 7/12",
+   "verified_by": "none",
+   "model_answer": "7 7/12",
+   "steps": [
+    "LCM of the denominators 4 and 3 = 12",
+    "Make equivalent fractions: 13/4 = 39/12 and 13/3 = 52/12",
+    "Add the numerators: 39 + 52 = 91, so we get 91/12",
+    "As a mixed number: 91/12 = 7 7/12"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F143",
+   "s": 1.2,
+   "error": null,
+   "got": "8 14/15",
+   "verified_by": "none",
+   "model_answer": "8 14/15",
+   "steps": [
+    "LCM of the denominators 5 and 3 = 15",
+    "Make equivalent fractions: 18/5 = 54/15 and 18/3 = 90/15",
+    "Add the numerators: 54 + 90 = 144, so we get 144/15",
+    "As a mixed number: 144/15 = 8 14/15"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F144",
+   "s": 1.2,
+   "error": null,
+   "got": "8 2/7",
+   "verified_by": "none",
+   "model_answer": "8 2/7",
+   "steps": [
+    "LCM of the denominators 7 and 7 = 7",
+    "Make equivalent fractions: 29/7 = 29/7 and 45/7 = 45/7",
+    "Add the numerators: 29 + 45 = 74, so we get 74/7",
+    "As a mixed number: 74/7 = 8 2/7"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F145",
+   "s": 0.6,
+   "error": null,
+   "got": "Yes",
+   "verified_by": "none",
+   "model_answer": "Yes",
+   "steps": [
+    "Check division by primes up to √7, i.e. primes ≤ 3: 2.",
+    "None of these primes divides 7.",
+    "So 7 has only two factors, 1 and 7. It is prime."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F146",
+   "s": 0.8,
+   "error": null,
+   "got": "Yes",
+   "verified_by": "none",
+   "model_answer": "Yes",
+   "steps": [
+    "Check division by primes up to √180, i.e. primes ≤ 13: 2, 3, 5, 7, 11, 13.",
+    "None of these primes divides 180.",
+    "So 180 has only two factors, 1 and 180. It is prime."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F147",
+   "s": 0.8,
+   "error": null,
+   "got": "Yes",
+   "verified_by": "none",
+   "model_answer": "Yes",
+   "steps": [
+    "Check division by primes up to √180, i.e. primes ≤ 13: 2, 3, 5, 7, 11, 13.",
+    "None of these primes divides 180.",
+    "So 180 has only two factors, 1 and 180. It is prime."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F148",
+   "s": 0.6,
+   "error": null,
+   "got": "216000",
+   "verified_by": "none",
+   "model_answer": "216000",
+   "steps": [
+    "60³ = 60 × 60 × 60",
+    "60 × 60 = 3600",
+    "3600 × 60 = 216000"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F149",
+   "s": 0.8,
+   "error": null,
+   "got": "No",
+   "verified_by": "none",
+   "model_answer": "No",
+   "steps": [
+    "Check division by primes up to √60, i.e. primes ≤ 7: 2, 3, 5, 7.",
+    "60 ÷ 2 = 30, so 2 is a factor of 60.",
+    "60 has a factor other than 1 and itself, so it is not prime."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F150",
+   "s": 0.4,
+   "error": null,
+   "got": "45°",
+   "verified_by": "none",
+   "model_answer": "45°",
+   "steps": [
+    "Two angles are complementary if they add up to 90°.",
+    "Complement = 90° − 45° = 45°"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F151",
+   "s": 0.5,
+   "error": null,
+   "got": "163°",
+   "verified_by": "none",
+   "model_answer": "163°",
+   "steps": [
+    "Interior angles on the same side of a transversal add up to 180°.",
+    "Required angle = 180° − 17° = 163°"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F152",
+   "s": 1.0,
+   "error": null,
+   "got": "60 minutes",
+   "verified_by": "none",
+   "model_answer": "60 minutes",
+   "steps": [
+    "They meet again after a time that is a multiple of both numbers. We need the LCM.",
+    "12 = 2 × 2 × 3",
+    "10 = 2 × 5",
+    "LCM = product of each prime factor taken the greatest number of times it occurs.",
+    "LCM = 2 × 2 × 3 × 5 = 60"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F153",
+   "s": 0.6,
+   "error": null,
+   "got": "0",
+   "verified_by": "none",
+   "model_answer": "0",
+   "steps": [
+    "Let the unknown be x.",
+    "Equation: 2x + 3 = 3",
+    "2x = 3 − 3 = 0",
+    "x = 0 ÷ 2 = 0"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F154",
+   "s": 1.5,
+   "error": null,
+   "got": "5",
+   "verified_by": "sympy",
+   "model_answer": "2",
+   "steps": [
+    "Work it out in order (brackets, then × and ÷, then + and −): (+ 1) + (+ 4) = 5",
+    "Answer: 5"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F155",
+   "s": 1.3,
+   "error": null,
+   "got": "5",
+   "verified_by": "sympy",
+   "model_answer": "8",
+   "steps": [
+    "Work it out in order (brackets, then × and ÷, then + and −): (+ 4) + (+ 1) = 5",
+    "Answer: 5"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F156",
+   "s": 0.3,
+   "error": null,
+   "got": "8",
+   "verified_by": "none",
+   "model_answer": "8",
+   "steps": [
+    "Both numbers have the same sign: add their sizes and keep the sign.",
+    "4 + 4 = 8"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F157",
+   "s": 0.4,
+   "error": null,
+   "got": "-4",
+   "verified_by": "none",
+   "model_answer": "-4",
+   "steps": [
+    "Both numbers have the same sign: add their sizes and keep the sign.",
+    "(-2) + (2) = -4"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F158",
+   "s": 0.4,
+   "error": null,
+   "got": "-3",
+   "verified_by": "none",
+   "model_answer": "-3",
+   "steps": [
+    "Both numbers have the same sign: add their sizes and keep the sign.",
+    "(-2) + (1) = -3"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F159",
+   "s": 0.3,
+   "error": null,
+   "got": "2",
+   "verified_by": "sympy",
+   "model_answer": "2",
+   "steps": [
+    "Both numbers have the same sign: add their sizes and keep the sign.",
+    "0 + 2 = 2"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F160",
+   "s": 0.4,
+   "error": null,
+   "got": "-2",
+   "verified_by": "none",
+   "model_answer": "-2",
+   "steps": [
+    "The signs are different: subtract the smaller size from the bigger and take the sign of the number with the bigger size.",
+    "0 + (-2) = -2"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F161",
+   "s": 0.3,
+   "error": null,
+   "got": "2",
+   "verified_by": "none",
+   "model_answer": "2",
+   "steps": [
+    "The mode is the value with the highest frequency.",
+    "Highest frequency = 10, for the value 2."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F162",
+   "s": 1.1,
+   "error": null,
+   "got": "18",
+   "verified_by": "none",
+   "model_answer": "18",
+   "steps": [
+    "Move the m-terms to the left: (1)m − (1)m = 0m",
+    "Move 4 to the right side (change its sign): 0 − (4) = -4",
+    "0m = -4",
+    "Divide both sides by 0: m = -4 ÷ (0) = ERR = 54 ÷ 3 = 18"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F163",
+   "s": 0.3,
+   "error": null,
+   "got": "5",
+   "verified_by": "none",
+   "model_answer": "5",
+   "steps": [
+    "The mode is the value with the highest frequency.",
+    "Highest frequency = 5, for the value 5."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F164",
+   "s": 0.3,
+   "error": null,
+   "got": "6",
+   "verified_by": "none",
+   "model_answer": "6",
+   "steps": [
+    "The mode is the value with the highest frequency.",
+    "Highest frequency = 10, for the value 6."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F165",
+   "s": 0.3,
+   "error": null,
+   "got": "4",
+   "verified_by": "none",
+   "model_answer": "4",
+   "steps": [
+    "The mode is the value with the highest frequency.",
+    "Highest frequency = 10, for the value 4."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F166",
+   "s": 0.3,
+   "error": null,
+   "got": "4",
+   "verified_by": "none",
+   "model_answer": "4",
+   "steps": [
+    "The mode is the value with the highest frequency.",
+    "Highest frequency = 10, for the value 4."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F167",
+   "s": 1.3,
+   "error": null,
+   "got": "10/11",
+   "verified_by": "none",
+   "model_answer": "10/11",
+   "steps": [
+    "LCM of 10 and 11 = 110",
+    "7/10 = (7 × 11)/(10 × 11) = 77/110",
+    "10/11 = (10 × 10)/(11 × 10) = 100/110",
+    "Same denominators, so compare numerators: 100 > 77.",
+    "So 10/11 is greater."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F168",
+   "s": 0.9,
+   "error": null,
+   "got": "m = 0",
+   "verified_by": "none",
+   "model_answer": "m = 0",
+   "steps": [
+    "Move 17 to the right side (change its sign): 17 − (17) = 0",
+    "10m = 0",
+    "Divide both sides by 10: m = 0 ÷ (10) = 0",
+    "Check: LHS = 17 = RHS ✓"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F169",
+   "s": 1.3,
+   "error": null,
+   "got": "m = 1",
+   "verified_by": "none",
+   "model_answer": "m = 1",
+   "steps": [
+    "Move 20 to the right side (change its sign): 0 − (20) = -20",
+    "0m = -20",
+    "Divide both sides by 0: m = -20 ÷ (0) = ERR = 10",
+    "Divide both sides by 20: m = 10 ÷ (20) = 1/20",
+    "Check: LHS = 22"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F170",
+   "s": 0.9,
+   "error": null,
+   "got": "m = 0",
+   "verified_by": "none",
+   "model_answer": "m = 0",
+   "steps": [
+    "Move 9 to the right side (change its sign): 9 − (9) = 0",
+    "-1m = 0",
+    "Divide both sides by -1: m = 0 ÷ (-1) = 0",
+    "Check: LHS = 9 = RHS ✓"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F171",
+   "s": 0.3,
+   "error": null,
+   "got": "2",
+   "verified_by": "none",
+   "model_answer": "2",
+   "steps": [
+    "The mode is the value with the highest frequency.",
+    "Highest frequency = 10, for the value 2."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F172",
+   "s": 1.3,
+   "error": null,
+   "got": "5 13/33",
+   "verified_by": "none",
+   "model_answer": "5 13/33",
+   "steps": [
+    "LCM of the denominators 11 and 3 = 33",
+    "Make equivalent fractions: 9/11 = 27/33 and 15/3 = 165/33",
+    "Add the numerators: 27 + 165 = 192, so we get 192/33",
+    "As a mixed number: 192/33 = 5 13/33"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F173",
+   "s": 1.2,
+   "error": null,
+   "got": "3/11",
+   "verified_by": "none",
+   "model_answer": "3/11",
+   "steps": [
+    "LCM of 11 and 11 = 11",
+    "3/11 = (3 × 1)/(11 × 1) = 3/11",
+    "1/11 = (1 × 1)/(11 × 1) = 1/11",
+    "Same denominators, so compare numerators: 3 > 1.",
+    "So 3/11 is greater."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F174",
+   "s": 0.8,
+   "error": null,
+   "got": "No",
+   "verified_by": "none",
+   "model_answer": "No",
+   "steps": [
+    "A number is divisible by 2 if the sum of its digits is divisible by 2.",
+    "Sum of digits = 2 + 0 + 3 + 2 + 0 + 0 = 7",
+    "7 is not divisible by 2."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F175",
+   "s": 0.3,
+   "error": null,
+   "got": "5",
+   "verified_by": "none",
+   "model_answer": "5",
+   "steps": [
+    "Both numbers have the same sign: add their sizes and keep the sign.",
+    "5 + 0 = 5"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F176",
+   "s": 0.4,
+   "error": null,
+   "got": "0",
+   "verified_by": "none",
+   "model_answer": "0",
+   "steps": [
+    "The signs are different: subtract the smaller size from the bigger and take the sign of the number with the bigger size.",
+    "7 + (-7) = 0"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F177",
+   "s": 0.9,
+   "error": null,
+   "got": "No",
+   "verified_by": "none",
+   "model_answer": "No",
+   "steps": [
+    "A number is divisible by 10 if the difference of the sums of alternate digits is divisible by 10.",
+    "Sum of digits at odd places (from right) = 2; at even places = 11.",
+    "Difference = 2 − 11 = -9",
+    "-9 is not divisible by 10."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F178",
+   "s": 0.9,
+   "error": null,
+   "got": "No",
+   "verified_by": "none",
+   "model_answer": "No",
+   "steps": [
+    "A number is divisible by 10 if the difference of the sums of alternate digits is divisible by 10.",
+    "Sum of digits at odd places (from right) = 1; at even places = 10.",
+    "Difference = 1 − 10 = -9",
+    "-9 is not divisible by 11."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F179",
+   "s": 0.8,
+   "error": null,
+   "got": "No",
+   "verified_by": "none",
+   "model_answer": "No",
+   "steps": [
+    "Check division by primes up to √7, i.e. primes ≤ 10: 2, 3, 5, 7.",
+    "7 ÷ 7 = 1, so 7 is a factor of 7.",
+    "7 has a factor other than 1 and itself, so it is not prime."
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F180",
+   "s": 0.7,
+   "error": null,
+   "got": "18",
+   "verified_by": "none",
+   "model_answer": "18",
+   "steps": [
+    "Subtracting (-10) is the same as adding its opposite 10.",
+    "8 − (-10) = 8 + 10",
+    "Both numbers have the same sign: add their sizes and keep the sign.",
+    "8 + 10 = 18"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F181",
+   "s": 0.9,
+   "error": null,
+   "got": "m = -5",
+   "verified_by": "none",
+   "model_answer": "m = -5",
+   "steps": [
+    "Move 30 to the right side (change its sign): 10 − (30) = -20",
+    "125 = -20",
+    "Divide both sides by 12: m = -20 ÷ (12) = -5/30",
+    "Check: LHS = 25 = RHS ✓"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F182",
+   "s": 0.9,
+   "error": null,
+   "got": "0",
+   "verified_by": "none",
+   "model_answer": "0",
+   "steps": [
+    "Subtracting 105 is the same as adding its opposite (-105).",
+    "105 − 105 = 105 + (-105)",
+    "The signs are different: subtract the smaller size from the bigger and take the sign of the number with the bigger size.",
+    "105 + (-105) = 0"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F183",
+   "s": 0.4,
+   "error": null,
+   "got": "320",
+   "verified_by": "none",
+   "model_answer": "320",
+   "steps": [
+    "So, 80 = 2 × 2 × 80",
+    "= 320"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F184",
+   "s": 0.3,
+   "error": null,
+   "got": "9/10",
+   "verified_by": "none",
+   "model_answer": "9/10",
+   "steps": [
+    "So, 99/105 = 9/10"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F185",
+   "s": 1.6,
+   "error": null,
+   "got": "10",
+   "verified_by": "sympy",
+   "model_answer": "-7",
+   "steps": [
+    "Work it out in order (brackets, then × and ÷, then + and −): (+ 6) + (+ 4) = 10",
+    "Answer: 10"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F186",
+   "s": 0.7,
+   "error": null,
+   "got": "3b + 6",
+   "verified_by": "none",
+   "model_answer": "3b + 6",
+   "steps": [
+    "Multiply 3 with each term inside the bracket.",
+    "3 × 1m = 3m",
+    "3 × (2) = 6",
+    "So, 3(b + 2) = 3b + 6"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F187",
+   "s": 0.9,
+   "error": null,
+   "got": "m = 5",
+   "verified_by": "none",
+   "model_answer": "m = 5",
+   "steps": [
+    "Move 5 to the right side (change its sign): 0 − (5) = -5",
+    "-1m = -5",
+    "Divide both sides by -1: m = -5 ÷ (-1) = 5",
+    "Check: LHS = 0 = RHS ✓"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F188",
+   "s": 0.7,
+   "error": null,
+   "got": "2b + 12",
+   "verified_by": "none",
+   "model_answer": "2b + 12",
+   "steps": [
+    "Multiply 2 with each term inside the bracket.",
+    "2 × 1m = 2m",
+    "2 × (6) = 12",
+    "So, 2(b + 6) = 2b + 12"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F189",
+   "s": 0.7,
+   "error": null,
+   "got": "1y + 10",
+   "verified_by": "none",
+   "model_answer": "1y + 10",
+   "steps": [
+    "Multiply 1 with each term inside the bracket.",
+    "1 × 1y = 1y",
+    "1 × (10) = 10",
+    "So, 1(y + 10) = 1y + 10"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F190",
+   "s": 0.4,
+   "error": null,
+   "got": "2",
+   "verified_by": "none",
+   "model_answer": "2",
+   "steps": [
+    "The signs are different: subtract the smaller size from the bigger and take the sign of the number with the bigger size.",
+    "(-2) + 4 = 2"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F191",
+   "s": 0.5,
+   "error": null,
+   "got": "2",
+   "verified_by": "none",
+   "model_answer": "2",
+   "steps": [
+    "The signs are different: subtract the smaller size from the bigger and take the sign of the number with the bigger size.",
+    "(-2) + 4 = 2"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F192",
+   "s": 0.8,
+   "error": null,
+   "got": "-37",
+   "verified_by": "none",
+   "model_answer": "-37",
+   "steps": [
+    "Subtracting 9 is the same as adding its opposite (-9).",
+    "(-28) − 9 = (-28) + (-9)",
+    "Both numbers have the same sign: add their sizes and keep the sign.",
+    "(-28) + (-9) = -37"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F193",
+   "s": 0.4,
+   "error": null,
+   "got": "3",
+   "verified_by": "none",
+   "model_answer": "3",
+   "steps": [
+    "The signs are different: subtract the smaller size from the bigger and take the sign of the number with the bigger size.",
+    "(-2) + 5 = 3"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F194",
+   "s": 0.5,
+   "error": null,
+   "got": "0",
+   "verified_by": "none",
+   "model_answer": "0",
+   "steps": [
+    "The signs are different: subtract the smaller size from the bigger and take the sign of the number with the bigger size.",
+    "(-2) + 2 = 0"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F195",
+   "s": 0.8,
+   "error": null,
+   "got": "-12",
+   "verified_by": "none",
+   "model_answer": "-12",
+   "steps": [
+    "Subtracting 10 is the same as adding its opposite (-10).",
+    "(-2) − 10 = (-2) + (-10)",
+    "Both numbers have the same sign: add their sizes and keep the sign.",
+    "(-2) + (-10) = -12"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F196",
+   "s": 0.9,
+   "error": null,
+   "got": "m = 6",
+   "verified_by": "none",
+   "model_answer": "m = 6",
+   "steps": [
+    "Move 7 to the right side (change its sign): 1 − (7) = -6",
+    "-1m = -6",
+    "Divide both sides by -1: m = -6 ÷ (-1) = 6",
+    "Check: LHS = 1 = RHS ✓"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F197",
+   "s": 0.7,
+   "error": null,
+   "got": "0",
+   "verified_by": "none",
+   "model_answer": "0",
+   "steps": [
+    "Subtracting 3 is the same as adding its opposite (-3).",
+    "3 − 3 = 3 + (-3)",
+    "The signs are different: subtract the smaller size from the bigger and take the sign of the number with the bigger size.",
+    "3 + (-3) = 0"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F198",
+   "s": 0.9,
+   "error": null,
+   "got": "m = 1",
+   "verified_by": "none",
+   "model_answer": "m = 1",
+   "steps": [
+    "Move 2 to the right side (change its sign): 1 − (2) = -1",
+    "-1m = -1",
+    "Divide both sides by -1: m = -1 ÷ (-1) = 1",
+    "Check: LHS = 1 = RHS ✓"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F199",
+   "s": 0.7,
+   "error": null,
+   "got": "0",
+   "verified_by": "none",
+   "model_answer": "0",
+   "steps": [
+    "Subtracting 3 is the same as adding its opposite (-3).",
+    "3 − 3 = 3 + (-3)",
+    "The signs are different: subtract the smaller size from the bigger and take the sign of the number with the bigger size.",
+    "3 + (-3) = 0"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F200",
+   "s": 0.6,
+   "error": null,
+   "got": "48",
+   "verified_by": "none",
+   "model_answer": "48",
+   "steps": [
+    "1/2 of 32 = 32 × 3/2",
+    "First divide by 2: 32 ÷ 2 = 16",
+    "Then multiply by 3: 16 × 3 = 48"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F201",
+   "s": 0.7,
+   "error": null,
+   "got": "-5",
+   "verified_by": "none",
+   "model_answer": "-5",
+   "steps": [
+    "Subtracting 3 is the same as adding its opposite (-3).",
+    "(-2) − 3 = (-2) + (-3)",
+    "Both numbers have the same sign: add their sizes and keep the sign.",
+    "(-2) + (-3) = -5"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F202",
+   "s": 0.5,
+   "error": null,
+   "got": "5",
+   "verified_by": "none",
+   "model_answer": "5",
+   "steps": [
+    "The signs are different: subtract the smaller size from the bigger and take the sign of the number with the bigger size.",
+    "(-2) + 7 = 5"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F203",
+   "s": 0.7,
+   "error": null,
+   "got": "5y + 45",
+   "verified_by": "none",
+   "model_answer": "5y + 45",
+   "steps": [
+    "Multiply 5 with each term inside the bracket.",
+    "5 × 1y = 5y",
+    "5 × (9) = 45",
+    "So, 5(y + 9) = 5y + 45"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F204",
+   "s": 0.7,
+   "error": null,
+   "got": "-11",
+   "verified_by": "none",
+   "model_answer": "-11",
+   "steps": [
+    "Subtracting 9 is the same as adding its opposite (-9).",
+    "(-2) − 9 = (-2) + (-9)",
+    "Both numbers have the same sign: add their sizes and keep the sign.",
+    "(-2) + (-9) = -11"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F205",
+   "s": 0.5,
+   "error": null,
+   "got": "4",
+   "verified_by": "none",
+   "model_answer": "4",
+   "steps": [
+    "The signs are different: subtract the smaller size from the bigger and take the sign of the number with the bigger size.",
+    "(-2) + 6 = 4"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F206",
+   "s": 0.7,
+   "error": null,
+   "got": "2y + 14",
+   "verified_by": "none",
+   "model_answer": "2y + 14",
+   "steps": [
+    "Multiply 2 with each term inside the bracket.",
+    "2 × 1y = 2y",
+    "2 × (7) = 14",
+    "So, 2(y + 7) = 2y + 14"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F207",
+   "s": 0.7,
+   "error": null,
+   "got": "₹6400",
+   "verified_by": "none",
+   "model_answer": "₹6400",
+   "steps": [
+    "Length of fence = perimeter = 2 × (40 + 40) = 160 m",
+    "Cost = 160 × ₹40 = ₹6400"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F208",
+   "s": 0.5,
+   "error": null,
+   "got": "-256",
+   "verified_by": "none",
+   "model_answer": "-256",
+   "steps": [
+    "Length of fence = perimeter = 2 × (4 + 4) = 16",
+    "Cost = 16 = -256"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F209",
+   "s": 0.8,
+   "error": null,
+   "got": "0.7",
+   "verified_by": "none",
+   "model_answer": "0.7",
+   "steps": [
+    "Make the denominator a power of 10: multiply top and bottom by 2.",
+    "7/10 = (7 × 2)/(10 × 2) = 14/20",
+    "14/20 = 0.7"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F210",
+   "s": 0.5,
+   "error": null,
+   "got": "-8",
+   "verified_by": "none",
+   "model_answer": "-8",
+   "steps": [
+    "Rule for ×: same signs give a positive answer; different signs give a negative answer.",
+    "So the answer is positive.",
+    "(-2) × 4 = -8"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F211",
+   "s": 0.7,
+   "error": null,
+   "got": "8/9",
+   "verified_by": "none",
+   "model_answer": "8/9",
+   "steps": [
+    "Make the denominator a power of 10: multiply top and bottom by 2.",
+    "8/9 = (8 × 2)/(9 × 2) = 16/18",
+    "16/18 = 8/9"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F212",
+   "s": 0.8,
+   "error": null,
+   "got": "1.2",
+   "verified_by": "none",
+   "model_answer": "1.2",
+   "steps": [
+    "Make the denominator a power of 10: multiply top and bottom by 4.",
+    "30/25 = (30 × 4)/(25 × 4) = 120/100",
+    "120/100 = 1.2"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F213",
+   "s": 0.9,
+   "error": null,
+   "got": "n = 0",
+   "verified_by": "none",
+   "model_answer": "n = 0",
+   "steps": [
+    "Move 13 to the right side (change its sign): 13 − (13) = 0",
+    "8n = 0",
+    "Divide both sides by 8: n = 0 ÷ (8) = 0",
+    "Check: LHS = 13 = RHS ✓"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F214",
+   "s": 0.4,
+   "error": null,
+   "got": "5",
+   "verified_by": "none",
+   "model_answer": "5",
+   "steps": [
+    "The signs are different: subtract the smaller size from the bigger and take the sign of the number with the bigger size.",
+    "13 + (-8) = 5"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F215",
+   "s": 0.5,
+   "error": null,
+   "got": "-12",
+   "verified_by": "none",
+   "model_answer": "-12",
+   "steps": [
+    "The signs are different: subtract the smaller size from the bigger and take the sign of the number with the bigger size.",
+    "1 + (-13) = -12"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F216",
+   "s": 0.3,
+   "error": null,
+   "got": "14",
+   "verified_by": "none",
+   "model_answer": "14",
+   "steps": [
+    "Both numbers have the same sign: add their sizes and keep the sign.",
+    "1 + 13 = 14"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F217",
+   "s": 1.0,
+   "error": null,
+   "got": "y = -13",
+   "verified_by": "none",
+   "model_answer": "y = -13",
+   "steps": [
+    "Move 13 to the right side (change its sign): 0 − (13) = -13",
+    "8y = -13",
+    "Divide both sides by 8: y = -13 ÷ (8) = -13/8",
+    "Check: LHS = -91 = RHS ✓"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F218",
+   "s": 0.7,
+   "error": null,
+   "got": "-10",
+   "verified_by": "none",
+   "model_answer": "-10",
+   "steps": [
+    "Subtracting 8 is the same as adding its opposite (-8).",
+    "(-2) − 8 = (-2) + (-8)",
+    "Both numbers have the same sign: add their sizes and keep the sign.",
+    "(-2) + (-8) = -10"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F219",
+   "s": 0.5,
+   "error": null,
+   "got": "1",
+   "verified_by": "none",
+   "model_answer": "1",
+   "steps": [
+    "Rule for ×: same signs give a positive answer; different signs give a negative answer.",
+    "So the answer is positive.",
+    "13 ÷ 13 = 1"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F220",
+   "s": 1.0,
+   "error": null,
+   "got": "n = -22",
+   "verified_by": "none",
+   "model_answer": "n = -22",
+   "steps": [
+    "Move 22 to the right side (change its sign): 0 − (22) = -22",
+    "13n = -22",
+    "Divide both sides by 13: n = -22 ÷ (13) = -22/13",
+    "Check: LHS = 10"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F221",
+   "s": 0.6,
+   "error": null,
+   "got": "112",
+   "verified_by": "none",
+   "model_answer": "112",
+   "steps": [
+    "40% means 40/100.",
+    "40/100 × 280 = 11200/100 = 112"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F222",
+   "s": 0.5,
+   "error": null,
+   "got": "11",
+   "verified_by": "none",
+   "model_answer": "11",
+   "steps": [
+    "Up is positive, down is negative. Add all the moves to the start.",
+    "3 + 4 + (-2) + 5 + 1 = 11"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F223",
+   "s": 0.5,
+   "error": null,
+   "got": "2",
+   "verified_by": "none",
+   "model_answer": "2",
+   "steps": [
+    "1/3 of 6 = 6 × 1/3",
+    "First divide by 3: 6 ÷ 3 = 2",
+    "Then multiply by 1: 2 × 1 = 2"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F224",
+   "s": 0.8,
+   "error": null,
+   "got": "m = 4",
+   "verified_by": "none",
+   "model_answer": "m = 4",
+   "steps": [
+    "Move 5 to the right side (change its sign): 1 − (5) = -4",
+    "-1m = -4",
+    "Divide both sides by -1: m = -4 ÷ (-1) = 4",
+    "Check: LHS = 1 = RHS ✓"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  },
+  {
+   "id": "F225",
+   "s": 0.8,
+   "error": null,
+   "got": "8",
+   "verified_by": "none",
+   "model_answer": "8",
+   "steps": [
+    "We need the greatest number that divides both exactly, i.e. the HCF.",
+    "40 = 2 × 2 × 2 × 5",
+    "4 = 2 × 2",
+    "HCF = product of the common prime factors (smallest power of each).",
+    "HCF = 2 × 2 × 2 = 8"
+   ],
+   "student_correct": null,
+   "first_wrong_step": null
+  }
+ ]
+}

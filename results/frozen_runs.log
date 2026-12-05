@@ -1,0 +1,1 @@
+2026-11-23T15:00:20 release=v0.1 engine=scratch {"n": 225, "recognised": 52, "shown_correct": 39, "not_checked": 173, "model_alone": 24, "shown_with_steps": 225, "errors": 0, "avg_s": 1.3}

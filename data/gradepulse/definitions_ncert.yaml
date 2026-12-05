@@ -1,0 +1,118 @@
+# Reference definitions for the GanitGuru Lens definition rubric.
+# `reference` is a short standard definition consistent with NCERT usage (written for this study, not quoted from
+# the textbook). `features` are the ideas a complete definition needs; each feature is a list of regex alternatives
+# matched case-insensitively against the student's text. `wrong` patterns mark a factually wrong statement.
+#
+# Score: 2 = every feature present and nothing wrong; 1 = at least half the features present, or all present
+# alongside a wrong statement; 0 = fewer than half present (or a wrong statement with fewer than all features).
+
+natural:
+  match: ['natural\s*numbers?']
+  reference: "Natural numbers are the counting numbers 1, 2, 3, 4, ... (0 is not a natural number)."
+  features:
+    counting: ['counting']
+    starts_at_1: ['\b1\s*,\s*2\s*,\s*3', 'start\w*\s+(from|with|at)\s+(1|one)\b']
+  wrong: ['\b0\s*,\s*1\s*,\s*2', 'start\w*\s+(from|with|at)\s+(0|zero)\b']
+
+whole:
+  match: ['whole\s*numbers?']
+  reference: "Whole numbers are the natural numbers together with 0: 0, 1, 2, 3, ..."
+  features:
+    naturals: ['natural']
+    zero: ['\b0\b', 'zero']
+  wrong: ['negative']
+
+integer:
+  match: ['integers?']
+  reference: "Integers are the whole numbers together with the negatives of the natural numbers: ..., -2, -1, 0, 1, 2, ..."
+  features:
+    whole_or_zero: ['whole', '\b0\b', 'zero']
+    negatives: ['negative', '-\s*\d', '−\s*\d']
+    positives: ['positive', 'natural', '\b1\s*,\s*2']
+  wrong: ['fraction', 'decimal']
+
+rational:
+  match: ['\brational\s*numbers?', '\brational\b']
+  reference: "A rational number can be written as p/q where p and q are integers and q ≠ 0."
+  features:
+    p_over_q: ['p\s*/\s*q', 'p\s+(by|upon|over)\s+q', 'form\s+(of\s+)?p', 'fraction']
+    integers: ['integer']
+    q_nonzero: ['q\s*(≠|!=|=/=|is\s+not\s+(equal\s+to\s+)?)\s*(0|zero)', 'q\s*≠', 'not\s+zero', 'non[- ]?zero']
+  wrong: []
+
+irrational:
+  match: ['irrational']
+  reference: "An irrational number cannot be written as p/q (p, q integers, q ≠ 0); its decimal is non-terminating and non-repeating."
+  features:
+    not_rational: ['not\s+(a\s+)?rational', 'cannot\s+be\s+written', 'can\s*not\s+be\s+(expressed|written)', 'not\s+in\s+the\s+form']
+    decimal: ['non[- ]?terminating', 'non[- ]?repeating', 'non[- ]?recurring', '√|sqrt|π|pi']
+  wrong: []
+
+real:
+  match: ['real\s*numbers?']
+  reference: "Real numbers are all the rational and irrational numbers together."
+  features:
+    rational: ['(?<!ir)rational']
+    irrational: ['irrational']
+  wrong: []
+
+even:
+  match: ['even\s*numbers?']
+  reference: "An even number is a whole number divisible by 2 (a multiple of 2)."
+  features:
+    divisible_2: ['divisible\s+by\s+(2|two)', 'multiple\s+of\s+(2|two)', 'divided\s+by\s+(2|two)']
+  wrong: ['not\s+divisible\s+by\s+(2|two)']
+
+odd:
+  match: ['odd\s*numbers?']
+  reference: "An odd number is a whole number not divisible by 2 (it leaves remainder 1 when divided by 2)."
+  features:
+    not_divisible_2: ['not\s+divisible\s+by\s+(2|two)', 'remainder\s+(1|one)', 'not\s+(a\s+)?multiple\s+of\s+(2|two)', 'cannot\s+be\s+divided\s+by\s+(2|two)']
+  wrong: []
+
+perfect:
+  match: ['perfect\s*numbers?']
+  reference: "A perfect number equals the sum of its factors other than itself (e.g. 6 = 1 + 2 + 3)."
+  features:
+    sum_of_factors: ['sum\s+of\s+(all\s+)?(its\s+)?factors', 'factors?.*(add|sum)', '1\s*\+\s*2\s*\+\s*3']
+    except_itself: ['except', 'other\s+than', 'excluding', 'proper', 'twice', 'double', '2\s*[×x*]', '1\s*\+\s*2\s*\+\s*3\s*=\s*6']
+  wrong: []
+
+prime:
+  match: ['\bprime\s*numbers?', '\bprime\b']
+  reference: "A prime number has exactly two factors: 1 and itself."
+  features:
+    exactly_two: ['(exactly|only)\s+(two|2)\s+factors', '(two|2)\s+factors', 'only\s+(by\s+)?1\s+and\s+(itself|the\s+number)', 'divisible\s+(only\s+)?by\s+(1|one)\s+and\s+(by\s+)?it\s*self']
+    one_and_itself: ['(1|one)\s+and\s+(by\s+)?(it\s*self|the\s+number)', 'it\s*self\s+and\s+(1|one)']
+  wrong: ['\b1\s+is\s+(a\s+)?prime']
+
+composite:
+  match: ['composite']
+  reference: "A composite number has more than two factors."
+  features:
+    more_than_two: ['more\s+than\s+(two|2)\s+factors', '(three|3)\s+or\s+more\s+factors', 'more\s+than\s+(two|2)']
+  wrong: ['(two|2)\s+or\s+more\s+factors']
+
+co-prime:
+  match: ['co\s*-?\s*prime']
+  reference: "Two numbers are co-prime if their only common factor is 1 (their HCF is 1)."
+  features:
+    pair: ['two\s+numbers', 'pair', 'numbers\s+whose', 'numbers\s+which']
+    common_factor_1: ['(only\s+)?common\s+factor\s+(is\s+)?(only\s+)?(1|one)', 'hcf\s+(is\s+)?(only\s+)?(1|one)', 'hcf.*\b1\b', 'gcd\s+(is\s+)?1']
+  wrong: []
+
+term:
+  match: ['\bterms?\b']
+  reference: "A term is a part of an expression separated by + or − signs; it is a number, a variable, or a product of them."
+  features:
+    part_of_expression: ['part', 'expression']
+    separated_by_signs: ['\+|plus|minus|−|-\s|sign', 'separat']
+  wrong: []
+
+expression:
+  match: ['expressions?']
+  reference: "An arithmetic/algebraic expression is a combination of numbers (and variables) joined by operations such as +, −, ×, ÷."
+  features:
+    numbers: ['number', 'variable', 'constant', '\d']
+    operations: ['operation', 'operator', '\+|−|×|÷|plus|minus|multipl|divi|add|subtract']
+  wrong: []

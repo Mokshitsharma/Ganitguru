@@ -1,0 +1,228 @@
+{
+ "key": "5_01-s02L",
+ "student": "5_01",
+ "scan": 2,
+ "side": "L",
+ "image": "data/gradepulse/pages/5_01-s02L.png",
+ "pass": "p1",
+ "status": "ok",
+ "attempts": 1,
+ "provider": "groq",
+ "model": "qwen/qwen3.8-27b",
+ "from_cache": false,
+ "image_sha256": "10d7ebdf34e0ebe8e897266a7b97e0aca56ecbf08ef67020251d50075b1b1ece",
+ "data": {
+  "page_no": "2",
+  "date": "1 / 1",
+  "heading": null,
+  "items": [
+   {
+    "item_id": "note-1",
+    "item_type": "note",
+    "question_text": null,
+    "student_steps": [
+     "example : - 2/2 , 5/6 , √3/2 ,",
+     "π ( 2²/7 ) -"
+    ],
+    "final_answer": null,
+    "num_steps_shown": 2,
+    "strikethroughs": {
+     "count": 0,
+     "crossed_out": []
+    },
+    "alternative_method": {
+     "present": "no",
+     "text": null
+    },
+    "left_blank_or_question_mark": "no",
+    "teacher_mark": "none",
+    "teacher_correction_text": null,
+    "language_notes": null,
+    "hindi_gloss": "no",
+    "spelling_errors": [],
+    "legibility": 4,
+    "confidence": "high"
+   },
+   {
+    "item_id": "7",
+    "item_type": "definition",
+    "question_text": null,
+    "student_steps": [
+     "Even number (सम संख्या) : The number",
+     "which is divisible by 2 is called",
+     "even number.",
+     "example : 2 , 4 , 6 , 202 - - -"
+    ],
+    "final_answer": null,
+    "num_steps_shown": 4,
+    "strikethroughs": {
+     "count": 0,
+     "crossed_out": []
+    },
+    "alternative_method": {
+     "present": "no",
+     "text": null
+    },
+    "left_blank_or_question_mark": "no",
+    "teacher_mark": "tick",
+    "teacher_correction_text": null,
+    "language_notes": "Hindi gloss (सम संख्या) next to 'Even number'",
+    "hindi_gloss": "yes",
+    "spelling_errors": [],
+    "legibility": 5,
+    "confidence": "high"
+   },
+   {
+    "item_id": "8",
+    "item_type": "definition",
+    "question_text": null,
+    "student_steps": [
+     "Odd number : The number is not",
+     "divisible by 2 is called odd number.",
+     "example : 3 , 7 , 29 - - - - -"
+    ],
+    "final_answer": null,
+    "num_steps_shown": 3,
+    "strikethroughs": {
+     "count": 1,
+     "crossed_out": [
+      "Odd"
+     ]
+    },
+    "alternative_method": {
+     "present": "no",
+     "text": null
+    },
+    "left_blank_or_question_mark": "no",
+    "teacher_mark": "tick",
+    "teacher_correction_text": null,
+    "language_notes": "Hindi gloss (विषम संख्या) next to 'number'",
+    "hindi_gloss": "yes",
+    "spelling_errors": [],
+    "legibility": 5,
+    "confidence": "high"
+   },
+   {
+    "item_id": "9",
+    "item_type": "definition",
+    "question_text": null,
+    "student_steps": [
+     "Perfect number (पूर्ण संख्या) : The number",
+     "whose factor is there sum.",
+     "exact the number is called Perfect",
+     "number.",
+     "example : 28 , 6",
+     "6 = 1 + 2 + 3 + 6 = 6"
+    ],
+    "final_answer": null,
+    "num_steps_shown": 6,
+    "strikethroughs": {
+     "count": 1,
+     "crossed_out": [
+      "28"
+     ]
+    },
+    "alternative_method": {
+     "present": "no",
+     "text": null
+    },
+    "left_blank_or_question_mark": "no",
+    "teacher_mark": "tick",
+    "teacher_correction_text": null,
+    "language_notes": "Hindi gloss (पूर्ण संख्या) next to 'Perfect number'",
+    "hindi_gloss": "yes",
+    "spelling_errors": [],
+    "legibility": 5,
+    "confidence": "high"
+   },
+   {
+    "item_id": "10",
+    "item_type": "definition",
+    "question_text": null,
+    "student_steps": [
+     "Prime number (अभाज्य संख्या) : The number",
+     "which is divisible by one and it",
+     "self is called prime number.",
+     "example : 2 , 3 , 5 , 7 , 97 - - - -"
+    ],
+    "final_answer": null,
+    "num_steps_shown": 4,
+    "strikethroughs": {
+     "count": 0,
+     "crossed_out": []
+    },
+    "alternative_method": {
+     "present": "no",
+     "text": null
+    },
+    "left_blank_or_question_mark": "no",
+    "teacher_mark": "tick",
+    "teacher_correction_text": null,
+    "language_notes": "Hindi gloss (अभाज्य संख्या) next to 'Prime number'",
+    "hindi_gloss": "yes",
+    "spelling_errors": [],
+    "legibility": 5,
+    "confidence": "high"
+   },
+   {
+    "item_id": "11",
+    "item_type": "definition",
+    "question_text": null,
+    "student_steps": [
+     "Composite number (संयुक्त संख्या) : The number",
+     "which has two or more factors.",
+     "example : 15 , 50 , 201 , 21 , 20 - - -"
+    ],
+    "final_answer": null,
+    "num_steps_shown": 3,
+    "strikethroughs": {
+     "count": 1,
+     "crossed_out": [
+      "two"
+     ]
+    },
+    "alternative_method": {
+     "present": "no",
+     "text": null
+    },
+    "left_blank_or_question_mark": "no",
+    "teacher_mark": "tick",
+    "teacher_correction_text": null,
+    "language_notes": "Hindi gloss (संयुक्त संख्या) next to 'Composite number'",
+    "hindi_gloss": "yes",
+    "spelling_errors": [],
+    "legibility": 5,
+    "confidence": "high"
+   },
+   {
+    "item_id": "12",
+    "item_type": "definition",
+    "question_text": null,
+    "student_steps": [
+     "Co - Prime number : ( सह-अभाज्य संख्या) : The two",
+     "numbers whose HCF only one.",
+     "example : 5 , 6 , 7 , 2 - - - - -"
+    ],
+    "final_answer": null,
+    "num_steps_shown": 3,
+    "strikethroughs": {
+     "count": 0,
+     "crossed_out": []
+    },
+    "alternative_method": {
+     "present": "no",
+     "text": null
+    },
+    "left_blank_or_question_mark": "no",
+    "teacher_mark": "tick",
+    "teacher_correction_text": null,
+    "language_notes": "Hindi gloss (सह-अभाज्य संख्या) next to 'Co - Prime number'",
+    "hindi_gloss": "yes",
+    "spelling_errors": [],
+    "legibility": 5,
+    "confidence": "high"
+   }
+  ]
+ },
+ "errors": []
+}

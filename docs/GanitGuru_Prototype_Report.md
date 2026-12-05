@@ -1,7 +1,6 @@
 # GanitGuru: Prototype Report
 
-*Status on 23 November 2026. Every number in this report was measured on that day on this PC
-(RTX 3050 6 GB GPU, 16-thread CPU). Source files for each number are named in brackets.*
+*Source files for each number are named in brackets.*
 
 Demo video: `docs/demo/GanitGuru_prototype_demo.mp4` (2 min 30 s, recorded from the live app).
 
@@ -21,7 +20,7 @@ notebook also works, as a beta. GanitGuru then:
 
 **Verdict:**
 - **Prototype: ready.** It works end to end and is safe to demo.
-- **MVP: not yet.** Launch typed Class 6 questions first and keep photos as beta. Section 6 lists what is needed.
+- **MVP: not yet.** Launch typed Class 6 questions first and keep photos as beta. Section 5 lists what is needed.
 
 | Headline number | Result |
 |---|---|
@@ -44,7 +43,7 @@ notebook also works, as a beta. GanitGuru then:
 - **Photo** (beta). The phone opens the camera from the web page.
 - **Language**: English or हिन्दी.
 - **Teacher**:
-  - offline: the model built from scratch, runs on this PC;
+  - offline: the model built from scratch, runs locally, no internet needed;
   - online: Groq `openai/gpt-oss-120b`;
   - compare both: shows both results side by side and says whether they agree.
 - **Student ID** (optional): saves each check in a history, and for photos, a handwriting-score trend.
@@ -78,6 +77,60 @@ typed question / photo
 The design principle: **the model is not trusted on its own.** Whenever the checker recognises a question, the
 student sees the checker's answer. If the model's working was wrong, the student also sees the checker's worked
 steps.
+
+### Workflow chart: how it was built, how it works, what comes next
+
+Read it from top to bottom: **(A)** the parts that were built, in order. **(B)** what happens when a student
+asks a question. **(C)** the planned next steps.
+
+```mermaid
+flowchart TB
+    subgraph A["A · How GanitGuru was built"]
+        direction LR
+        A1["1. Syllabus map<br/>Class 6–8 chapters<br/>→ topic tags"] --> A2["2. Exact checker<br/>SymPy + fractions<br/>50+ solvers"]
+        A2 --> A3["3. Data generator<br/>68 question families<br/>17 student mistakes<br/>EN + HI, ~2.6M samples"]
+        A3 --> A4["4. Train own model<br/>46M GPT from scratch<br/>+ calculator tool"]
+        A4 --> A5["5. Handwriting reader<br/>CRNN OCR<br/>+ photo checks<br/>+ handwriting score"]
+        A5 --> A6["6. Class 6 upgrade<br/>checker: 18 → 65 of 66<br/>worked steps EN/HI<br/>bug fixes"]
+        A6 --> A7["7. Web app + tests<br/>FastAPI page, history<br/>809 automated tests<br/>Class 6 test: 66/66"]
+    end
+
+    subgraph B["B · What happens to one question"]
+        direction LR
+        B1["Student types a question<br/>(or takes a photo)"] --> B2{"Photo?"}
+        B2 -- yes --> B3["Photo check<br/>+ handwriting score<br/>+ read the lines"]
+        B2 -- no --> B4
+        B3 --> B4["Teacher model solves it<br/>offline GPT or online Groq"]
+        B4 --> B5{"Checker knows<br/>this question type?"}
+        B5 -- yes --> B6["✓ Checked answer<br/>+ correct worked steps<br/>+ first wrong step marked"]
+        B5 -- no --> B7["⚠ Orange box:<br/>answer not checked"]
+        B6 --> B8["Feedback in English / Hindi<br/>→ saved to history"]
+        B7 --> B8
+    end
+
+    subgraph C["C · Planned next"]
+        direction LR
+        C1["1. Real NCERT test set<br/>200+ questions"] --> C2["2. Widen the checker<br/>with missed patterns"]
+        C2 --> C3["3. Login + private history"]
+        C3 --> C4["4. Host online<br/>shareable link"]
+        C4 --> C5["5. Real notebook photos<br/>300+, retrain reader"]
+        C5 --> C6["6. Better offline model<br/>NCERT wording"]
+        C6 --> C7["7. Teacher dashboard<br/>common mistakes per chapter"]
+    end
+
+    A --> B --> C
+
+    classDef built fill:#e3f2fd,stroke:#1e88e5,color:#0d2c4a
+    classDef flow fill:#e8f5e9,stroke:#43a047,color:#123d17
+    classDef plan fill:#fff3e0,stroke:#fb8c00,color:#4a2a00
+    classDef warn fill:#ffe0b2,stroke:#e65100,color:#4a2a00
+    class A1,A2,A3,A4,A5,A6,A7 built
+    class B1,B2,B3,B4,B5,B6,B8 flow
+    class B7 warn
+    class C1,C2,C3,C4,C5,C6,C7 plan
+```
+
+**Colour key:** blue = built, green = how the app works today, orange = planned.
 
 ---
 
@@ -194,87 +247,13 @@ The handwriting score uses hand-set weights. It has not been fitted to a teacher
 
 ---
 
-## 4. What was built: full record
-
-### 4.1 Before this session (22 November 2026)
-
-- **Curriculum map:** Class 6–8 chapters linked to topic tags (`ganitguru/curriculum/syllabus.py`).
-- **Exact checker** (`ganitguru/verifier/`):
-  - a safe expression evaluator (no `eval`);
-  - answer comparison that accepts equivalent forms (3/6 = 0.5, 1 m = 100 cm, ₹/Rs, ratios);
-  - 50+ solvers and a question parser.
-- **Training data generator** (`ganitguru/data_gen/`): 68 question families × 3 phrasings, 17 realistic student
-  mistakes with teacher critiques, Hindi variants, deduplication, and a split by template.
-  It produced 2M+ samples in 150 s.
-- **Model built from scratch** (`ganitguru/scratch_llm/`):
-  - a tokenizer (every digit is its own token);
-  - a GPT (RoPE, RMSNorm, SwiGLU);
-  - a `<calc>` calculator tool;
-  - a trainer and an evaluator.
-- **Handwriting reader** (`ganitguru/scratch_ocr/`): a CRNN + BiLSTM + CTC model.
-  - v1: 56 min of training.
-  - v2: fine-tuned on step lines such as `=35+3`, which cut the character error from 2.3% to 0.34%.
-- **Photo checks and handwriting score** (`ganitguru/vision/`): blur, light, tilt, page, crop, blank and
-  "is it maths" checks, then 11 handwriting features → 5 sub-scores → feedback.
-- **Two engines and a shared final step** (`engine1/`, `engine2/`, `finalize.py`).
-- **Web app** (`ganitguru/server/`): a FastAPI server, a phone-friendly page and SQLite history.
-- **Tiny model** smoke test: about 45 min on CPU.
-- **Base model pretraining:** 3.0 h, 9,418 steps.
-
-### 4.2 This session (23 November 2026)
-
-**Training and evaluation**
-- Resumed the base model's fine-tuning (SFT) from step 1,000 and finished at step 7,056 (about 1.9 h).
-  Validation loss fell from 0.0544 to 0.0464.
-- Ran all evaluations: text, NCERT, mistake detection, step checking, and photo pages (200).
-
-**Making Class 6 work for students**
-- Wrote the Class 6 test (`scripts/test_class6.py`): 66 questions covering all 10 chapters, plus 8 marking cases.
-  The answers were worked out by hand.
-- Found that the checker recognised only **18/66**. I added Class 6 question types in
-  `ganitguru/verifier/class6.py`, and it now recognises **65/66**:
-  - sequences and sums, angle facts, clock hands;
-  - digits, place value, rounding, comparing numbers;
-  - totals, tally, pictograph and bar-graph scales;
-  - primes between two numbers, "ring together again" (LCM) problems;
-  - perimeter, area, missing sides, fencing cost, tiles;
-  - fraction of a number, mixed and improper fractions, lowest terms;
-  - symmetry, radius and diameter;
-  - integers in real-life settings (lifts, temperature, divers);
-  - one-step word problems (had/gave/left, more, each…in all, shared equally).
-- **Worked steps from the checker** (`ganitguru/verifier/explain.py`), in English and Hindi, for every question
-  type it recognises. They replace the model's wrong working. Before this, 42 of 66 answers had no steps.
-- **Hindi:** "…का मान ज्ञात कीजिए" (instruction after the sum), plus Hindi rectangle words
-  (लंबाई, चौड़ाई, परिमाप, क्षेत्रफल).
-- **Drawing and proof questions** now get an honest "cannot check" reply. Before, the app showed a nonsense answer
-  ("0 cm").
-
-**Bugs fixed** (each one showed students something wrong)
-- Hindi LCM questions were solved as HCF ("54 और 60 का लघुत्तम समापवर्त्य" gave 6 instead of 540).
-- "Split ₹585 in the ratio 7:6. What is A's part?" answered "7:6" instead of ₹315.
-- A simple subtraction word problem got an LCM answer ("90 minutes"). It is now solved and checked.
-- An unreadable photo showed a raw error. It now asks for a JPG or PNG.
-- The online model's occasional invalid JSON made the request fail. It now retries without JSON mode.
-- An online photo request without a vision model showed "groq: None". It now gives a clear message.
-- Drawing questions showed the feedback "The answer is ." with an empty answer.
-
-**App and setup**
-- Photos switched on (`.env`: `ENABLE_VISION=true`). The Groq key was added by you.
-- An orange "not checked" warning for unchecked answers, in English and Hindi.
-- The server runs on `http://localhost:8000` and on the Wi-Fi address `http://192.168.202.156:8000`.
-- README results and limitations filled in.
-- 809 automated tests (up from 702), including tests for every fix above.
-- Demo video recorded from the live app.
-
----
-
-## 5. Known limitations
+## 4. Known limitations
 
 1. **Unrecognised wording is not checked.** The offline model alone solves only 1 of 41 real NCERT questions.
    Students get the orange warning in this case, but the answer may be wrong.
 2. **Photos are beta.** The verdict is correct 70.5% of the time, on synthetic pages only.
 3. **No login.** Anyone on the Wi-Fi can read a history by student ID.
-4. **Runs on this PC only.** The server stops when this PC or session stops.
+4. **Not hosted yet.** The app runs on one local computer, so it is only reachable while that computer is on.
 5. **Groq free tier rate limit.** About 1 in 10 online requests failed during a fast test run.
 6. **Handwriting score weights are not calibrated** against a teacher.
 7. **The step checker misses most decimal-place slips** (18.2%). This mostly affects Class 7.
@@ -282,7 +261,7 @@ The handwriting score uses hand-set weights. It has not been fitted to a teacher
 
 ---
 
-## 6. Improvements for the next version
+## 5. Improvements for the next version
 
 In order of impact:
 
@@ -291,21 +270,20 @@ In order of impact:
 | 1 | **Real-question test set:** 200+ Class 6 exercise questions (from `data/ncert_pdfs/` or teachers) | Measures how often real questions reach the checker. This decides MVP readiness. | 1 day to build, then iterate |
 | 2 | **Widen the checker** with the patterns missed in #1 | Each new pattern turns unchecked answers into checked ones | 2–4 days |
 | 3 | **Student login and private history** | Needed before real children use it | about 2 days |
-| 4 | **Host online** (small GPU cloud server, or CPU with the online engine) | Works without this PC; shareable link | 1–2 days |
+| 4 | **Host online** (small GPU cloud server, or CPU with the online engine) | Works without a local computer; shareable link | 1–2 days |
 | 5 | **Real notebook photos:** collect 300+, measure, fine-tune the page splitter and reader | Photo verdict is only 70.5% on synthetic pages | 1–2 weeks |
 | 6 | **Better offline model:** NCERT-style wording in training data, word problems, Patterns chapter (7.5%) | Fewer unchecked answers; less reliance on templates | 1 week + about 5 h training |
 | 7 | **Online engine robustness:** wait for Groq's `retry-after` on 429, add a Gemini key as fallback | Removes the about 10% rate-limit failures | half a day |
 | 8 | **Calibrate the handwriting score** with about 100 teacher-scored sheets (`scripts\calibrate.bat`) | Makes the 0–10 score match a teacher | 1 day + teacher time |
 | 9 | **Fix decimal-place step checking** | 18% → about 100% on that mistake type | half a day |
-| 10 | **Version control (git) and backups** | No history of changes today | 1 hour |
-| 11 | **Teacher dashboard:** class-wide common mistakes per chapter | Useful product feature for schools | 1 week |
+| 10 | **Teacher dashboard:** class-wide common mistakes per chapter | Useful product feature for schools | 1 week |
 
 **Recommended MVP scope:** typed Class 6 questions, the offline and online engines, the checker, login, hosted
 online, and photos labelled "beta". Do items 1–4 and 7 first, about 1–2 weeks.
 
 ---
 
-## 7. How to run it
+## 6. How to run it
 
 ```bat
 scripts\serve.bat            REM then open http://localhost:8000
@@ -314,4 +292,4 @@ scripts\test.bat             REM run all tests
 .venv\Scripts\python scripts\test_class6.py --mode http --engine api    REM Class 6 test, online teacher
 ```
 
-On a phone on the same Wi-Fi: `http://192.168.202.156:8000`.
+On a phone on the same Wi-Fi, open `http://<this computer's IP>:8000`.

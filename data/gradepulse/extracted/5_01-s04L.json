@@ -1,0 +1,13 @@
+{
+ "key": "5_01-s04L",
+ "student": "5_01",
+ "scan": 4,
+ "side": "L",
+ "image": "data/gradepulse/pages/5_01-s04L.png",
+ "pass": "p1",
+ "status": "failed",
+ "data": null,
+ "errors": [
+  "AllProvidersFailed: groq/qwen/qwen3.8-27b try 1: rate_limit: Error code: 429 - {'error': {'message': \"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m83rsadxe | groq/qwen/qwen3.8-27b try 2: rate_limit: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m83rsadx | groq: retry-after above 20 s, moving on"
+ ]
+}

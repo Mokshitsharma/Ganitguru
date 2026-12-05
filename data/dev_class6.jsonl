@@ -1,0 +1,120 @@
+{"id": "DA001", "set": "dev-a", "ch": "1 Patterns", "q": "What is the next number in the sequence 2, 4, 6, 8, ...?", "a": "10", "kind": "num"}
+{"id": "DA002", "set": "dev-a", "ch": "1 Patterns", "q": "Find the next term: 1, 4, 9, 16, 25, ?", "a": "36", "kind": "num"}
+{"id": "DA003", "set": "dev-a", "ch": "1 Patterns", "q": "What is the sum of the first 10 odd numbers?", "a": "100", "kind": "num"}
+{"id": "DA004", "set": "dev-a", "ch": "1 Patterns", "q": "Find the next number: 1, 3, 6, 10, 15, ?", "a": "21", "kind": "num"}
+{"id": "DA005", "set": "dev-a", "ch": "1 Patterns", "q": "What is the 10th term of the sequence 3, 7, 11, 15, ...?", "a": "39", "kind": "num"}
+{"id": "DA006", "set": "dev-a", "ch": "1 Patterns", "q": "Find the next number: 1, 2, 4, 8, 16, ?", "a": "32", "kind": "num"}
+{"id": "DA007", "set": "dev-a", "ch": "1 Patterns", "q": "Find the sum 1 + 2 + 3 + ... + 20.", "a": "210", "kind": "num"}
+{"id": "DA008", "set": "dev-a", "ch": "2 Angles", "q": "What is the measure of a right angle in degrees?", "a": "90", "kind": "num"}
+{"id": "DA009", "set": "dev-a", "ch": "2 Angles", "q": "How many degrees are there in a straight angle?", "a": "180", "kind": "num"}
+{"id": "DA010", "set": "dev-a", "ch": "2 Angles", "q": "Two angles together make a right angle. One angle is 35°. Find the other angle.", "a": "55", "kind": "num"}
+{"id": "DA011", "set": "dev-a", "ch": "2 Angles", "q": "Two angles together make a straight angle. One angle is 110°. Find the other angle.", "a": "70", "kind": "num"}
+{"id": "DA012", "set": "dev-a", "ch": "2 Angles", "q": "What is the angle between the hands of a clock at 3 o'clock?", "a": "90", "kind": "num"}
+{"id": "DA013", "set": "dev-a", "ch": "2 Angles", "q": "Through how many degrees does the minute hand of a clock turn in 20 minutes?", "a": "120", "kind": "num"}
+{"id": "DA014", "set": "dev-a", "ch": "2 Angles", "q": "Is an angle of 120° acute, right or obtuse?", "a": "obtuse", "kind": "text"}
+{"id": "DA015", "set": "dev-a", "ch": "3 Number Play", "q": "Write the largest 5-digit number using the digits 3, 8, 1, 5, 9 once each.", "a": "98531", "kind": "num"}
+{"id": "DA016", "set": "dev-a", "ch": "3 Number Play", "q": "What is the smallest 4-digit number?", "a": "1000", "kind": "num"}
+{"id": "DA017", "set": "dev-a", "ch": "3 Number Play", "q": "What is the sum of the digits of 4567?", "a": "22", "kind": "num"}
+{"id": "DA018", "set": "dev-a", "ch": "3 Number Play", "q": "What is the place value of 7 in 47325?", "a": "7000", "kind": "num"}
+{"id": "DA019", "set": "dev-a", "ch": "3 Number Play", "q": "Round 4682 to the nearest hundred.", "a": "4700", "kind": "num"}
+{"id": "DA020", "set": "dev-a", "ch": "3 Number Play", "q": "How many 3-digit numbers are there?", "a": "900", "kind": "num"}
+{"id": "DA021", "set": "dev-a", "ch": "3 Number Play", "q": "Which is greater: 45678 or 45768?", "a": "45768", "kind": "num"}
+{"id": "DA022", "set": "dev-a", "ch": "4 Data", "q": "The marks of 5 students are 6, 8, 5, 9 and 7. What is the total of their marks?", "a": "35", "kind": "num"}
+{"id": "DA023", "set": "dev-a", "ch": "4 Data", "q": "A tally shows 4 groups of five marks and 3 more marks. What number does it show?", "a": "23", "kind": "num"}
+{"id": "DA024", "set": "dev-a", "ch": "4 Data", "q": "In a pictograph one symbol stands for 10 books. How many books do 7 symbols show?", "a": "70", "kind": "num"}
+{"id": "DA025", "set": "dev-a", "ch": "4 Data", "q": "In a bar graph the scale is 1 unit = 5 students. A bar is 6 units tall. How many students does it show?", "a": "30", "kind": "num"}
+{"id": "DA026", "set": "dev-a", "ch": "4 Data", "q": "What is the difference between the highest and the lowest of 12, 8, 15 and 5?", "a": "10", "kind": "num"}
+{"id": "DA027", "set": "dev-a", "ch": "5 Prime Time", "q": "Is 91 a prime number?", "a": "no", "kind": "bool"}
+{"id": "DA028", "set": "dev-a", "ch": "5 Prime Time", "q": "Find the HCF of 24 and 36.", "a": "12", "kind": "num"}
+{"id": "DA029", "set": "dev-a", "ch": "5 Prime Time", "q": "Find the LCM of 12 and 18.", "a": "36", "kind": "num"}
+{"id": "DA030", "set": "dev-a", "ch": "5 Prime Time", "q": "Write the prime factorisation of 84.", "a": "2 × 2 × 3 × 7", "kind": "factorisation"}
+{"id": "DA031", "set": "dev-a", "ch": "5 Prime Time", "q": "Is 2346 divisible by 3?", "a": "yes", "kind": "bool"}
+{"id": "DA032", "set": "dev-a", "ch": "5 Prime Time", "q": "Is 1236 divisible by 4?", "a": "yes", "kind": "bool"}
+{"id": "DA033", "set": "dev-a", "ch": "5 Prime Time", "q": "List the prime numbers between 20 and 40.", "a": "23, 29, 31, 37", "kind": "set"}
+{"id": "DA034", "set": "dev-a", "ch": "5 Prime Time", "q": "Two bells ring every 6 minutes and every 8 minutes. They ring together now. After how many minutes will they next ring together?", "a": "24", "kind": "num"}
+{"id": "DA035", "set": "dev-a", "ch": "6 Perimeter/Area", "q": "Find the perimeter of a rectangle 12 cm long and 8 cm wide.", "a": "40 cm", "kind": "num"}
+{"id": "DA036", "set": "dev-a", "ch": "6 Perimeter/Area", "q": "Find the area of a square of side 9 m.", "a": "81 sq m", "kind": "num"}
+{"id": "DA037", "set": "dev-a", "ch": "6 Perimeter/Area", "q": "The perimeter of a square is 48 cm. Find its side.", "a": "12 cm", "kind": "num"}
+{"id": "DA038", "set": "dev-a", "ch": "6 Perimeter/Area", "q": "Find the perimeter of an equilateral triangle of side 7 cm.", "a": "21 cm", "kind": "num"}
+{"id": "DA039", "set": "dev-a", "ch": "6 Perimeter/Area", "q": "What would be the cost of fencing a rectangular park whose length is 150 m and breadth is 120 m, if the fence costs ₹40 per metre?", "a": "₹21600", "kind": "num"}
+{"id": "DA040", "set": "dev-a", "ch": "6 Perimeter/Area", "q": "A rectangle has area 96 sq cm and length 12 cm. Find its breadth.", "a": "8 cm", "kind": "num"}
+{"id": "DA041", "set": "dev-a", "ch": "6 Perimeter/Area", "q": "How many square tiles of side 2 m are needed to cover a floor 10 m long and 8 m wide?", "a": "20", "kind": "num"}
+{"id": "DA042", "set": "dev-a", "ch": "7 Fractions", "q": "Evaluate: 3/4 + 5/6", "a": "19/12", "kind": "num"}
+{"id": "DA043", "set": "dev-a", "ch": "7 Fractions", "q": "Reduce 18/24 to its lowest terms.", "a": "3/4", "kind": "num"}
+{"id": "DA044", "set": "dev-a", "ch": "7 Fractions", "q": "Evaluate: 7/8 - 1/4", "a": "5/8", "kind": "num"}
+{"id": "DA045", "set": "dev-a", "ch": "7 Fractions", "q": "Which is greater, 3/5 or 4/7?", "a": "3/5", "kind": "num"}
+{"id": "DA046", "set": "dev-a", "ch": "7 Fractions", "q": "Convert 17/5 into a mixed fraction.", "a": "3 2/5", "kind": "num"}
+{"id": "DA047", "set": "dev-a", "ch": "7 Fractions", "q": "Find 2/3 of 27.", "a": "18", "kind": "num"}
+{"id": "DA048", "set": "dev-a", "ch": "7 Fractions", "q": "Evaluate: 2 1/2 + 1 3/4", "a": "17/4", "kind": "num"}
+{"id": "DA049", "set": "dev-a", "ch": "8 Constructions", "q": "How many right angles does a rectangle have?", "a": "4", "kind": "num"}
+{"id": "DA050", "set": "dev-a", "ch": "8 Constructions", "q": "What is the measure of each angle of a rectangle?", "a": "90", "kind": "num"}
+{"id": "DA051", "set": "dev-a", "ch": "8 Constructions", "q": "One diagonal of a rectangle is 10 cm. How long is the other diagonal?", "a": "10 cm", "kind": "num"}
+{"id": "DA052", "set": "dev-a", "ch": "8 Constructions", "q": "A circle has radius 4 cm. What is its diameter?", "a": "8 cm", "kind": "num"}
+{"id": "DA053", "set": "dev-a", "ch": "8 Constructions", "q": "Explain how to draw a square of side 5 cm with a ruler and compass.", "a": "", "kind": "manual"}
+{"id": "DA054", "set": "dev-a", "ch": "9 Symmetry", "q": "How many lines of symmetry does a square have?", "a": "4", "kind": "num"}
+{"id": "DA055", "set": "dev-a", "ch": "9 Symmetry", "q": "How many lines of symmetry does an equilateral triangle have?", "a": "3", "kind": "num"}
+{"id": "DA056", "set": "dev-a", "ch": "9 Symmetry", "q": "How many lines of symmetry does a rectangle have?", "a": "2", "kind": "num"}
+{"id": "DA057", "set": "dev-a", "ch": "9 Symmetry", "q": "How many lines of symmetry does a circle have?", "a": "infinitely many", "kind": "text"}
+{"id": "DA058", "set": "dev-a", "ch": "9 Symmetry", "q": "What is the order of rotational symmetry of a square?", "a": "4", "kind": "num"}
+{"id": "DA059", "set": "dev-a", "ch": "9 Symmetry", "q": "What is the smallest angle of rotational symmetry of a regular hexagon?", "a": "60", "kind": "num"}
+{"id": "DA060", "set": "dev-a", "ch": "10 Integers", "q": "Evaluate: -7 + 12", "a": "5", "kind": "num"}
+{"id": "DA061", "set": "dev-a", "ch": "10 Integers", "q": "Evaluate: -5 - 8", "a": "-13", "kind": "num"}
+{"id": "DA062", "set": "dev-a", "ch": "10 Integers", "q": "Evaluate: 6 - (-4)", "a": "10", "kind": "num"}
+{"id": "DA063", "set": "dev-a", "ch": "10 Integers", "q": "A lift is at floor -2 and goes up 5 floors. Which floor is it on now?", "a": "3", "kind": "num"}
+{"id": "DA064", "set": "dev-a", "ch": "10 Integers", "q": "The temperature is 3°C and it falls by 9°C. What is the new temperature?", "a": "-6", "kind": "num"}
+{"id": "DA065", "set": "dev-a", "ch": "10 Integers", "q": "Which is smaller: -8 or -3?", "a": "-8", "kind": "num"}
+{"id": "DA066", "set": "dev-a", "ch": "10 Integers", "q": "Evaluate: -15 + (-10) + 20", "a": "-5", "kind": "num"}
+{"id": "DB001", "set": "dev-b", "ch": "", "q": "What comes next: 5, 10, 15, 20, ...?", "a": "25", "kind": "num"}
+{"id": "DB002", "set": "dev-b", "ch": "", "q": "Add the first 15 odd numbers.", "a": "225", "kind": "num"}
+{"id": "DB003", "set": "dev-b", "ch": "", "q": "Find the sum of the first 8 natural numbers.", "a": "36", "kind": "num"}
+{"id": "DB004", "set": "dev-b", "ch": "", "q": "Find the 6th term of 2, 6, 18, 54, ...", "a": "486", "kind": "num"}
+{"id": "DB005", "set": "dev-b", "ch": "", "q": "Find the complement of 40°.", "a": "50", "kind": "num"}
+{"id": "DB006", "set": "dev-b", "ch": "", "q": "Find the supplement of 65°.", "a": "115", "kind": "num"}
+{"id": "DB007", "set": "dev-b", "ch": "", "q": "What is the angle between the hands of a clock at 6 o'clock?", "a": "180", "kind": "num"}
+{"id": "DB008", "set": "dev-b", "ch": "", "q": "What is the angle between the hands of a clock at 4:00?", "a": "120", "kind": "num"}
+{"id": "DB009", "set": "dev-b", "ch": "", "q": "How many degrees does the hour hand turn in 3 hours?", "a": "90", "kind": "num"}
+{"id": "DB010", "set": "dev-b", "ch": "", "q": "Is an angle of 45° acute or obtuse?", "a": "acute", "kind": "text"}
+{"id": "DB011", "set": "dev-b", "ch": "", "q": "Make the smallest 4-digit number using the digits 0, 7, 2, 5.", "a": "2057", "kind": "num"}
+{"id": "DB012", "set": "dev-b", "ch": "", "q": "What is the greatest 6-digit number?", "a": "999999", "kind": "num"}
+{"id": "DB013", "set": "dev-b", "ch": "", "q": "Round off 7,349 to the nearest ten.", "a": "7350", "kind": "num"}
+{"id": "DB014", "set": "dev-b", "ch": "", "q": "Find the place value of 5 in 3,52,816.", "a": "50000", "kind": "num"}
+{"id": "DB015", "set": "dev-b", "ch": "", "q": "Which is the smallest: 302, 230, 320, 203?", "a": "203", "kind": "num"}
+{"id": "DB016", "set": "dev-b", "ch": "", "q": "Runs scored by a batter in 4 matches were 45, 30, 62 and 13. Find the total runs.", "a": "150", "kind": "num"}
+{"id": "DB017", "set": "dev-b", "ch": "", "q": "Find the range of 23, 45, 12, 67, 34.", "a": "55", "kind": "num"}
+{"id": "DB018", "set": "dev-b", "ch": "", "q": "Find the mean of 4, 8, 6, 2.", "a": "5", "kind": "num"}
+{"id": "DB019", "set": "dev-b", "ch": "", "q": "Each picture represents 5 children. How many children do 9 pictures represent?", "a": "45", "kind": "num"}
+{"id": "DB020", "set": "dev-b", "ch": "", "q": "Find the HCF of 18, 27 and 45.", "a": "9", "kind": "num"}
+{"id": "DB021", "set": "dev-b", "ch": "", "q": "Find the LCM of 4, 6 and 10.", "a": "60", "kind": "num"}
+{"id": "DB022", "set": "dev-b", "ch": "", "q": "18 और 24 का लघुत्तम समापवर्त्य ज्ञात कीजिए।", "a": "72", "kind": "num"}
+{"id": "DB023", "set": "dev-b", "ch": "", "q": "Is 7,128 divisible by 9?", "a": "yes", "kind": "bool"}
+{"id": "DB024", "set": "dev-b", "ch": "", "q": "Is 97 prime?", "a": "yes", "kind": "bool"}
+{"id": "DB025", "set": "dev-b", "ch": "", "q": "Three lights blink every 4, 6 and 9 seconds. They blink together now. After how many seconds will they blink together again?", "a": "36", "kind": "num"}
+{"id": "DB026", "set": "dev-b", "ch": "", "q": "Find the perimeter of a rectangle of length 15 cm and breadth 10 cm.", "a": "50 cm", "kind": "num"}
+{"id": "DB027", "set": "dev-b", "ch": "", "q": "Find the area of a rectangle with length 7 m and breadth 4 m.", "a": "28 m²", "kind": "num"}
+{"id": "DB028", "set": "dev-b", "ch": "", "q": "A square park has side 25 m. Find its perimeter.", "a": "100 m", "kind": "num"}
+{"id": "DB029", "set": "dev-b", "ch": "", "q": "The area of a square is 64 sq cm. Find its side.", "a": "8 cm", "kind": "num"}
+{"id": "DB030", "set": "dev-b", "ch": "", "q": "Find the perimeter of a regular pentagon of side 6 cm.", "a": "30 cm", "kind": "num"}
+{"id": "DB031", "set": "dev-b", "ch": "", "q": "A rectangular field is 40 m by 25 m. Find the area.", "a": "1000 m²", "kind": "num"}
+{"id": "DB032", "set": "dev-b", "ch": "", "q": "Simplify: 5/6 - 1/3", "a": "1/2", "kind": "num"}
+{"id": "DB033", "set": "dev-b", "ch": "", "q": "Evaluate 1 1/3 + 2 1/6", "a": "7/2", "kind": "num"}
+{"id": "DB034", "set": "dev-b", "ch": "", "q": "Find 3/5 of 40.", "a": "24", "kind": "num"}
+{"id": "DB035", "set": "dev-b", "ch": "", "q": "Write 15/20 in its simplest form.", "a": "3/4", "kind": "num"}
+{"id": "DB036", "set": "dev-b", "ch": "", "q": "Write 3 1/4 as an improper fraction.", "a": "13/4", "kind": "num"}
+{"id": "DB037", "set": "dev-b", "ch": "", "q": "Which is greater: 5/8 or 2/3?", "a": "2/3", "kind": "num"}
+{"id": "DB038", "set": "dev-b", "ch": "", "q": "Evaluate: (-3) + (-9)", "a": "-12", "kind": "num"}
+{"id": "DB039", "set": "dev-b", "ch": "", "q": "Evaluate: 4 - 11", "a": "-7", "kind": "num"}
+{"id": "DB040", "set": "dev-b", "ch": "", "q": "A diver is at -12 m and rises by 5 m. Where is she now?", "a": "-7", "kind": "num"}
+{"id": "DB041", "set": "dev-b", "ch": "", "q": "The temperature was -4°C and it rose by 10°C. What is it now?", "a": "6", "kind": "num"}
+{"id": "DB042", "set": "dev-b", "ch": "", "q": "Which is greater: -15 or -9?", "a": "-9", "kind": "num"}
+{"id": "DB043", "set": "dev-b", "ch": "", "q": "How many lines of symmetry does a regular pentagon have?", "a": "5", "kind": "num"}
+{"id": "DB044", "set": "dev-b", "ch": "", "q": "How many lines of symmetry does an isosceles triangle have?", "a": "1", "kind": "num"}
+{"id": "DB045", "set": "dev-b", "ch": "", "q": "What is the angle of rotational symmetry of an equilateral triangle?", "a": "120", "kind": "num"}
+{"id": "DB046", "set": "dev-b", "ch": "", "q": "A circle has diameter 14 cm. Find its radius.", "a": "7 cm", "kind": "num"}
+{"id": "DM001", "set": "dev-marking", "q": "Evaluate: 3/4 + 5/6", "steps": ["3/4 + 5/6 = 9/12 + 10/12", "= 19/24"], "student_answer": "19/24", "student_correct": false, "first_wrong_step": 2}
+{"id": "DM002", "set": "dev-marking", "q": "Evaluate: 3/4 + 5/6", "steps": ["3/4 + 5/6 = 9/12 + 10/12", "= 19/12"], "student_answer": "19/12", "student_correct": true, "first_wrong_step": null}
+{"id": "DM003", "set": "dev-marking", "q": "Evaluate: -5 - 8", "steps": ["-5 - 8 = -5 + (-8)", "= 3"], "student_answer": "3", "student_correct": false, "first_wrong_step": 2}
+{"id": "DM004", "set": "dev-marking", "q": "Evaluate: -7 + 12", "steps": ["-7 + 12 = 12 - 7", "= 4"], "student_answer": "4", "student_correct": false, "first_wrong_step": 2}
+{"id": "DM005", "set": "dev-marking", "q": "Find the perimeter of a rectangle 12 cm long and 8 cm wide.", "steps": ["P = 12 + 8", "= 20 cm"], "student_answer": "20 cm", "student_correct": false, "first_wrong_step": 1}
+{"id": "DM006", "set": "dev-marking", "q": "Find the HCF of 24 and 36.", "steps": ["24 = 2 × 2 × 2 × 3", "36 = 2 × 2 × 3 × 3", "HCF = 2 × 2 × 3 = 12"], "student_answer": "12", "student_correct": true, "first_wrong_step": null}
+{"id": "DM007", "set": "dev-marking", "q": "Evaluate: 7/8 - 1/4", "steps": ["7/8 - 1/4 = 7/8 - 2/8", "= 5/8"], "student_answer": "5/8", "student_correct": true, "first_wrong_step": null}
+{"id": "DM008", "set": "dev-marking", "q": "Find 2/3 of 27.", "steps": ["27 ÷ 3 = 9", "9 × 2 = 18"], "student_answer": "18", "student_correct": true, "first_wrong_step": null}

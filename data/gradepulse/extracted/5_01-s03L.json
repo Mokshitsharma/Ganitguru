@@ -1,0 +1,108 @@
+{
+ "key": "5_01-s03L",
+ "student": "5_01",
+ "scan": 3,
+ "side": "L",
+ "image": "data/gradepulse/pages/5_01-s03L.png",
+ "pass": "p1",
+ "status": "ok",
+ "attempts": 1,
+ "provider": "groq",
+ "model": "qwen/qwen3.8-27b",
+ "from_cache": false,
+ "image_sha256": "e249fdce4d3b27b939565605f3a55c1c8d889c6d8c675749114fc550995e306e",
+ "data": {
+  "page_no": "4",
+  "date": null,
+  "heading": "Figure it out",
+  "items": [
+   {
+    "item_id": "1",
+    "item_type": "word_problem",
+    "question_text": "According to the 2011 Census the population of the town of Chintamani was about 75,000. How much less than one lakh is 75,000?",
+    "student_steps": [
+     "A No of population less than 1,00,000.",
+     "= 100,000 - 75,000"
+    ],
+    "final_answer": "25,000",
+    "num_steps_shown": 2,
+    "strikethroughs": {
+     "count": 0,
+     "crossed_out": []
+    },
+    "alternative_method": {
+     "present": "no",
+     "text": null
+    },
+    "left_blank_or_question_mark": "no",
+    "teacher_mark": "tick",
+    "teacher_correction_text": null,
+    "language_notes": null,
+    "hindi_gloss": "no",
+    "spelling_errors": [],
+    "legibility": 4,
+    "confidence": "high"
+   },
+   {
+    "item_id": "2",
+    "item_type": "word_problem",
+    "question_text": "The estimated population One lakh is 1,06,000?",
+    "student_steps": [
+     "A No of population more than",
+     "1,06,000",
+     "- 1,00,000"
+    ],
+    "final_answer": "6,000",
+    "num_steps_shown": 3,
+    "strikethroughs": {
+     "count": 1,
+     "crossed_out": [
+      "than"
+     ]
+    },
+    "alternative_method": {
+     "present": "no",
+     "text": null
+    },
+    "left_blank_or_question_mark": "no",
+    "teacher_mark": "tick",
+    "teacher_correction_text": null,
+    "language_notes": null,
+    "hindi_gloss": "no",
+    "spelling_errors": [],
+    "legibility": 4,
+    "confidence": "high"
+   },
+   {
+    "item_id": "3",
+    "item_type": "word_problem",
+    "question_text": "By how much did the from 2011 to 2024?",
+    "student_steps": [
+     "A No of population increase from 2011",
+     "to 2024",
+     "1,06,000",
+     "- 75,000"
+    ],
+    "final_answer": "31,000",
+    "num_steps_shown": 4,
+    "strikethroughs": {
+     "count": 0,
+     "crossed_out": []
+    },
+    "alternative_method": {
+     "present": "no",
+     "text": null
+    },
+    "left_blank_or_question_mark": "no",
+    "teacher_mark": "tick",
+    "teacher_correction_text": null,
+    "language_notes": null,
+    "hindi_gloss": "no",
+    "spelling_errors": [],
+    "legibility": 4,
+    "confidence": "high"
+   }
+  ]
+ },
+ "errors": []
+}

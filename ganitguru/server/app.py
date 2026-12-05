@@ -1,16 +1,20 @@
 """GanitGuru API.
 
-    uvicorn ganitguru.server.app:app --host 0.0.0.0 --port 8000
-    (or: python -m ganitguru.server.app)
+    python -m ganitguru.server.app          # this PC only (127.0.0.1:8000)
+    python -m ganitguru.server.app --lan    # also reachable from other devices on the same Wi-Fi
 
 POST /evaluate   form fields or JSON:
                    question (alias: text), student_steps (one step per line, or a JSON list, optional),
-                   student_answer (optional), engine=scratch|api|both, lang=en|hi, student_id (optional)
+                   student_answer (optional), engine=scratch|api|both, lang=en|hi
                  image (file) only when ENABLE_VISION=true; otherwise 400.
+                 Saved to the logged-in student's history; anonymous checks are saved without a student.
+POST /auth/register  student_id + pin (4-6 digits, set by a parent) -> logs in (HttpOnly cookie)
+POST /auth/login     student_id + pin -> logs in. 5 wrong PINs lock the account for 15 minutes.
+POST /auth/logout    GET /auth/me
 GET  /health     engine/model status
 GET  /syllabus   chapters and topic tags
-GET  /students/{student_id}/history     past evaluations
-GET  /students/{student_id}/handwriting handwriting score over time
+GET  /students/{student_id}/history     past evaluations (only for the logged-in student)
+GET  /students/{student_id}/handwriting handwriting score over time (only for the logged-in student)
 GET  /           upload page (server/static/index.html)
 """
 from __future__ import annotations
@@ -27,7 +31,7 @@ from fastapi.staticfiles import StaticFiles
 from ..config import vision_enabled
 from ..curriculum.syllabus import as_dict
 from ..verifier import compare
-from .db import DB
+from .db import DB, AuthError
 
 log = logging.getLogger("ganitguru.server")
 STATIC = Path(__file__).parent / "static"
@@ -83,13 +87,78 @@ def syllabus():
     return as_dict()
 
 
+SESSION_COOKIE = "gg_session"
+
+
+def current_student(request: Request) -> Optional[str]:
+    return db().session_student(request.cookies.get(SESSION_COOKIE))
+
+
+def _require_self(request: Request, student_id: str) -> None:
+    who = current_student(request)
+    if who is None:
+        raise HTTPException(401, "Log in to see this history.")
+    if who != student_id:
+        raise HTTPException(403, "You can only see your own history.")
+
+
+async def _credentials(request: Request) -> tuple[str, str]:
+    f, _ = await _read_request(request)
+    return str(f.get("student_id") or "").strip(), str(f.get("pin") or "").strip()
+
+
+def _logged_in(student_id: str) -> JSONResponse:
+    resp = JSONResponse({"student_id": student_id})
+    resp.set_cookie(SESSION_COOKIE, db().new_session(student_id), max_age=30 * 24 * 3600, httponly=True,
+                    samesite="strict")
+    return resp
+
+
+_AUTH_STATUS = {"bad_input": 400, "exists": 409, "wrong": 401, "locked": 429}
+
+
+@app.post("/auth/register")
+async def register(request: Request):
+    sid, pin = await _credentials(request)
+    try:
+        db().create_account(sid, pin)
+    except AuthError as e:
+        raise HTTPException(_AUTH_STATUS[e.code], str(e))
+    return _logged_in(sid)
+
+
+@app.post("/auth/login")
+async def login(request: Request):
+    sid, pin = await _credentials(request)
+    try:
+        db().check_pin(sid, pin)
+    except AuthError as e:
+        raise HTTPException(_AUTH_STATUS[e.code], str(e))
+    return _logged_in(sid)
+
+
+@app.post("/auth/logout")
+def logout(request: Request):
+    db().end_session(request.cookies.get(SESSION_COOKIE))
+    resp = JSONResponse({"ok": True})
+    resp.delete_cookie(SESSION_COOKIE)
+    return resp
+
+
+@app.get("/auth/me")
+def me(request: Request):
+    return {"student_id": current_student(request)}
+
+
 @app.get("/students/{student_id}/history")
-def history(student_id: str, limit: int = 50):
+def history(request: Request, student_id: str, limit: int = 50):
+    _require_self(request, student_id)
     return db().history(student_id, limit)
 
 
 @app.get("/students/{student_id}/handwriting")
-def handwriting_trend(student_id: str):
+def handwriting_trend(request: Request, student_id: str):
+    _require_self(request, student_id)
     return db().handwriting_trend(student_id)
 
 
@@ -182,7 +251,7 @@ async def evaluate(request: Request):
     answer = str(f.get("student_answer") or "").strip()[:200] or None
     if question is None and image is None:
         raise HTTPException(400, "send a question" + (" or an image" if vision_enabled() else ""))
-    sid = str(f.get("student_id") or "").strip()[:64] or None
+    sid = current_student(request)  # never trust a student_id field: only the logged-in student's history is written
 
     from starlette.concurrency import run_in_threadpool
     names = ["scratch", "api"] if engine == "both" else [engine]
@@ -209,10 +278,19 @@ async def evaluate(request: Request):
     return out
 
 
-def main():
+def main(argv: Optional[list[str]] = None):
+    import argparse
+
     import uvicorn
-    uvicorn.run("ganitguru.server.app:app", host=os.environ.get("HOST", "127.0.0.1"),
-                port=int(os.environ.get("PORT", "8000")))
+    ap = argparse.ArgumentParser(description="GanitGuru server")
+    ap.add_argument("--lan", action="store_true",
+                    help="listen on all network interfaces so phones on the same Wi-Fi can connect (default: this PC only)")
+    ap.add_argument("--port", type=int, default=int(os.environ.get("PORT", "8000")))
+    a = ap.parse_args(argv)
+    host = "0.0.0.0" if a.lan else "127.0.0.1"
+    if a.lan:
+        log.warning("LAN mode: anyone on this network can reach the server at port %d", a.port)
+    uvicorn.run("ganitguru.server.app:app", host=host, port=a.port)
 
 
 if __name__ == "__main__":

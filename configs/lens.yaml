@@ -1,0 +1,46 @@
+# GanitGuru Lens: learning indicators from scanned maths notebooks (research evaluation).
+# python -m ganitguru.lens --help
+
+students:                       # PDF file -> anonymous student ID. No names anywhere.
+  student_A.pdf: "5_01"
+  student_B.pdf: "5_02"
+
+pages:
+  dpi: 200
+  spread_from_pdf_page: 2       # PDF pages from this one on hold two notebook pages (left + right)
+  gutter_search: [0.40, 0.60]   # look for the binding between these fractions of the width; else split at the middle
+
+extraction:
+  prompt_version: "lens-v1"     # part of the cache key: change it to force fresh calls
+  provider_order: [gemini, groq]        # Gemini free tier first, Groq vision as fallback
+  pass2_provider_order: [groq, gemini]  # second, independent pass for reliability (another model when one is live)
+  # Vision models for Lens only (configs/models.yaml, used by the GanitGuru app, is left unchanged).
+  # Patterns are matched against each provider's live /models list, first match wins.
+  vision_models:
+    gemini: [models/gemini-2.5-flash, gemini-2.5-flash, "*gemini-*flash*"]
+    groq: ["qwen/qwen3.8-27b", "qwen/qwen3*", "meta-llama/llama-4-scout*", "*llama-4*"]
+  temperature: 0.1
+  max_tokens: 8000
+  min_interval_s: 7             # spacing between live calls (Gemini free tier is ~10 requests/min)
+  reliability_pages: 10
+  reliability_seed: 7
+
+review:
+  low_confidence: [low]         # extraction confidence values that send an item to review
+
+indicators:
+  process_target_steps: 3       # Process score = min(mean steps per computation item / 3, 1) * 100
+  # Indicators that do not depend on which chapter the notebook covers. Only these back cross-student claims.
+  chapter_independent: [process, completion, self_correction, flexibility, presentation, language]
+
+weights:                        # composite score, 0-100; must sum to 100
+  accuracy: 30
+  conceptual: 15
+  process: 15
+  flexibility: 15
+  self_correction: 10
+  completion: 10
+  presentation: 5
+
+sensitivity:
+  delta: 10                     # each weight +/- this many points, then renormalised to 100

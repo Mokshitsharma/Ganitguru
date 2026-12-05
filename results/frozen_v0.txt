@@ -1,0 +1,9 @@
+== frozen set · engine scratch · release v0.1
+recognised by checker : 52/225 (23.1%)
+correct as shown      : 39/225 (17.3%)
+'not checked' warning : 173/225 (76.9%)
+model alone correct   : 24/225 (10.7%)
+shown with steps      : 225/225 (100.0%)
+errors (HTTP/provider): 0/225 (0.0%)
+avg time per question : 1.3 s
+by chapter (correct as shown): 1 Patterns: 1/2, 10 The Other Side of Zero: 6/72, 2 Lines and Angles: 0/5, 3 Number Play: 0/10, 5 Prime Time: 12/56, 6 Perimeter and Area: 0/14, 7 Fractions: 20/59, 9 Symmetry: 0/7

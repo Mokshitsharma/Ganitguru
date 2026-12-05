@@ -1,0 +1,29 @@
+[
+ {
+  "student": "5_01",
+  "item_type": "computation",
+  "correct": 5,
+  "checkable": 6,
+  "accuracy": 0.8333333333333334,
+  "evidence_items": [
+   "p.7 #(j)",
+   "p.7 #(a)",
+   "p.7 #(b)",
+   "p.7 #(c)",
+   "p.7 #(d)",
+   "p.7 #(e)"
+  ]
+ },
+ {
+  "student": "5_01",
+  "item_type": "word_problem",
+  "correct": 3,
+  "checkable": 3,
+  "accuracy": 1.0,
+  "evidence_items": [
+   "p.4 #1",
+   "p.4 #2",
+   "p.4 #3"
+  ]
+ }
+]

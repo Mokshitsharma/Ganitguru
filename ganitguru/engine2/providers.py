@@ -12,6 +12,7 @@ from __future__ import annotations
 import fnmatch
 import logging
 import os
+import re
 import time
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -153,9 +154,45 @@ class ProviderPool:
                         continue
                     if kind in ("fatal", "json_failed"):  # bad key / bad request: no point retrying this provider
                         break
-                    if attempt + 1 < self.retry.get("attempts_per_provider", 3):
-                        self.sleep(backoff[min(attempt, len(backoff) - 1)])
+                    if attempt + 1 >= self.retry.get("attempts_per_provider", 3):
+                        break
+                    wait = self._wait_s(e, kind, attempt, backoff)
+                    if wait is None:  # the provider asks us to wait longer than the cap: try the next provider now
+                        errors.append(f"{p.name}: retry-after above {self.retry.get('max_retry_after_s', 30)} s, moving on")
+                        break
+                    self.sleep(wait)
         raise AllProvidersFailed(" | ".join(errors))
+
+    def _wait_s(self, e: Exception, kind: str, attempt: int, backoff: list) -> float | None:
+        """Seconds to wait before the next try. On 429, honour the provider's retry-after (header or message) and
+        never wait less than exponential backoff; give up on this provider if it asks for more than the cap."""
+        cap = float(self.retry.get("backoff_cap_s", 20))
+        if kind == "rate_limit":
+            expo = min(cap, float(self.retry.get("backoff_base_s", 1)) * 2 ** attempt)
+            ra = retry_after_s(e)
+            if ra is not None and ra > float(self.retry.get("max_retry_after_s", 30)):
+                return None
+            return max(expo, ra or 0.0)
+        return min(cap, float(backoff[min(attempt, len(backoff) - 1)]))
+
+
+def retry_after_s(e: Exception) -> float | None:
+    """Seconds the provider asked us to wait: `retry-after-ms` / `retry-after` headers, else Groq's message
+    ("Please try again in 1m2.5s" / "in 820ms"). None if not given."""
+    resp = getattr(e, "response", None)
+    headers = getattr(resp, "headers", None) or getattr(e, "headers", None) or {}
+    try:
+        if headers.get("retry-after-ms") is not None:
+            return float(headers["retry-after-ms"]) / 1000
+        if headers.get("retry-after") is not None:
+            return float(headers["retry-after"])
+    except (TypeError, ValueError):
+        pass  # an HTTP-date retry-after: fall through to the message
+    m = re.search(r"try again in (?:(\d+)m)?(\d+(?:\.\d+)?)(ms|s)", str(e))
+    if m:
+        secs = float(m.group(2)) / (1000 if m.group(3) == "ms" else 1)
+        return secs + 60 * int(m.group(1) or 0)
+    return None
 
 
 def _image_capable(data: list) -> set[str] | None:

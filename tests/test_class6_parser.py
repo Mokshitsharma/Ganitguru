@@ -1,18 +1,25 @@
-"""Class 6 word problems: the verifier must parse and solve them (expected answers worked out by hand)."""
+"""Class 6 DEV set: the verifier must parse and solve these (expected answers worked out by hand).
+
+These questions are the dev set (data/dev_class6.jsonl): the checker was tuned on them. The frozen test set
+(data/test_frozen.jsonl) must never be used in unit tests or for tuning.
+"""
+import json
 import sys
 from pathlib import Path
 
 import pytest
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
 
-from test_class6 import QUESTIONS, check  # noqa: E402
+from eval_class6 import check  # noqa: E402
 
 from ganitguru.verifier.parse import ground_truth  # noqa: E402
 
-AUTO = [q for q in QUESTIONS if q[3] != "manual"]
+DEV = [json.loads(x) for x in (ROOT / "data" / "dev_class6.jsonl").read_text(encoding="utf-8").splitlines() if x.strip()]
+AUTO = [(r["ch"], r["q"], r["a"], r["kind"]) for r in DEV if r["set"] == "dev-a" and r["kind"] != "manual"]
 
-EXTRA = [  # different wording from scripts/test_class6.py
+EXTRA = [  # dev-b style wording (also in data/dev_class6.jsonl) plus regressions
     ("What comes next: 5, 10, 15, 20, ...?", "25", "auto"),
     ("Add the first 15 odd numbers.", "225", "auto"),
     ("Find the 6th term of 2, 6, 18, 54, ...", "486", "auto"),

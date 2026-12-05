@@ -1,0 +1,203 @@
+{
+ "key": "5_01-s01F",
+ "student": "5_01",
+ "scan": 1,
+ "side": "F",
+ "image": "data/gradepulse/pages/5_01-s01F.png",
+ "pass": "p1",
+ "status": "ok",
+ "attempts": 1,
+ "provider": "groq",
+ "model": "qwen/qwen3.8-27b",
+ "from_cache": true,
+ "image_sha256": "6bd9fa2d17b3d026ce69631fcb914b90f3b9ee19d50bdcf9efb962f1433c8a52",
+ "data": {
+  "page_no": "1",
+  "date": "01/04/26",
+  "heading": "MATH'S\nA NUMBER SYSTEM",
+  "items": [
+   {
+    "item_id": "1.",
+    "item_type": "definition",
+    "question_text": null,
+    "student_steps": [
+     "Natural number -> Counting number is",
+     "called natural number.",
+     "example : 1, 2, 3, 4 - - - - -"
+    ],
+    "final_answer": null,
+    "num_steps_shown": 3,
+    "strikethroughs": {
+     "count": 0,
+     "crossed_out": []
+    },
+    "alternative_method": {
+     "present": "no",
+     "text": null
+    },
+    "left_blank_or_question_mark": "no",
+    "teacher_mark": "none",
+    "teacher_correction_text": null,
+    "language_notes": null,
+    "hindi_gloss": "no",
+    "spelling_errors": [],
+    "legibility": 5,
+    "confidence": "high"
+   },
+   {
+    "item_id": "2.",
+    "item_type": "definition",
+    "question_text": null,
+    "student_steps": [
+     "Whole Number (पूरी संख्या) : All natural",
+     "number to gether is 0 is",
+     "called whole number.",
+     "example : 0, 1, 2, 3, 4 - - - - -"
+    ],
+    "final_answer": null,
+    "num_steps_shown": 4,
+    "strikethroughs": {
+     "count": 0,
+     "crossed_out": []
+    },
+    "alternative_method": {
+     "present": "no",
+     "text": null
+    },
+    "left_blank_or_question_mark": "no",
+    "teacher_mark": "none",
+    "teacher_correction_text": null,
+    "language_notes": "Hindi gloss (पूरी संख्या) next to 'Whole Number'",
+    "hindi_gloss": "yes",
+    "spelling_errors": [
+     "gether"
+    ],
+    "legibility": 5,
+    "confidence": "high"
+   },
+   {
+    "item_id": "3.",
+    "item_type": "definition",
+    "question_text": null,
+    "student_steps": [
+     "Integers (पूर्णांक) : All whole number",
+     "with possitive or negative sign is",
+     "called Integers.",
+     "example : -4, -3, -2, -1, 0, 1, 2, 3, 4 - - - -"
+    ],
+    "final_answer": null,
+    "num_steps_shown": 4,
+    "strikethroughs": {
+     "count": 1,
+     "crossed_out": [
+      "unclear"
+     ]
+    },
+    "alternative_method": {
+     "present": "no",
+     "text": null
+    },
+    "left_blank_or_question_mark": "no",
+    "teacher_mark": "none",
+    "teacher_correction_text": null,
+    "language_notes": "Hindi gloss (पूर्णांक) next to 'Integers'",
+    "hindi_gloss": "yes",
+    "spelling_errors": [
+     "possitive"
+    ],
+    "legibility": 5,
+    "confidence": "high"
+   },
+   {
+    "item_id": "4.",
+    "item_type": "definition",
+    "question_text": null,
+    "student_steps": [
+     "Rational number (परिमेय संख्या) : A number",
+     "of the form where p and q are",
+     "one integers and q ≠ 0 is called",
+     "Rational number.",
+     "example : 3/7, -5/3, -7"
+    ],
+    "final_answer": null,
+    "num_steps_shown": 5,
+    "strikethroughs": {
+     "count": 1,
+     "crossed_out": [
+      "not"
+     ]
+    },
+    "alternative_method": {
+     "present": "no",
+     "text": null
+    },
+    "left_blank_or_question_mark": "no",
+    "teacher_mark": "none",
+    "teacher_correction_text": null,
+    "language_notes": "Hindi gloss (परिमेय संख्या) next to 'Rational number'",
+    "hindi_gloss": "yes",
+    "spelling_errors": [],
+    "legibility": 5,
+    "confidence": "high"
+   },
+   {
+    "item_id": "5.",
+    "item_type": "definition",
+    "question_text": null,
+    "student_steps": [
+     "Irrational number : The number which",
+     "is not a rational number is called",
+     "irrational number.",
+     "example : √3, -11/5, π"
+    ],
+    "final_answer": null,
+    "num_steps_shown": 4,
+    "strikethroughs": {
+     "count": 0,
+     "crossed_out": []
+    },
+    "alternative_method": {
+     "present": "no",
+     "text": null
+    },
+    "left_blank_or_question_mark": "no",
+    "teacher_mark": "none",
+    "teacher_correction_text": null,
+    "language_notes": null,
+    "hindi_gloss": "no",
+    "spelling_errors": [],
+    "legibility": 5,
+    "confidence": "high"
+   },
+   {
+    "item_id": "6.",
+    "item_type": "definition",
+    "question_text": null,
+    "student_steps": [
+     "Real number (वास्तविक संख्या) : All rational",
+     "and irrational number is called",
+     "Real number."
+    ],
+    "final_answer": null,
+    "num_steps_shown": 3,
+    "strikethroughs": {
+     "count": 0,
+     "crossed_out": []
+    },
+    "alternative_method": {
+     "present": "no",
+     "text": null
+    },
+    "left_blank_or_question_mark": "no",
+    "teacher_mark": "none",
+    "teacher_correction_text": null,
+    "language_notes": "Hindi gloss (वास्तविक संख्या) next to 'Real number'",
+    "hindi_gloss": "yes",
+    "spelling_errors": [],
+    "legibility": 5,
+    "confidence": "high"
+   }
+  ]
+ },
+ "errors": []
+}

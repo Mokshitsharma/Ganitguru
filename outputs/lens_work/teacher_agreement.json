@@ -1,0 +1,23 @@
+{
+ "n": 4,
+ "po": 1.0,
+ "pe": 0.625,
+ "kappa": 1.0,
+ "confusion": {
+  "right|right": 3,
+  "right|wrong": 0,
+  "wrong|right": 0,
+  "wrong|wrong": 1
+ },
+ "per_student": {
+  "5_01": {
+   "n": 4,
+   "po": 1.0,
+   "pe": 0.625,
+   "kappa": 1.0
+  }
+ },
+ "n_teacher_marked": 11,
+ "n_teacher_marked_not_checkable": 7,
+ "disagreements": []
+}
