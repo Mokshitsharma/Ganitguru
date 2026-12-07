@@ -28,6 +28,17 @@ Both engines pass their final answer through an **exact verifier** (SymPy + `fra
 verifier is the source of truth. If the model and the verifier disagree on a question the verifier
 understands, the student sees the verified answer.
 
+## Problem statement
+
+A CBSE Class 6–8 student doing maths homework rarely gets quick feedback. Parents may not know the new NCERT
+*Ganita Prakash* methods, and a final answer alone does not show where the working went wrong.
+
+## Solution
+
+GanitGuru reads a typed question (or a notebook photo), solves it step by step, checks the student's working
+and points to the first wrong step, then gives short feedback in English or Hindi. Every final answer is
+checked by an exact verifier (SymPy and fractions), so the student never sees an unverified answer.
+
 ## Architecture
 
 ```mermaid
@@ -158,3 +169,18 @@ and characters loses accuracy. Typed questions are the reliable input for now.
 * **Engine 2 needs an API key** (`GROQ_API_KEY` in `.env`); without one it returns an error and engine 1 still works.
 * **Chapter titles for Class 8 Part 2** are partly unconfirmed (`confirmed=False` in `curriculum/syllabus.py`).
 * **No login.** Anyone on the same Wi-Fi can use the server and read a student's history by ID.
+
+## Features
+
+- Step-by-step solving and first-wrong-step detection.
+- Exact verifier with equivalent-form matching (3/6 = 0.5, 2x+3 = 3+2x, units, ratios).
+- Two engines: an offline one built from scratch (CRNN OCR, 48M-parameter GPT with a calculator tool)
+  and an online one using vision LLMs (Groq, with Gemini and OpenRouter fallbacks).
+- Photo quality checks and an explainable 0–10 handwriting score.
+- Feedback in English or Hindi; history stored in SQLite.
+
+## Tech stack
+
+Python, PyTorch, SymPy, OpenCV, FastAPI, SQLite, Groq, Gemini, OpenRouter, pytest.
+
+<!-- 8-layer -->
