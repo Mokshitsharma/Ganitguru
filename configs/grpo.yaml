@@ -1,0 +1,22 @@
+# GRPO with verifier rewards (ganitguru/rl/reward.py), on top of the LoRA SFT model.
+# Run on the GPU PC after Phase 3. See brain/GPU_PC_HANDOFF.md.
+base_model: Qwen/Qwen2.5-Math-1.5B-Instruct
+sft_adapter: checkpoints/lora_qwen_math_1p5b/final   # merged into the base before RL; a new LoRA is trained on top
+load_in_4bit: true
+prompts: data/grpo/prompts.jsonl
+max_prompt_length: 384
+max_completion_length: 384
+num_generations: 4            # completions per prompt (the group); 4 fits 6 GB with 4-bit, raise on bigger GPUs
+lora: {r: 16, alpha: 32, dropout: 0.05, target_modules: [q_proj, k_proj, v_proj, o_proj]}
+train:
+  lr: 5.0e-6
+  per_device_batch_size: 4    # must be divisible by num_generations
+  grad_accum: 4
+  max_steps: 600
+  beta: 0.04                  # KL to the reference model
+  temperature: 0.9
+  logging_steps: 5
+  save_steps: 100
+  seed: 42
+  time_budget_hours: 7
+output_dir: checkpoints/grpo_qwen_math_1p5b
