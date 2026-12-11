@@ -112,6 +112,13 @@ def test_judge_endpoint_uses_llm(client, monkeypatch):
     assert q["judge_suggestion"]["reason"] == "fine"
 
 
+def test_text_must_be_a_string(client):
+    _setup(client)
+    r = client.post("/api/exams/demo-class6-ut1/copies/text",
+                    json={"copies": [{"student_id": "S09", "text": {"value": "Q1. 19/12"}}]})
+    assert r.status_code == 400 and "string" in r.json()["detail"]
+
+
 def test_unknown_exam_404(client):
     assert client.get("/api/exams/nope").status_code == 404
     assert client.post("/api/exams/nope/copies/text", json={"copies": []}).status_code == 404

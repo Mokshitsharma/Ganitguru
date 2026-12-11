@@ -169,8 +169,12 @@ async def add_typed_copies(exam_id: str, request: Request, judge: bool = False):
         raise HTTPException(400, 'send {"copies": [{"student_id": "S01", "text": "Q1. ..."}]}')
     out = []
     for it in items:
+        if not isinstance(it, dict):
+            raise HTTPException(400, "each copy must be an object with student_id and text")
         sid = _safe_id(it.get("student_id") or it.get("copy_id") or "")
-        text = str(it.get("text") or "")
+        text = it.get("text")
+        if not isinstance(text, str):
+            raise HTTPException(400, f"copy {sid}: text must be a string")
         if not text.strip():
             raise HTTPException(400, f"copy {sid}: empty text")
         c = copy_from_text(text, _safe_id(it.get("copy_id") or sid), sid, scheme,
