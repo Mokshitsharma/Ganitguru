@@ -1,0 +1,22 @@
+name: ci
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install (CPU, no torch: model tests are skipped)
+        run: |
+          grep -v -E '^(torch|torchvision)==' requirements.txt > /tmp/req.txt
+          pip install -r /tmp/req.txt
+      - name: Tests
+        run: pytest -q
+      - name: Exam-marking regression gate (synthetic copies)
+        run: python -m ganitguru.eval.exam_set --build-synthetic /tmp/synth --out /tmp/exam_eval --gate-exact 0.95

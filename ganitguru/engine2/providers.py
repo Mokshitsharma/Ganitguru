@@ -23,6 +23,7 @@ from typing import Any, Callable
 import yaml
 
 from ..config import vision_enabled
+from ..obs.trace import cost_usd, span
 
 log = logging.getLogger("ganitguru.providers")
 ROOT = Path(__file__).resolve().parents[2]
@@ -149,7 +150,11 @@ class ProviderPool:
                     kw: dict = dict(model=model, messages=messages, temperature=temperature, max_tokens=max_tokens)
                     if use_json:
                         kw["response_format"] = {"type": "json_object"}
-                    r = p.client.chat.completions.create(**kw)
+                    with span("llm.chat", provider=p.name, model=model, vision=vision, attempt=attempt + 1) as sp:
+                        r = p.client.chat.completions.create(**kw)
+                        u = getattr(r, "usage", None)
+                        pt, ct = getattr(u, "prompt_tokens", 0) or 0, getattr(u, "completion_tokens", 0) or 0
+                        sp.update(prompt_tokens=pt, completion_tokens=ct, cost_usd=cost_usd(model, pt, ct))
                     text = r.choices[0].message.content or ""
                     if not text.strip():
                         raise ValueError("empty response")

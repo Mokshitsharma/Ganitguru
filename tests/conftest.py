@@ -4,8 +4,11 @@ is text-only (ENABLE_VISION=false, the default). Set ENABLE_VISION=true to run t
 Test files that need torch are not collected when torch is not installed (a CPU-only dev PC without the
 training stack). Install torch to run them; the GPU PC always does."""
 import importlib.util
+import os
 
 import pytest
+
+os.environ.setdefault("GANITGURU_TRACE", "off")  # tests that check tracing turn it on with a temp dir
 
 from ganitguru.config import vision_enabled
 

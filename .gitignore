@@ -32,3 +32,6 @@ data/build_log.txt
 docs/demo/*.mp4
 
 # Results: JSON reports over 1 MB are listed here when they appear (none today)
+
+# LLM/agent traces (JSONL, local only)
+data/traces/

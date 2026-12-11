@@ -17,6 +17,11 @@ POST /api/exams/{exam_id}/regrade                  re-mark every stored copy (ke
 GET  /api/exams/{exam_id}/report                   class report (question-wise analysis)
 GET  /api/exams/{exam_id}/marks.csv | marks.xlsx   marks sheet
 GET  /api/exams/{exam_id}/labelled.jsonl           teacher-corrected answers, for training and evaluation
+POST /api/students/{student_id}/plan?llm=false     tutor agent: weak topics + verified practice sets
+GET  /api/students/{student_id}/plan               latest plan and practice history
+GET  /api/practice/{set_id}                        practice questions (no answers)
+POST /api/practice/{set_id}/answers                {"answers": {"1": "..."}}: marked by the verifier
+GET  /api/traces/summary                           LLM/agent calls: count, errors, latency, tokens, cost
 """
 from __future__ import annotations
 
@@ -324,3 +329,67 @@ def labelled(exam_id: str):
     rows = review_examples(s, store().copies(exam_id), store().results(exam_id))
     return PlainTextResponse("\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + ("\n" if rows else ""),
                              media_type="application/x-ndjson")
+
+
+# ---------------------------------------------------------------- tutor agent and practice
+@router.post("/api/students/{student_id}/plan")
+def make_plan(student_id: str, llm: bool = False):
+    """Weak topics and verified practice from the student's marked copies. llm=true runs the tool-calling
+    agent (falls back to the rules planner if the LLM fails); the default uses the rules planner only."""
+    from ..tutor.agent import TutorAgent
+    pool = None
+    if llm:
+        pool = _state.get("pool")
+        if pool is None:
+            from ..engine2.providers import ProviderPool
+            pool = _state["pool"] = ProviderPool()
+    try:
+        plan, sets = TutorAgent(store(), pool, use_llm=llm).plan(_safe_id(student_id))
+    except LookupError as e:
+        raise HTTPException(404, str(e)) from e
+    store().save_plan(plan, sets)
+    return json.loads(plan.model_dump_json()) | {"practice": {k: _public_set(v) for k, v in sets.items()}}
+
+
+@router.get("/api/students/{student_id}/plan")
+def latest_plan(student_id: str):
+    p = store().latest_plan(student_id)
+    if p is None:
+        raise HTTPException(404, "no plan yet")
+    return p | {"practice_history": store().practice_history(student_id)}
+
+
+def _public_set(ps) -> dict:
+    """A practice set as the student sees it: questions only, no answers."""
+    return {"set_id": ps.set_id, "topic": ps.topic, "level": ps.level,
+            "questions": [{"item": i, "question": it.question} for i, it in enumerate(ps.items, 1)]}
+
+
+@router.get("/api/practice/{set_id}")
+def get_practice(set_id: str):
+    ps, res = store().get_practice(set_id)
+    if ps is None:
+        raise HTTPException(404, "no such practice set")
+    return _public_set(ps) | {"result": res}
+
+
+@router.post("/api/practice/{set_id}/answers")
+async def answer_practice(set_id: str, request: Request):
+    from ..tutor.agent import check_practice
+    ps, _ = store().get_practice(set_id)
+    if ps is None:
+        raise HTTPException(404, "no such practice set")
+    body = await request.json()
+    answers = body.get("answers") if isinstance(body, dict) else None
+    if not isinstance(answers, dict):
+        raise HTTPException(400, 'send {"answers": {"1": "19/12", "2": "..."}}')
+    res = check_practice(ps, {str(k): str(v) for k, v in answers.items()})
+    store().save_practice_result(set_id, res)
+    return res
+
+
+@router.get("/api/traces/summary")
+def traces_summary():
+    from ..obs.trace import summary
+    return summary()
+
