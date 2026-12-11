@@ -1,0 +1,13 @@
+.venv
+.git
+checkpoints
+data/corpus*
+data/tokens*
+data/sft
+data/grpo
+data/traces
+results
+notebooks
+**/__pycache__
+*.db
+.env

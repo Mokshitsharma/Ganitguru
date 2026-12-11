@@ -86,6 +86,7 @@
     <button data-tab="results">3 · Marks</button>
     <button data-tab="review">4 · Review</button>
     <button data-tab="report">5 · Class report</button>
+    <button data-tab="tutor">6 · Student practice</button>
   </nav>
 
   <section id="tab-scheme" class="card">
@@ -143,6 +144,18 @@
   <section id="tab-report" class="card hidden">
     <h2>Class report</h2>
     <div id="reportOut"></div>
+  </section>
+
+  <section id="tab-tutor" class="card hidden">
+    <h2>Student practice plan</h2>
+    <p class="muted">The tutor agent reads every marked copy of one student, finds weak topics and makes new practice
+      questions from the verified generators (answers are checked by construction, never written by an LLM).</p>
+    <div class="bar" style="margin-top:0">
+      <input type="text" id="tutorStudent" placeholder="student id, e.g. S02" style="max-width:220px">
+      <label class="bar" style="margin:0"><input type="checkbox" id="tutorLlm"> use the LLM agent (API quota)</label>
+      <button id="makePlan">Make plan</button>
+    </div>
+    <div id="tutorOut" style="margin-top:10px"></div>
   </section>
 </main>
 <script>
@@ -326,6 +339,26 @@ async function loadReport() {
       r.questions.map((q) => `<tr><td>Q${esc(q.qno)}</td><td>${esc(q.topic)}</td><td class="num">${q.average} / ${q.max}</td><td><div class="meter"><i style="width:${q.average_pct}%"></i></div></td><td class="num">${q.full_marks}</td><td class="num">${q.zero}</td><td class="num">${q.attempted}</td><td class="num">${q.commonest_first_wrong_step ? "step " + q.commonest_first_wrong_step : ""}</td></tr>`).join("") + `</table>`;
   } catch (e) { showErr($("#reportOut"), e); }
 }
+
+$("#makePlan").onclick = async (ev) => {
+  const sid = $("#tutorStudent").value.trim(); if (!sid) return;
+  busy(ev.target, true);
+  try {
+    const p = await post(`/api/students/${encodeURIComponent(sid)}/plan?llm=${$("#tutorLlm").checked}`, {});
+    $("#tutorOut").innerHTML = `<p>${esc(p.note)}</p><p class="muted">Planner: ${esc(p.planner)}${p.strengths.length ? " · strong: " + esc(p.strengths.join(", ")) : ""}</p>` +
+      p.focus.map((f) => `<div class="q"><h3><span>${esc(f.topic)}</span><span>${f.score_pct}%</span></h3><div class="muted">${esc(f.why)}</div></div>`).join("") +
+      Object.values(p.practice).map((ps) => `<div class="q" data-set="${esc(ps.set_id)}"><h3><span>Practice: ${esc(ps.topic)} (${esc(ps.level)})</span></h3>
+        ${ps.questions.map((q) => `<div style="margin:6px 0"><div>${q.item}. ${esc(q.question)}</div><input type="text" data-item="${q.item}" placeholder="answer" style="max-width:260px"></div>`).join("")}
+        <button class="check">Check answers</button><div class="res"></div></div>`).join("");
+    document.querySelectorAll("[data-set]").forEach((box) => box.querySelector(".check").onclick = async () => {
+      const answers = {}; box.querySelectorAll("input[data-item]").forEach((i) => answers[i.dataset.item] = i.value);
+      try {
+        const r = await post(`/api/practice/${box.dataset.set}/answers`, {answers});
+        box.querySelector(".res").innerHTML = `<p><b>${r.score}</b> · next: ${esc(r.next)}</p>` + r.items.filter((i) => !i.correct).map((i) => `<div class="muted">${i.item}: correct answer ${esc(i.answer)}${i.steps ? " (" + esc(i.steps.join("; ")) + ")" : ""}</div>`).join("");
+      } catch (e) { showErr(box.querySelector(".res"), e); }
+    });
+  } catch (e) { showErr($("#tutorOut"), e); } finally { busy(ev.target, false); }
+};
 
 loadExams().catch((e) => showErr($("#examInfo"), e));
 </script>
