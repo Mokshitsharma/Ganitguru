@@ -16,6 +16,7 @@ import torch
 
 from ..config import vision_enabled
 from ..finalize import finalize
+from ..work import clean_student_work  # noqa: F401 - re-exported for older imports
 from ..schema import Evaluation, Extracted, Handwriting, ImageCheck, Meta, Solution, TeacherResult
 from ..vision.handwriting import rate
 from ..vision.quality import check_quality, load_config, load_image, maths_symbol_ratio
@@ -183,20 +184,6 @@ class ScratchTeacher:
             ev.teacher_feedback = _fallback_feedback(res, lang)
         res.meta.latency_s = round(time.time() - t0, 2)
         return res
-
-
-def clean_student_work(steps: Optional[list[str]], answer: Optional[str]) -> tuple[Optional[list[str]], Optional[str]]:
-    """Typed working -> (steps, answer). None/None when the student only asked a question.
-    If only steps are given, the answer is taken from the last '=' of the last step."""
-    steps = [s.strip() for s in (steps or []) if s and s.strip()]
-    answer = (answer or "").strip()
-    if not steps and not answer:
-        return None, None
-    if not answer and steps:
-        answer = steps[-1].rsplit("=", 1)[-1].strip()
-    if not steps:
-        steps = [answer]
-    return steps, answer
 
 
 def _explain(ans: Optional[str], lang: str) -> str:

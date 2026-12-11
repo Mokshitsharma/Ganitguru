@@ -73,6 +73,7 @@ def health():
         out["scratch"] = {"error": str(e)}
     try:
         out["api"] = api_engine().pool.status()
+        out["api_warnings"] = api_engine().pool.warnings()
     except Exception as e:  # noqa: BLE001
         out["api"] = {"error": str(e)}
     return out

@@ -119,11 +119,26 @@ def test_text_with_student_work_and_schema(monkeypatch):
     assert d["evaluation"]["student_correct"] is False and d["solution"]["class"] == 6
 
 
-def test_rate_limit_retries_then_falls_back(monkeypatch):
+def test_rate_limit_falls_back_at_once(monkeypatch):
     pool, log = make_pool(monkeypatch, {"groq": [RateLimit("slow down")] * 3, "gemini": [llm_json()]})
     r = APITeacher(pool).evaluate(text=Q, student_steps=WORK)
     assert r.meta.provider == "gemini"
-    assert [m for m, *_ in log][:3] == [TEXT_MODEL] * 3
+    assert [m for m, *_ in log][:2] == [TEXT_MODEL, "models/gemini-2.5-flash"]  # no waiting on groq
+
+
+def test_last_provider_waits_for_retry_after(monkeypatch):
+    err = RateLimit("slow down")
+    err.response = SimpleNamespace(headers={"retry-after": "7"})
+    pool, log = make_pool(monkeypatch, {"groq": [err, llm_json()]})
+    waits = []
+    pool.sleep = waits.append
+    APITeacher(pool).evaluate(text=Q, student_steps=WORK)
+    assert waits == [7.0] and len(log) == 2
+
+
+def test_status_warns_with_one_provider(monkeypatch):
+    pool, _ = make_pool(monkeypatch, {"groq": []})
+    assert pool.warnings() and "only 1 provider" in pool.warnings()[0]
 
 
 def test_fatal_error_skips_retries(monkeypatch):

@@ -1,8 +1,17 @@
 """Tests marked `vision` (photo input, OpenCV checks, OCR, handwriting) are skipped while the project
-is text-only (ENABLE_VISION=false, the default). Set ENABLE_VISION=true to run them."""
+is text-only (ENABLE_VISION=false, the default). Set ENABLE_VISION=true to run them.
+
+Test files that need torch are not collected when torch is not installed (a CPU-only dev PC without the
+training stack). Install torch to run them; the GPU PC always does."""
+import importlib.util
+
 import pytest
 
 from ganitguru.config import vision_enabled
+
+
+TORCH_TESTS = ["test_engine1.py", "test_model.py", "test_tokenizer.py", "test_vision.py"]
+collect_ignore = [] if importlib.util.find_spec("torch") else TORCH_TESTS
 
 
 def pytest_configure(config):

@@ -58,6 +58,7 @@ retry:
   attempts_per_provider: 3
   backoff_s: [1, 3, 8]
   timeout_s: 60
+  max_wait_s: 20             # longest wait on a 429 (Retry-After) at the last provider
 
 blend:
   local_handwriting_weight: 0.6   # final handwriting = 0.6 * OpenCV rater + 0.4 * LLM opinion

@@ -3,7 +3,10 @@
 * Keys come from .env (GROQ_API_KEY, GEMINI_API_KEY, OPENROUTER_API_KEY).
 * Model ids are NOT hard-coded: at startup each provider's /models list is fetched and the
   first entry of configs/models.yaml's preference list that matches (exact or glob) is used.
-* Errors and rate limits: retry with backoff, then fall back to the next provider.
+* Errors: retry with backoff, then fall back to the next provider.
+* Rate limits (429): move on to the next provider at once. Only the last provider waits and retries,
+  honouring the Retry-After header (capped by retry.max_wait_s). The 2026-11-23 Class 6 run lost 7/66
+  answers to Groq 429s because no other provider had a key; status() now warns when only one is usable.
 
     python -m ganitguru.engine2.providers --list    # show live models and what would be picked
 """
@@ -118,6 +121,13 @@ class ProviderPool:
         return [{"name": p.name, "vision_model": p.vision_model, "text_model": p.text_model, "error": p.error}
                 for p in self.discover()]
 
+    def warnings(self) -> list[str]:
+        usable = [p for p in self.discover() if p.client and p.text_model]
+        if len(usable) < 2:
+            return [f"only {len(usable)} provider(s) usable: a rate limit on it fails the request. "
+                    "Add GEMINI_API_KEY or OPENROUTER_API_KEY to .env for a fallback."]
+        return []
+
     def available(self, vision: bool) -> list[Provider]:
         return [p for p in self.discover() if p.client and (p.vision_model if vision else p.text_model)]
 
@@ -129,7 +139,9 @@ class ProviderPool:
             raise AllProvidersFailed("no provider available: " + "; ".join(f"{p.name}: {p.error}" for p in self.providers))
         errors = []
         backoff = self.retry.get("backoff_s", [1, 3, 8])
-        for p in provs:
+        max_wait = float(self.retry.get("max_wait_s", 20))
+        for idx, p in enumerate(provs):
+            last = idx == len(provs) - 1
             model = p.vision_model if vision else p.text_model
             use_json = json_mode and p.json_mode
             for attempt in range(self.retry.get("attempts_per_provider", 3)):
@@ -153,8 +165,13 @@ class ProviderPool:
                         continue
                     if kind in ("fatal", "json_failed"):  # bad key / bad request: no point retrying this provider
                         break
+                    if kind == "rate_limit" and not last:  # another provider is free: don't wait on this one
+                        break
                     if attempt + 1 < self.retry.get("attempts_per_provider", 3):
-                        self.sleep(backoff[min(attempt, len(backoff) - 1)])
+                        wait = backoff[min(attempt, len(backoff) - 1)]
+                        if kind == "rate_limit":
+                            wait = min(max(wait, _retry_after(e) or 0), max_wait)
+                        self.sleep(wait)
         raise AllProvidersFailed(" | ".join(errors))
 
 
@@ -168,6 +185,17 @@ def _image_capable(data: list) -> set[str] | None:
             if "image" in arch["input_modalities"]:
                 out.add(getattr(m, "id", None) or m["id"])
     return out if seen else None
+
+
+def _retry_after(e: Exception) -> float | None:
+    """Seconds from a Retry-After header on the error's HTTP response, if the provider sent one."""
+    resp = getattr(e, "response", None)
+    headers = getattr(resp, "headers", None) or {}
+    try:
+        v = headers.get("retry-after") or headers.get("Retry-After")
+        return float(v) if v is not None else None
+    except (TypeError, ValueError):
+        return None
 
 
 def _classify(e: Exception) -> str:

@@ -116,7 +116,7 @@ class APITeacher:
         else:
             if not text or not text.strip():
                 raise ValueError("give a typed question")
-            from ..engine1.teacher import clean_student_work
+            from ..work import clean_student_work
             steps_in, answer_in = clean_student_work(student_steps, student_answer)
             if steps_in is None:
                 content = prompts.TEXT_ONLY_NOTE + "\n\nQuestion: " + text.strip()
