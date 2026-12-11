@@ -28,6 +28,32 @@ Both engines pass their final answer through an **exact verifier** (SymPy + `fra
 verifier is the source of truth. If the model and the verifier disagree on a question the verifier
 understands, the student sees the verified answer.
 
+## Teacher mode: exam-copy evaluation (branch `exam-evaluator`)
+
+A teacher uploads the marking scheme and a class's answer copies, typed or scanned. Open
+`http://localhost:8000/exam` and press "Load demo exam" to try it with no API key.
+
+* **Marking scheme in CBSE style.** M (method), A (accuracy) and B (formula) marks per value point, plus
+  answer marks. Load it from JSON, YAML or CSV. The verifier checks every answer and fills in missing ones.
+* **Step marks.**
+  * Value points are matched in any order.
+  * A correct alternative method gets full marks.
+  * Follow-through gives M marks only after an error.
+  * A numeric fallback checks working the parser cannot read.
+* **Review queue.** Unreadable handwriting, answers without working, follow-through and unparseable lines
+  lower the confidence. Low-confidence answers go to the teacher, and an optional LLM second opinion is
+  shown, never applied. The teacher's marks survive re-marking and are exported as labelled data.
+* **Outputs.** Marks sheet (CSV/Excel), question-wise class report (average, full marks, commonest first
+  mistake) and per-answer feedback.
+* **Tutor agent.** It reads a student's marked copies, finds weak topics, and builds practice from the
+  verified generators, so the LLM never writes an answer. The verifier marks the practice. It is a
+  tool-calling loop with guardrails and a rules fallback, and every LLM call is traced.
+* **Model work** (code ready, runs on a GPU PC):
+  * QLoRA fine-tune of Qwen2.5-Math-1.5B on the verified corpus;
+  * comparison of the scratch GPT, the fine-tuned model, an API model and a GGUF model on real NCERT sets;
+  * GRPO with the verifier as the reward.
+  See `brain/PLAN.md` and `brain/GPU_PC_HANDOFF.md`. Results will be added here once measured.
+
 ## Problem statement
 
 A CBSE Class 6–8 student doing maths homework rarely gets quick feedback. Parents may not know the new NCERT
