@@ -1,0 +1,12 @@
+# GPU PC only (training, RL, local serving). Install after requirements.txt:
+#   pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu124
+#   pip install -r requirements-gpu.txt
+# Lower bounds only: the GPU-PC session pins exact versions once training runs, then records them here.
+transformers>=4.46
+peft>=0.13
+trl>=0.14
+accelerate>=1.0
+datasets>=3.0
+bitsandbytes>=0.44
+# serving / export (optional)
+llama-cpp-python>=0.3 ; platform_system != "Windows"

@@ -1,0 +1,28 @@
+# LoRA / QLoRA fine-tune of a small pretrained maths model on GanitGuru's verified corpus.
+# Runs on the GPU PC (RTX 3050 6 GB) or Colab/Kaggle T4. See brain/GPU_PC_HANDOFF.md.
+base_model: Qwen/Qwen2.5-Math-1.5B-Instruct   # fallback if it does not fit: Qwen/Qwen2.5-0.5B-Instruct
+load_in_4bit: true            # QLoRA; set false on a 16 GB+ GPU for plain LoRA in bf16
+max_seq_length: 768
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+train:
+  epochs: 1
+  max_steps: -1               # >0 overrides epochs
+  per_device_batch_size: 4
+  grad_accum: 8
+  lr: 2.0e-4
+  warmup_ratio: 0.03
+  lr_scheduler: cosine
+  eval_steps: 200
+  save_steps: 200
+  logging_steps: 10
+  seed: 42
+  time_budget_hours: 6        # stop cleanly and save when this runs out (overnight runs)
+data:
+  train: data/sft/train.jsonl
+  val: data/sft/val.jsonl
+  max_val_rows: 500
+output_dir: checkpoints/lora_qwen_math_1p5b
