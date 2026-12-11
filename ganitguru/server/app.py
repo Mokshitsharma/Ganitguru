@@ -12,6 +12,7 @@ GET  /syllabus   chapters and topic tags
 GET  /students/{student_id}/history     past evaluations
 GET  /students/{student_id}/handwriting handwriting score over time
 GET  /           upload page (server/static/index.html)
+GET  /exam       teacher mode: exam-copy evaluation (routes in server/exam_routes.py)
 """
 from __future__ import annotations
 
@@ -35,6 +36,10 @@ MAX_UPLOAD = 15 * 1024 * 1024
 
 app = FastAPI(title="GanitGuru", version="0.1.0")
 app.mount("/static", StaticFiles(directory=STATIC), name="static")
+
+from .exam_routes import router as exam_router  # noqa: E402 - teacher mode (exam-copy evaluation)
+
+app.include_router(exam_router)
 
 _state: dict = {}
 

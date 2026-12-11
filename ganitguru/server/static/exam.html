@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GanitGuru: exam copies</title>
+<style>
+  :root {
+    --bg: #f6f4ef; --card: #ffffff; --ink: #1f2430; --muted: #6b7280; --line: #e5e1d8;
+    --accent: #1d6b5f; --accent-ink: #ffffff; --bad: #c0392b; --bad-bg: #fdecea; --good: #1e7d3a;
+    --good-bg: #e8f5ec; --warn: #9a6700; --warn-bg: #fff6dc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #15171c; --card: #1e2128; --ink: #e8e6e1; --muted: #9aa0aa; --line: #2e323b;
+      --accent: #3fa58f; --accent-ink: #0d1412; --bad: #ff7b6e; --bad-bg: #3a1f1d; --good: #6fd08c;
+      --good-bg: #17301f; --warn: #f2c14e; --warn-bg: #352b12; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Devanagari", sans-serif; }
+  main { max-width: 1100px; margin: 0 auto; padding: 16px; }
+  header { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin: 8px 0 14px; }
+  header h1 { font-size: 1.45rem; margin: 0; }
+  header a { color: var(--accent); font-size: .9rem; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; margin-bottom: 14px; }
+  h2 { font-size: 1.05rem; margin: 0 0 10px; }
+  label { display: block; font-weight: 600; margin: 10px 0 6px; font-size: .92rem; }
+  input[type=text], textarea, select { width: 100%; padding: 9px 11px; border: 1px solid var(--line); border-radius: 10px;
+    background: var(--bg); color: var(--ink); font: inherit; }
+  textarea { min-height: 140px; resize: vertical; font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: .88rem; }
+  button { padding: 9px 16px; border: 0; border-radius: 10px; background: var(--accent); color: var(--accent-ink);
+    font: 600 .92rem system-ui, sans-serif; cursor: pointer; }
+  button.ghost { background: transparent; color: var(--accent); border: 1px solid var(--line); }
+  button:disabled { opacity: .6; cursor: wait; }
+  .bar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 10px; }
+  nav { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 14px; }
+  nav button { background: var(--card); color: var(--ink); border: 1px solid var(--line); }
+  nav button.on { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+  th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; font-size: .82rem; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  tr.click { cursor: pointer; } tr.click:hover { background: var(--bg); }
+  .pill { display: inline-block; padding: 1px 9px; border-radius: 999px; font-size: .78rem; font-weight: 600; }
+  .good { background: var(--good-bg); color: var(--good); } .bad { background: var(--bad-bg); color: var(--bad); }
+  .warn { background: var(--warn-bg); color: var(--warn); }
+  .muted { color: var(--muted); font-size: .86rem; }
+  .err { color: var(--bad); white-space: pre-wrap; }
+  ol.steps { margin: 4px 0; padding-left: 0; list-style: none; counter-reset: s; }
+  ol.steps li { counter-increment: s; padding: 3px 8px 3px 30px; position: relative; border-radius: 6px; margin: 2px 0;
+    font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: .88rem; }
+  ol.steps li::before { content: counter(s); position: absolute; left: 9px; color: var(--muted); }
+  ol.steps li.wrong { background: var(--bad-bg); color: var(--bad); }
+  ol.steps li.unparseable { background: var(--warn-bg); }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  @media (max-width: 760px) { .grid2 { grid-template-columns: 1fr; } }
+  .q { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; margin: 8px 0; }
+  .q h3 { margin: 0 0 4px; font-size: .95rem; display: flex; justify-content: space-between; gap: 8px; }
+  .meter { height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; min-width: 80px; }
+  .meter i { display: block; height: 100%; background: var(--accent); }
+  .override { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; margin-top: 6px; }
+  .override input { width: 80px; } .override input.note { width: 240px; }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>GanitGuru · exam copies</h1>
+    <span class="muted">Mark a class's maths answer copies against your marking scheme.</span>
+    <a href="/">single question</a>
+  </header>
+
+  <div class="card">
+    <div class="bar" style="margin-top:0">
+      <label for="exam" style="margin:0">Exam</label>
+      <select id="exam" style="max-width:420px"></select>
+      <button class="ghost" id="reload">Refresh</button>
+    </div>
+    <div id="examInfo" class="muted" style="margin-top:8px"></div>
+  </div>
+
+  <nav>
+    <button data-tab="scheme" class="on">1 · Marking scheme</button>
+    <button data-tab="copies">2 · Add copies</button>
+    <button data-tab="results">3 · Marks</button>
+    <button data-tab="review">4 · Review</button>
+    <button data-tab="report">5 · Class report</button>
+  </nav>
+
+  <section id="tab-scheme" class="card">
+    <h2>Marking scheme</h2>
+    <p class="muted">Paste the scheme as JSON, or upload a JSON, YAML or CSV file. Leave an answer empty and the verifier
+      fills it in; a scheme answer that disagrees with the verifier is flagged before any copy is marked.</p>
+    <textarea id="schemeText" placeholder='{"exam_id": "ut1", "title": "Unit Test 1", "class": 6, "questions": [...]}'></textarea>
+    <div class="bar">
+      <button id="saveScheme">Save scheme</button>
+      <input type="file" id="schemeFile" accept=".json,.yaml,.yml,.csv">
+      <button class="ghost" id="loadDemo">Load demo exam</button>
+    </div>
+    <div id="schemeOut" style="margin-top:10px"></div>
+  </section>
+
+  <section id="tab-copies" class="card hidden">
+    <h2>Add copies</h2>
+    <div class="grid2">
+      <div>
+        <label>Typed copies</label>
+        <p class="muted">One copy per block; start each with <code>=== student_id</code>. Write question numbers as on paper (Q1, 2., 3(b)).</p>
+        <textarea id="typed" placeholder="=== S01&#10;Name: Aarav Roll 1&#10;Q1. 3/4 + 5/6 = 9/12 + 10/12&#10;= 19/12&#10;Q2. ..."></textarea>
+        <div class="bar"><button id="gradeTyped">Mark typed copies</button></div>
+      </div>
+      <div>
+        <label>Scanned copies</label>
+        <p class="muted">One PDF per student (<code>S07.pdf</code>), or page photos named <code>S07_p1.jpg</code>, <code>S07_p2.jpg</code>.
+          Needs ENABLE_VISION=true on the server.</p>
+        <input type="file" id="scans" multiple accept=".pdf,image/*">
+        <div class="bar"><button id="gradeScans">Read and mark scans</button></div>
+      </div>
+    </div>
+    <label class="bar"><input type="checkbox" id="useJudge"> Ask the LLM for a second opinion on answers sent to review (uses API quota)</label>
+    <div id="copiesOut" style="margin-top:10px"></div>
+  </section>
+
+  <section id="tab-results" class="card hidden">
+    <h2>Marks</h2>
+    <div class="bar" style="margin-top:0">
+      <a id="dlCsv"><button class="ghost">Download CSV</button></a>
+      <a id="dlXlsx"><button class="ghost">Download Excel</button></a>
+      <a id="dlJsonl"><button class="ghost">Teacher corrections (JSONL)</button></a>
+      <button class="ghost" id="regrade">Re-mark all</button>
+    </div>
+    <div id="resultsOut" style="margin-top:10px"></div>
+    <div id="copyOut"></div>
+  </section>
+
+  <section id="tab-review" class="card hidden">
+    <h2>Review queue</h2>
+    <p class="muted">Answers the marker was not sure about, least sure first. Your marks replace the automatic marks.</p>
+    <div id="reviewOut"></div>
+  </section>
+
+  <section id="tab-report" class="card hidden">
+    <h2>Class report</h2>
+    <div id="reportOut"></div>
+  </section>
+</main>
+<script>
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let examId = null;
+
+async function api(path, opts = {}) {
+  const r = await fetch(path, opts);
+  const ct = r.headers.get("content-type") || "";
+  const body = ct.includes("json") ? await r.json() : await r.text();
+  if (!r.ok) throw new Error((body && body.detail) ? (typeof body.detail === "string" ? body.detail : JSON.stringify(body.detail)) : r.status + " " + r.statusText);
+  return body;
+}
+const post = (path, data) => api(path, {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(data)});
+function busy(btn, on) { btn.disabled = on; }
+function showErr(el, e) { el.innerHTML = `<div class="err">${esc(e.message || e)}</div>`; }
+
+document.querySelectorAll("nav button").forEach((b) => b.onclick = () => {
+  document.querySelectorAll("nav button").forEach((x) => x.classList.toggle("on", x === b));
+  document.querySelectorAll("section").forEach((s) => s.classList.toggle("hidden", s.id !== "tab-" + b.dataset.tab));
+  ({results: loadResults, review: loadReview, report: loadReport})[b.dataset.tab]?.();
+});
+
+async function loadExams(select) {
+  const exams = await api("/api/exams");
+  $("#exam").innerHTML = exams.length ? exams.map((e) => `<option value="${esc(e.exam_id)}">${esc(e.title)} (${esc(e.exam_id)}) · ${e.copies} copies</option>`).join("")
+    : `<option value="">No exams yet: save a marking scheme</option>`;
+  if (select) $("#exam").value = select;
+  examId = $("#exam").value || null;
+  await showExam();
+}
+async function showExam() {
+  if (!examId) { $("#examInfo").textContent = ""; return; }
+  const d = await api(`/api/exams/${examId}`);
+  $("#examInfo").innerHTML = `${d.scheme.questions.length} questions · ${d.max_total} marks · ` + checkHtml(d.check);
+  $("#schemeText").value = JSON.stringify(d.scheme, null, 2);
+  for (const [id, ext] of [["#dlCsv", "marks.csv"], ["#dlXlsx", "marks.xlsx"], ["#dlJsonl", "labelled.jsonl"]]) $(id).href = `/api/exams/${examId}/${ext}`;
+}
+function checkHtml(c) {
+  const parts = [];
+  if (c.verified?.length) parts.push(`<span class="pill good">verified: Q${c.verified.join(", Q")}</span>`);
+  if (c.filled?.length) parts.push(`<span class="pill good">answer filled by verifier: Q${c.filled.join(", Q")}</span>`);
+  if (c.unverified?.length) parts.push(`<span class="pill warn">verifier can't check: Q${c.unverified.join(", Q")}</span>`);
+  for (const x of c.conflicts || []) parts.push(`<span class="pill bad">Q${esc(x.qno)}: scheme says ${esc(x.scheme_answer)}, verifier says ${esc(x.verifier_answer)}</span>`);
+  if (c.missing_answer?.length) parts.push(`<span class="pill bad">no answer: Q${c.missing_answer.join(", Q")}</span>`);
+  return parts.join(" ");
+}
+$("#exam").onchange = async () => { examId = $("#exam").value; await showExam(); };
+$("#reload").onclick = () => loadExams(examId);
+
+$("#saveScheme").onclick = async (ev) => {
+  busy(ev.target, true);
+  try {
+    const d = await post("/api/exams", JSON.parse($("#schemeText").value));
+    $("#schemeOut").innerHTML = `Saved <b>${esc(d.exam_id)}</b> (${d.max_total} marks). ` + checkHtml(d.check);
+    await loadExams(d.exam_id);
+  } catch (e) { showErr($("#schemeOut"), e); } finally { busy(ev.target, false); }
+};
+$("#schemeFile").onchange = async () => {
+  const f = $("#schemeFile").files[0]; if (!f) return;
+  const fd = new FormData(); fd.append("file", f);
+  if (f.name.endsWith(".csv")) { fd.append("exam_id", prompt("Exam id (letters, digits, -)", "exam") || "exam"); fd.append("title", prompt("Exam title", "Exam") || "Exam"); }
+  try {
+    const d = await api("/api/exams", {method: "POST", body: fd});
+    $("#schemeOut").innerHTML = `Saved <b>${esc(d.exam_id)}</b>. ` + checkHtml(d.check);
+    await loadExams(d.exam_id);
+  } catch (e) { showErr($("#schemeOut"), e); }
+};
+$("#loadDemo").onclick = async () => {
+  try {
+    const s = await (await fetch("/exam-demo/scheme.json")).json();
+    const d = await post("/api/exams", s);
+    await loadExams(d.exam_id);
+    const copies = [];
+    for (const id of ["S01", "S02", "S03"]) copies.push({student_id: id, text: await (await fetch(`/exam-demo/copies/${id}.txt`)).text()});
+    $("#typed").value = copies.map((c) => `=== ${c.student_id}\n${c.text.trim()}`).join("\n\n");
+    $("#schemeOut").innerHTML = `Demo exam loaded. Go to <b>2 · Add copies</b> and press <b>Mark typed copies</b>.`;
+  } catch (e) { showErr($("#schemeOut"), e); }
+};
+
+function parseTyped(text) {
+  const out = []; let cur = null;
+  for (const line of text.split(/\r?\n/)) {
+    const m = line.match(/^===\s*(\S+)/);
+    if (m) { cur = {student_id: m[1], text: ""}; out.push(cur); continue; }
+    if (cur) cur.text += line + "\n";
+  }
+  return out.filter((c) => c.text.trim());
+}
+function gradedHtml(d) {
+  return `<p>Marked ${d.graded} cop${d.graded === 1 ? "y" : "ies"}.</p><table><tr><th>Student</th><th class="num">Total</th><th></th></tr>` +
+    d.results.map((r) => `<tr><td>${esc(r.student_name || r.student_id)}</td><td class="num">${r.total} / ${r.max_total}</td><td>${r.needs_review ? '<span class="pill warn">review</span>' : ""}${(r.page_problems || []).map((p) => `<div class="err">${esc(p)}</div>`).join("")}</td></tr>`).join("") + `</table>`;
+}
+$("#gradeTyped").onclick = async (ev) => {
+  if (!examId) return showErr($("#copiesOut"), "Save a marking scheme first.");
+  const copies = parseTyped($("#typed").value);
+  if (!copies.length) return showErr($("#copiesOut"), "No copies found: start each copy with '=== student_id'.");
+  busy(ev.target, true);
+  try { $("#copiesOut").innerHTML = gradedHtml(await post(`/api/exams/${examId}/copies/text?judge=${$("#useJudge").checked}`, {copies})); await showExam(); }
+  catch (e) { showErr($("#copiesOut"), e); } finally { busy(ev.target, false); }
+};
+$("#gradeScans").onclick = async (ev) => {
+  if (!examId) return showErr($("#copiesOut"), "Save a marking scheme first.");
+  const files = $("#scans").files; if (!files.length) return showErr($("#copiesOut"), "Choose PDF or image files.");
+  const fd = new FormData(); for (const f of files) fd.append("files", f);
+  busy(ev.target, true); $("#copiesOut").innerHTML = `<p class="muted">Reading ${files.length} file(s)…</p>`;
+  try { $("#copiesOut").innerHTML = gradedHtml(await api(`/api/exams/${examId}/copies/upload?judge=${$("#useJudge").checked}`, {method: "POST", body: fd})); await showExam(); }
+  catch (e) { showErr($("#copiesOut"), e); } finally { busy(ev.target, false); }
+};
+
+async function loadResults() {
+  if (!examId) return;
+  try {
+    const [rows, ex] = await Promise.all([api(`/api/exams/${examId}/results`), api(`/api/exams/${examId}`)]);
+    const qs = ex.scheme.questions;
+    $("#resultsOut").innerHTML = rows.length ? `<table><tr><th>Roll</th><th>Student</th>${qs.map((q) => `<th class="num">Q${esc(q.qno)}<br><span class="muted">/${q.max_marks}</span></th>`).join("")}<th class="num">Total</th><th></th></tr>` +
+      rows.map((r) => `<tr class="click" data-copy="${esc(r.copy_id)}"><td>${esc(r.roll_no)}</td><td>${esc(r.student_name || r.student_id)}</td>${qs.map((q) => `<td class="num">${r.marks[q.qno] ?? ""}</td>`).join("")}<td class="num"><b>${r.total}</b> / ${r.max_total}</td><td>${r.needs_review ? '<span class="pill warn">review</span>' : ""}</td></tr>`).join("") + `</table><p class="muted">Click a row to see the marked copy.</p>`
+      : `<p class="muted">No copies marked yet.</p>`;
+    document.querySelectorAll("tr[data-copy]").forEach((tr) => tr.onclick = () => showCopy(tr.dataset.copy));
+  } catch (e) { showErr($("#resultsOut"), e); }
+}
+function stepsHtml(steps, status) {
+  return `<ol class="steps">${steps.map((s, i) => `<li class="${esc(status[i] || "")}">${esc(s)}</li>`).join("")}</ol>`;
+}
+function overrideHtml(copyId, a) {
+  const sug = a.judge_suggestion && !a.judge_suggestion.error ? `<div class="muted">LLM suggests <b>${a.judge_suggestion.marks}</b>: ${esc(a.judge_suggestion.reason)}</div>` : (a.judge_suggestion?.error ? `<div class="err">${esc(a.judge_suggestion.error)}</div>` : "");
+  return `${sug}<div class="override" data-copy="${esc(copyId)}" data-q="${esc(a.qno)}">
+    <input type="text" class="m" placeholder="marks" value="${a.teacher_override ?? ""}"><input type="text" class="note" placeholder="note (optional)" value="${esc(a.teacher_note || "")}">
+    <button class="save">Set marks</button><button class="ghost ask">Ask LLM</button>${a.teacher_override != null ? '<button class="ghost clear">Clear</button>' : ""}</div>`;
+}
+function wireOverrides(root, after) {
+  root.querySelectorAll(".override").forEach((o) => {
+    const url = `/api/exams/${examId}/copies/${o.dataset.copy}`;
+    o.querySelector(".save").onclick = async () => { try { await post(url + "/override", {qno: o.dataset.q, marks: parseFloat(o.querySelector(".m").value), note: o.querySelector(".note").value}); after(); } catch (e) { alert(e.message); } };
+    o.querySelector(".ask").onclick = async (ev) => { busy(ev.target, true); try { await post(url + "/judge", {qno: o.dataset.q}); after(); } catch (e) { alert(e.message); } finally { busy(ev.target, false); } };
+    o.querySelector(".clear")?.addEventListener("click", async () => { await post(url + "/override", {qno: o.dataset.q, marks: null}); after(); });
+  });
+}
+async function showCopy(copyId) {
+  try {
+    const d = await api(`/api/exams/${examId}/copies/${copyId}`);
+    const answers = Object.fromEntries(d.copy.answers.map((a) => [a.qno.toLowerCase(), a]));
+    $("#copyOut").innerHTML = `<div class="card" style="margin-top:14px"><h2>${esc(d.result.student_name || d.result.student_id)} · ${d.result.total} / ${d.result.max_total}</h2>
+      ${d.copy.notes.map((n) => `<div class="muted">${esc(n)}</div>`).join("")}` +
+      d.result.awards.map((a) => {
+        const sa = answers[a.qno.toLowerCase().replace(/[^0-9a-z]/g, "")] || {steps: [], answer: ""};
+        const final = a.teacher_override ?? a.awarded;
+        return `<div class="q"><h3><span>Q${esc(a.qno)} ${a.needs_review && a.teacher_override == null ? '<span class="pill warn">review</span>' : ""}${a.teacher_override != null ? '<span class="pill good">teacher</span>' : ""}</span><span>${final} / ${a.max_marks}</span></h3>
+          ${a.attempted ? stepsHtml(sa.steps, a.step_status) + (sa.answer ? `<div>Answer: <b>${esc(sa.answer)}</b></div>` : "") : '<div class="muted">Not attempted</div>'}
+          <div class="muted">${esc(a.feedback)}</div>
+          ${a.step_awards.length ? `<div class="muted">${a.step_awards.map((s) => `${esc(s.desc)} [${s.kind}] ${s.awarded}/${s.marks} (${s.how.replace("_", " ")})`).join(" · ")} · answer ${a.answer_awarded}</div>` : ""}
+          ${a.review_reasons.length ? `<div class="muted">Why review: ${esc(a.review_reasons.join("; "))}</div>` : ""}
+          ${overrideHtml(copyId, a)}</div>`;
+      }).join("") + `<details><summary class="muted">Transcript</summary><pre>${esc(d.transcript)}</pre></details></div>`;
+    wireOverrides($("#copyOut"), () => { showCopy(copyId); loadResults(); });
+  } catch (e) { showErr($("#copyOut"), e); }
+}
+$("#regrade").onclick = async (ev) => { busy(ev.target, true); try { await post(`/api/exams/${examId}/regrade`, {}); await loadResults(); } catch (e) { alert(e.message); } finally { busy(ev.target, false); } };
+
+async function loadReview() {
+  if (!examId) return;
+  try {
+    const items = await api(`/api/exams/${examId}/review`);
+    $("#reviewOut").innerHTML = items.length ? items.map((a) => `<div class="q"><h3><span>${esc(a.student_name || a.student_id)} · Q${esc(a.qno)}</span><span>auto ${a.awarded} / ${a.max_marks} · confidence ${a.confidence}</span></h3>
+      ${stepsHtml(a.steps, a.step_status)}${a.answer ? `<div>Answer: <b>${esc(a.answer)}</b></div>` : ""}
+      <div class="muted">Why: ${esc(a.reasons.join("; "))}</div>${overrideHtml(a.copy_id, {...a, teacher_override: null})}</div>`).join("")
+      : `<p class="muted">Nothing to review.</p>`;
+    wireOverrides($("#reviewOut"), loadReview);
+  } catch (e) { showErr($("#reviewOut"), e); }
+}
+
+async function loadReport() {
+  if (!examId) return;
+  try {
+    const r = await api(`/api/exams/${examId}/report`);
+    if (!r.copies) { $("#reportOut").innerHTML = `<p class="muted">No copies marked yet.</p>`; return; }
+    $("#reportOut").innerHTML = `<p>${r.copies} copies · average <b>${r.average}</b> / ${r.max_total} · median ${r.median} · highest ${r.highest} · lowest ${r.lowest} · ${r.copies_needing_review} need review</p>
+      <p>Weakest questions: <b>Q${r.weakest_questions.join(", Q")}</b></p>
+      <table><tr><th>Q</th><th>Topic</th><th class="num">Average</th><th></th><th class="num">Full marks</th><th class="num">Zero</th><th class="num">Attempted</th><th class="num">Common first mistake</th></tr>` +
+      r.questions.map((q) => `<tr><td>Q${esc(q.qno)}</td><td>${esc(q.topic)}</td><td class="num">${q.average} / ${q.max}</td><td><div class="meter"><i style="width:${q.average_pct}%"></i></div></td><td class="num">${q.full_marks}</td><td class="num">${q.zero}</td><td class="num">${q.attempted}</td><td class="num">${q.commonest_first_wrong_step ? "step " + q.commonest_first_wrong_step : ""}</td></tr>`).join("") + `</table>`;
+  } catch (e) { showErr($("#reportOut"), e); }
+}
+
+loadExams().catch((e) => showErr($("#examInfo"), e));
+</script>
+</body>
+</html>
