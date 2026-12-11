@@ -35,3 +35,7 @@ fastapi==0.115.6
 starlette==0.41.3
 uvicorn==0.32.1
 python-multipart==0.0.20
+
+# --- Exam-copy evaluation (teacher mode)
+openpyxl==3.1.5
+pypdfium2==4.30.0

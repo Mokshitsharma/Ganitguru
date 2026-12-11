@@ -1,0 +1,20 @@
+{
+  "exam_id": "demo-class6-ut1",
+  "title": "Class 6 Unit Test 1 (demo)",
+  "class": 6,
+  "questions": [
+    {"qno": "1", "question": "Evaluate: 3/4 + 5/6", "max_marks": 3, "answer": "19/12", "topic": "Fractions",
+     "steps": [{"desc": "Like fractions with LCM 12", "expect": "9/12 + 10/12", "marks": 1, "kind": "M"},
+               {"desc": "Sum of like fractions", "expect": "19/12", "marks": 1, "kind": "A"}]},
+    {"qno": "2", "question": "Solve: 2x + 3 = 11", "max_marks": 3, "topic": "Simple equations",
+     "steps": [{"desc": "Transpose 3", "expect": "2x = 11 - 3", "marks": 1, "kind": "M"},
+               {"desc": "Simplify", "expect": "2x = 8", "marks": 1, "kind": "A"}]},
+    {"qno": "3", "question": "Find the area of a rectangle of length 12 cm and breadth 5 cm", "max_marks": 2,
+     "answer": "60 sq cm", "topic": "Perimeter and area",
+     "steps": [{"desc": "Formula", "formula": "l x b", "marks": 1, "kind": "B"}]},
+    {"qno": "4", "question": "A pen costs Rs 12. Find the cost of 7 pens.", "max_marks": 2, "answer": "84",
+     "topic": "Unitary method", "steps": [{"desc": "Multiply", "expect": "12 x 7", "marks": 1, "kind": "M"}]},
+    {"qno": "5", "question": "Find the HCF of 18 and 24", "max_marks": 2, "topic": "Prime time",
+     "require_working": false}
+  ]
+}

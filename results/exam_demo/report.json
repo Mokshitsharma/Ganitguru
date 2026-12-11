@@ -1,0 +1,78 @@
+{
+  "exam_id": "demo-class6-ut1",
+  "title": "Class 6 Unit Test 1 (demo)",
+  "copies": 3,
+  "max_total": 12.0,
+  "average": 7.0,
+  "median": 7.0,
+  "highest": 12.0,
+  "lowest": 2.0,
+  "copies_needing_review": 1,
+  "questions": [
+    {
+      "qno": "1",
+      "topic": "Fractions",
+      "max": 3.0,
+      "average": 1.33,
+      "average_pct": 44.4,
+      "full_marks": 1,
+      "zero": 1,
+      "attempted": 3,
+      "needs_review": 1,
+      "commonest_first_wrong_step": 1
+    },
+    {
+      "qno": "2",
+      "topic": "Simple equations",
+      "max": 3.0,
+      "average": 1.33,
+      "average_pct": 44.4,
+      "full_marks": 1,
+      "zero": 1,
+      "attempted": 3,
+      "needs_review": 0,
+      "commonest_first_wrong_step": 1
+    },
+    {
+      "qno": "3",
+      "topic": "Perimeter and area",
+      "max": 2.0,
+      "average": 1.67,
+      "average_pct": 83.3,
+      "full_marks": 2,
+      "zero": 0,
+      "attempted": 3,
+      "needs_review": 0,
+      "commonest_first_wrong_step": 2
+    },
+    {
+      "qno": "4",
+      "topic": "Unitary method",
+      "max": 2.0,
+      "average": 1.33,
+      "average_pct": 66.7,
+      "full_marks": 1,
+      "zero": 0,
+      "attempted": 3,
+      "needs_review": 1,
+      "commonest_first_wrong_step": 2
+    },
+    {
+      "qno": "5",
+      "topic": "Prime time",
+      "max": 2.0,
+      "average": 1.33,
+      "average_pct": 66.7,
+      "full_marks": 2,
+      "zero": 1,
+      "attempted": 3,
+      "needs_review": 0,
+      "commonest_first_wrong_step": null
+    }
+  ],
+  "weakest_questions": [
+    "1",
+    "2",
+    "4"
+  ]
+}

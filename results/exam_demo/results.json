@@ -1,0 +1,482 @@
+[
+  {
+    "exam_id": "demo-class6-ut1",
+    "copy_id": "S01",
+    "student_id": "S01",
+    "student_name": "Aarav",
+    "roll_no": "1",
+    "awards": [
+      {
+        "qno": "1",
+        "max_marks": 3.0,
+        "awarded": 3.0,
+        "attempted": true,
+        "answer_correct": true,
+        "first_wrong_step": null,
+        "step_status": [
+          "correct",
+          "correct"
+        ],
+        "step_awards": [
+          {
+            "desc": "Like fractions with LCM 12",
+            "kind": "M",
+            "marks": 1.0,
+            "awarded": 1.0,
+            "how": "matched"
+          },
+          {
+            "desc": "Sum of like fractions",
+            "kind": "A",
+            "marks": 1.0,
+            "awarded": 1.0,
+            "how": "matched"
+          }
+        ],
+        "answer_awarded": 1.0,
+        "confidence": 1.0,
+        "needs_review": false,
+        "review_reasons": [],
+        "feedback": "Correct.",
+        "judge_suggestion": null,
+        "teacher_override": null,
+        "teacher_note": ""
+      },
+      {
+        "qno": "2",
+        "max_marks": 3.0,
+        "awarded": 3.0,
+        "attempted": true,
+        "answer_correct": true,
+        "first_wrong_step": null,
+        "step_status": [
+          "correct",
+          "correct",
+          "correct"
+        ],
+        "step_awards": [
+          {
+            "desc": "Transpose 3",
+            "kind": "M",
+            "marks": 1.0,
+            "awarded": 1.0,
+            "how": "matched"
+          },
+          {
+            "desc": "Simplify",
+            "kind": "A",
+            "marks": 1.0,
+            "awarded": 1.0,
+            "how": "matched"
+          }
+        ],
+        "answer_awarded": 1.0,
+        "confidence": 1.0,
+        "needs_review": false,
+        "review_reasons": [],
+        "feedback": "Correct.",
+        "judge_suggestion": null,
+        "teacher_override": null,
+        "teacher_note": ""
+      },
+      {
+        "qno": "3",
+        "max_marks": 2.0,
+        "awarded": 2.0,
+        "attempted": true,
+        "answer_correct": true,
+        "first_wrong_step": null,
+        "step_status": [
+          "formula",
+          "correct",
+          "correct"
+        ],
+        "step_awards": [
+          {
+            "desc": "Formula",
+            "kind": "B",
+            "marks": 1.0,
+            "awarded": 1.0,
+            "how": "matched"
+          }
+        ],
+        "answer_awarded": 1.0,
+        "confidence": 1.0,
+        "needs_review": false,
+        "review_reasons": [],
+        "feedback": "Correct.",
+        "judge_suggestion": null,
+        "teacher_override": null,
+        "teacher_note": ""
+      },
+      {
+        "qno": "4",
+        "max_marks": 2.0,
+        "awarded": 2.0,
+        "attempted": true,
+        "answer_correct": true,
+        "first_wrong_step": null,
+        "step_status": [
+          "correct",
+          "correct"
+        ],
+        "step_awards": [
+          {
+            "desc": "Multiply",
+            "kind": "M",
+            "marks": 1.0,
+            "awarded": 1.0,
+            "how": "matched"
+          }
+        ],
+        "answer_awarded": 1.0,
+        "confidence": 1.0,
+        "needs_review": false,
+        "review_reasons": [],
+        "feedback": "Correct.",
+        "judge_suggestion": null,
+        "teacher_override": null,
+        "teacher_note": ""
+      },
+      {
+        "qno": "5",
+        "max_marks": 2.0,
+        "awarded": 2.0,
+        "attempted": true,
+        "answer_correct": true,
+        "first_wrong_step": null,
+        "step_status": [],
+        "step_awards": [],
+        "answer_awarded": 2.0,
+        "confidence": 1.0,
+        "needs_review": false,
+        "review_reasons": [],
+        "feedback": "Correct.",
+        "judge_suggestion": null,
+        "teacher_override": null,
+        "teacher_note": ""
+      }
+    ],
+    "max_total": 12.0
+  },
+  {
+    "exam_id": "demo-class6-ut1",
+    "copy_id": "S02",
+    "student_id": "S02",
+    "student_name": "Diya",
+    "roll_no": "2",
+    "awards": [
+      {
+        "qno": "1",
+        "max_marks": 3.0,
+        "awarded": 0.0,
+        "attempted": true,
+        "answer_correct": false,
+        "first_wrong_step": 1,
+        "step_status": [
+          "wrong",
+          "correct"
+        ],
+        "step_awards": [
+          {
+            "desc": "Like fractions with LCM 12",
+            "kind": "M",
+            "marks": 1.0,
+            "awarded": 0.0,
+            "how": "wrong"
+          },
+          {
+            "desc": "Sum of like fractions",
+            "kind": "A",
+            "marks": 1.0,
+            "awarded": 0.0,
+            "how": "wrong"
+          }
+        ],
+        "answer_awarded": 0.0,
+        "confidence": 1.0,
+        "needs_review": false,
+        "review_reasons": [],
+        "feedback": "Mistake in step 1 (the two sides are not equal). Correct answer: 19/12.",
+        "judge_suggestion": null,
+        "teacher_override": null,
+        "teacher_note": ""
+      },
+      {
+        "qno": "2",
+        "max_marks": 3.0,
+        "awarded": 0.0,
+        "attempted": true,
+        "answer_correct": false,
+        "first_wrong_step": 1,
+        "step_status": [
+          "wrong",
+          "correct",
+          "correct"
+        ],
+        "step_awards": [
+          {
+            "desc": "Transpose 3",
+            "kind": "M",
+            "marks": 1.0,
+            "awarded": 0.0,
+            "how": "wrong"
+          },
+          {
+            "desc": "Simplify",
+            "kind": "A",
+            "marks": 1.0,
+            "awarded": 0.0,
+            "how": "wrong"
+          }
+        ],
+        "answer_awarded": 0.0,
+        "confidence": 1.0,
+        "needs_review": false,
+        "review_reasons": [],
+        "feedback": "Mistake in step 1 (this equation gives x = 7, but the step before gives x = 4). Correct answer: x = 4.",
+        "judge_suggestion": null,
+        "teacher_override": null,
+        "teacher_note": ""
+      },
+      {
+        "qno": "3",
+        "max_marks": 2.0,
+        "awarded": 1.0,
+        "attempted": true,
+        "answer_correct": false,
+        "first_wrong_step": 2,
+        "step_status": [
+          "formula",
+          "wrong",
+          "correct"
+        ],
+        "step_awards": [
+          {
+            "desc": "Formula",
+            "kind": "B",
+            "marks": 1.0,
+            "awarded": 1.0,
+            "how": "matched"
+          }
+        ],
+        "answer_awarded": 0.0,
+        "confidence": 1.0,
+        "needs_review": false,
+        "review_reasons": [],
+        "feedback": "Mistake in step 2 (this is not equal to the line above). Correct answer: 60 sq cm.",
+        "judge_suggestion": null,
+        "teacher_override": null,
+        "teacher_note": ""
+      },
+      {
+        "qno": "4",
+        "max_marks": 2.0,
+        "awarded": 1.0,
+        "attempted": true,
+        "answer_correct": false,
+        "first_wrong_step": 2,
+        "step_status": [
+          "correct",
+          "wrong"
+        ],
+        "step_awards": [
+          {
+            "desc": "Multiply",
+            "kind": "M",
+            "marks": 1.0,
+            "awarded": 1.0,
+            "how": "matched"
+          }
+        ],
+        "answer_awarded": 0.0,
+        "confidence": 1.0,
+        "needs_review": false,
+        "review_reasons": [],
+        "feedback": "Mistake in step 2 (this value does not equal the line before). Correct answer: 84.",
+        "judge_suggestion": null,
+        "teacher_override": null,
+        "teacher_note": ""
+      },
+      {
+        "qno": "5",
+        "max_marks": 2.0,
+        "awarded": 0.0,
+        "attempted": true,
+        "answer_correct": false,
+        "first_wrong_step": null,
+        "step_status": [],
+        "step_awards": [],
+        "answer_awarded": 0.0,
+        "confidence": 1.0,
+        "needs_review": false,
+        "review_reasons": [],
+        "feedback": "Final answer is wrong. Correct answer: 6.",
+        "judge_suggestion": null,
+        "teacher_override": null,
+        "teacher_note": ""
+      }
+    ],
+    "max_total": 12.0
+  },
+  {
+    "exam_id": "demo-class6-ut1",
+    "copy_id": "S03",
+    "student_id": "S03",
+    "student_name": "Kabir",
+    "roll_no": "3",
+    "awards": [
+      {
+        "qno": "1",
+        "max_marks": 3.0,
+        "awarded": 1.0,
+        "attempted": true,
+        "answer_correct": true,
+        "first_wrong_step": null,
+        "step_status": [],
+        "step_awards": [
+          {
+            "desc": "Like fractions with LCM 12",
+            "kind": "M",
+            "marks": 1.0,
+            "awarded": 0.0,
+            "how": "not_shown"
+          },
+          {
+            "desc": "Sum of like fractions",
+            "kind": "A",
+            "marks": 1.0,
+            "awarded": 0.0,
+            "how": "not_shown"
+          }
+        ],
+        "answer_awarded": 1.0,
+        "confidence": 0.6,
+        "needs_review": true,
+        "review_reasons": [
+          "correct answer without working"
+        ],
+        "feedback": "Correct answer; show the working to get full marks.",
+        "judge_suggestion": null,
+        "teacher_override": null,
+        "teacher_note": ""
+      },
+      {
+        "qno": "2",
+        "max_marks": 3.0,
+        "awarded": 1.0,
+        "attempted": true,
+        "answer_correct": false,
+        "first_wrong_step": 2,
+        "step_status": [
+          "correct",
+          "wrong",
+          "correct"
+        ],
+        "step_awards": [
+          {
+            "desc": "Transpose 3",
+            "kind": "M",
+            "marks": 1.0,
+            "awarded": 1.0,
+            "how": "matched"
+          },
+          {
+            "desc": "Simplify",
+            "kind": "A",
+            "marks": 1.0,
+            "awarded": 0.0,
+            "how": "wrong"
+          }
+        ],
+        "answer_awarded": 0.0,
+        "confidence": 1.0,
+        "needs_review": false,
+        "review_reasons": [],
+        "feedback": "Mistake in step 2 (this equation gives x = 9/2, but the step before gives x = 4). Correct answer: x = 4.",
+        "judge_suggestion": null,
+        "teacher_override": null,
+        "teacher_note": ""
+      },
+      {
+        "qno": "3",
+        "max_marks": 2.0,
+        "awarded": 2.0,
+        "attempted": true,
+        "answer_correct": true,
+        "first_wrong_step": null,
+        "step_status": [
+          "correct"
+        ],
+        "step_awards": [
+          {
+            "desc": "Formula",
+            "kind": "B",
+            "marks": 1.0,
+            "awarded": 1.0,
+            "how": "alternative_method"
+          }
+        ],
+        "answer_awarded": 1.0,
+        "confidence": 1.0,
+        "needs_review": false,
+        "review_reasons": [],
+        "feedback": "Correct.",
+        "judge_suggestion": null,
+        "teacher_override": null,
+        "teacher_note": ""
+      },
+      {
+        "qno": "4",
+        "max_marks": 2.0,
+        "awarded": 1.0,
+        "attempted": true,
+        "answer_correct": false,
+        "first_wrong_step": null,
+        "step_status": [
+          "unparseable"
+        ],
+        "step_awards": [
+          {
+            "desc": "Multiply",
+            "kind": "M",
+            "marks": 1.0,
+            "awarded": 1.0,
+            "how": "matched"
+          }
+        ],
+        "answer_awarded": 0.0,
+        "confidence": 0.0,
+        "needs_review": true,
+        "review_reasons": [
+          "the final answer could not be read",
+          "1 line(s) could not be checked automatically",
+          "handwriting was hard to read (OCR confidence 0.70)"
+        ],
+        "feedback": "Final answer is wrong. Correct answer: 84.",
+        "judge_suggestion": null,
+        "teacher_override": null,
+        "teacher_note": ""
+      },
+      {
+        "qno": "5",
+        "max_marks": 2.0,
+        "awarded": 2.0,
+        "attempted": true,
+        "answer_correct": true,
+        "first_wrong_step": null,
+        "step_status": [],
+        "step_awards": [],
+        "answer_awarded": 2.0,
+        "confidence": 1.0,
+        "needs_review": false,
+        "review_reasons": [],
+        "feedback": "Correct.",
+        "judge_suggestion": null,
+        "teacher_override": null,
+        "teacher_note": ""
+      }
+    ],
+    "max_total": 12.0
+  }
+]
